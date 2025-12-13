@@ -1,0 +1,75 @@
+Crea una landing page professionale per vendere ville di lusso a Lombok, Indonesia. 
+La landing page deve essere ottimizzata per conversione, orientata a investitori stranieri che non sono sul posto. 
+Non creare un sito generico: deve essere una landing page persuasiva, concreta, che trasmetta fiducia, sicurezza e ROI.  
+
+Struttura richiesta:
+
+1. HERO SECTION (sopra la piega)
+   - Headline chiara e diretta, orientata all'investimento, evitando parole come "sogno" o "paradiso"
+   - Sottotitolo con profitto potenziale / rendimento stimato
+   - CTA principale visibile: "Request Full Brochure & ROI Details"
+
+2. INVESTMENT HIGHLIGHTS
+   - Perché Lombok è un investimento sicuro
+   - ROI stimato e rendimento affitti
+   - Crescita turistica e limitata disponibilità di terreni
+   - Scarcity: poche ville disponibili
+   - Supporto completo con notaio e gestione burocratica per investitori esteri
+
+3. IL PRODOTTO (VILLE)
+   - Descrizione concreta di ciascuna villa:
+     - Camere, bagni
+     - m² villa / m² terreno
+     - Piscina privata
+     - Vista oceano
+     - Privacy totale
+     - Materiali di lusso
+   - Indicazioni visive:
+     - Render realistici 3D interni ed esterni
+     - Vista aerea della proprietà
+     - Tramonto / piscina / oceano
+   - Mostrare le caratteristiche con numeri, icone o infografiche
+
+4. OPZIONI DI ACQUISTO / INVESTIMENTO
+ • Opzione 1 – Gestione autonoma: la villa è tua, gestisci come vuoi.
+ • Opzione 2 – Revenue Share: la villa è tua, ma ci occupiamo noi della gestione. Tu ricevi l’80% dei profitti degli affitti, noi il 20%.
+ • Opzione 3 – Rendita Garantita: la villa è tua, ci occupiamo noi della gestione e ti garantiamo un reddito fisso di 20.000€ all’anno per 3 anni, indipendentemente dall’occupazione.
+
+
+
+5. FIDUCIA E SICUREZZA
+   - Tipologia proprietà: freehold
+   - Developer e team di costruzione
+   - Processo step-by-step: reservation → contract → construction → delivery
+   - Pagamenti a milestone
+   - Assistenza legale e notarile inclusa
+
+6. PERCHÉ LOMBOK
+   - Prezzi ancora “early”
+   - Crescita infrastrutture
+   - Mercato luxury in espansione
+   - Numeri concreti e fatti
+
+7. CTA RIPETUTA
+   - "Get Full Investment Deck"
+   - "Schedule a Private Call"
+   - Form semplice: nome, email, WhatsApp
+
+COLORS & DESIGN:
+- Scegli 2-3 colori principali + 1 colore accento:
+  - Sfondo: bianco o beige/sand
+  - Testi principali: nero soft / antracite
+  - Dettagli eleganti: verde oliva / verde scuro
+  - CTA e dettagli di lusso: oro very light
+- Font: serif elegante per headline, sans serif pulito per testi
+- Layout one-page, lungo, senza distrazioni
+- Immagini di alta qualità, realistici, no stock plastici
+
+TONO DEL TESTO:
+- Razionale, concreto, orientato al guadagno, alla sicurezza e alla scarsità
+- Evitare storytelling inutile o parole emozionali come “paradiso”, “sogno” o “lifestyle”  
+
+OUTPUT RICHIESTO:
+- Testo completo per ogni sezione della landing page
+- Indicazioni su immagini/render da inserire
+- Suggerimenti per CTA efficaci
