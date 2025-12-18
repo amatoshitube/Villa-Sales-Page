@@ -10,6 +10,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Form, FormControl, FormField, FormItem, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
+import { useState, useEffect } from "react";
 
 // Images
 import heroImage from "@assets/9_1766073251903.jpg";
@@ -34,6 +35,24 @@ const formSchema = z.object({
 
 export default function Home() {
   const { toast } = useToast();
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  
+  const galleryImages = [
+    diningImage,
+    livingRoomImage,
+    bedroomOceanViewImage,
+    bathImage,
+    bathroomLuxuryImage,
+    poolTeraceImage
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prev) => (prev + 3) % galleryImages.length);
+    }, 7000);
+    return () => clearInterval(interval);
+  }, []);
+
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -259,12 +278,25 @@ export default function Home() {
             </div>
 
             <div className="grid grid-cols-3 gap-4">
-              <img src={diningImage} alt="Dining Area with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={livingRoomImage} alt="Living Room Interior" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={bedroomOceanViewImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={bathroomLuxuryImage} alt="Luxury Bathroom Interior" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={poolTeraceImage} alt="Pool & Terrace" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              {[0, 1, 2].map((offset) => {
+                const index = (currentImageIndex + offset) % galleryImages.length;
+                return (
+                  <motion.div
+                    key={offset}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.8 }}
+                    className="relative overflow-hidden rounded-sm shadow-xl"
+                  >
+                    <img 
+                      src={galleryImages[index]} 
+                      alt={`Villa Gallery ${index + 1}`}
+                      className="w-full h-64 object-cover"
+                    />
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>
