@@ -97,9 +97,15 @@ export default function Home() {
             <motion.p variants={fadeIn} className="text-2xl md:text-3xl font-light text-white/90 max-w-4xl mx-auto">
               Fully detached villas  ·  Private Pool  ·  Ocean view
             </motion.p>
-            <div className="space-y-2">
+            <div className="space-y-3 text-center">
               <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-4xl mx-auto">
-                Projected 12-15% Annual ROI • Fully Managed • Freehold Available
+                Projected 25% Annual ROI
+              </motion.p>
+              <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-4xl mx-auto">
+                Freehold Available
+              </motion.p>
+              <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-4xl mx-auto">
+                3 different investment strategies
               </motion.p>
               <motion.p variants={fadeIn} className="text-lg font-light text-white/80 max-w-4xl mx-auto">
                 End-to-end legal & notary assistance for international buyers
