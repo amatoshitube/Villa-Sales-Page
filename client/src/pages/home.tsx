@@ -16,6 +16,9 @@ import heroImage from "@assets/stock_images/infinity_pool_sunset_3c8540c5.jpg";
 import villaExterior from "@assets/stock_images/luxury_modern_tropic_de95aa4c.jpg";
 import villaInterior from "@assets/stock_images/luxury_villa_interio_f0fcaec7.jpg";
 import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
+import uniqueBg from "@assets/1_1766069199928.png";
+import bedImage from "@assets/12_1766069307448.png";
+import bathImage from "@assets/13_1766069307449.png";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -111,10 +114,18 @@ export default function Home() {
       </section>
 
       {/* Why This Investment Is Unique */}
-      <section className="py-24 bg-card">
-        <div className="container mx-auto px-6">
+      <section className="relative py-24 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={uniqueBg} 
+            alt="Luxury Villa Interior" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-black/50" />
+        </div>
+        <div className="container relative z-10 mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif mb-8">Why This Investment Is Unique</h2>
+            <h2 className="text-4xl font-serif mb-8 text-white">Why This Investment Is Unique</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
@@ -146,7 +157,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
                 viewport={{ once: true }}
-                className="flex flex-col items-start space-y-4 p-6 bg-background border border-border hover-elevate rounded-sm"
+                className="flex flex-col items-start space-y-4 p-6 bg-background/90 border border-border hover-elevate rounded-sm backdrop-blur-sm"
               >
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                   <item.icon className="w-6 h-6" />
@@ -217,10 +228,10 @@ export default function Home() {
             </div>
 
             <div className="grid gap-4">
-              <img src={villaExterior} alt="Villa Exterior" className="w-full h-64 object-cover rounded-sm shadow-xl" />
+              <img src={bedImage} alt="Master Bedroom" className="w-full h-64 object-cover rounded-sm shadow-xl" />
               <div className="grid grid-cols-2 gap-4">
-                <img src={villaInterior} alt="Villa Interior" className="w-full h-48 object-cover rounded-sm" />
-                <img src={aerialView} alt="Location Aerial" className="w-full h-48 object-cover rounded-sm" />
+                <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm" />
+                <img src={villaExterior} alt="Villa Exterior" className="w-full h-48 object-cover rounded-sm" />
               </div>
             </div>
           </div>
