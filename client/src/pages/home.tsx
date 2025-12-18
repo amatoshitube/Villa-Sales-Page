@@ -137,7 +137,7 @@ export default function Home() {
               {
                 icon: Sun,
                 title: "Limited Availability & Tourism Growth",
-                desc: "Limited opportunity: only 2 ocean-view villas left. Visitor numbers are surging with new Moto GP circuit and international airport expansion."
+                desc: ["Limited opportunity: only 2 ocean-view villas left.", "Visitor numbers are surging with new Moto GP circuit and international airport expansion."]
               }
             ].map((item, i) => (
               <motion.div 
@@ -152,7 +152,15 @@ export default function Home() {
                   <item.icon className="w-6 h-6" />
                 </div>
                 <h3 className="text-lg font-bold">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                {Array.isArray(item.desc) ? (
+                  <div className="space-y-3">
+                    {item.desc.map((line, idx) => (
+                      <p key={idx} className="text-sm text-muted-foreground leading-relaxed">{line}</p>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                )}
               </motion.div>
             ))}
           </div>
