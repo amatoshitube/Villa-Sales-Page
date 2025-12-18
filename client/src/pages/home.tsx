@@ -87,7 +87,7 @@ export default function Home() {
             variants={staggerContainer}
             className="max-w-4xl mx-auto space-y-6"
           >
-            <motion.h1 variants={fadeIn} className="text-6xl md:text-8xl font-serif font-bold leading-tight">
+            <motion.h1 variants={fadeIn} className="text-7xl md:text-9xl font-serif font-bold leading-tight">
               Secure Real Estate Investment
             </motion.h1>
             <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-3xl mx-auto">
