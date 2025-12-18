@@ -110,30 +110,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Investment Highlights */}
+      {/* Why This Investment Is Unique */}
       <section className="py-24 bg-card">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif mb-4">Why Invest Now?</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">Lombok is following Bali's trajectory but with higher growth potential and lower entry prices.</p>
+            <h2 className="text-4xl font-serif mb-8">Why This Investment Is Unique</h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-12">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             {[
               {
                 icon: TrendingUp,
                 title: "High Capital Appreciation",
-                desc: "Early entry into a booming market with projected land value increase of 15-20% per year."
+                desc: "Early entry into a booming Lombok market with projected land value increase of 15–20% per year."
+              },
+              {
+                icon: DollarSign,
+                title: "Flexible Ownership & Management Options",
+                desc: "Autonomous management, Revenue Share, or Guaranteed Income – you choose your level of involvement."
               },
               {
                 icon: ShieldCheck,
-                title: "Secure Ownership",
-                desc: "Full legal support for foreign investors. Freehold and Leasehold structures available with notary assistance."
+                title: "Legal & Notary Support",
+                desc: "All legal and bureaucratic steps are handled by a certified Indonesian notary, so you can invest safely from anywhere in the world."
               },
               {
                 icon: Sun,
-                title: "Tourism Growth",
-                desc: "With the new Moto GP circuit and international airport expansion, visitor numbers are surging."
+                title: "Limited Availability & Tourism Growth",
+                desc: "Limited opportunity: only 2 ocean-view villas left. Visitor numbers are surging with new Moto GP circuit and international airport expansion."
               }
             ].map((item, i) => (
               <motion.div 
@@ -142,15 +146,21 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
                 viewport={{ once: true }}
-                className="flex flex-col items-center text-center space-y-4"
+                className="flex flex-col items-start space-y-4 p-6 bg-background border border-border hover-elevate rounded-sm"
               >
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2">
-                  <item.icon className="w-8 h-8" />
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                  <item.icon className="w-6 h-6" />
                 </div>
-                <h3 className="text-xl font-bold">{item.title}</h3>
-                <p className="text-muted-foreground leading-relaxed">{item.desc}</p>
+                <h3 className="text-lg font-bold">{item.title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
+          </div>
+
+          <div className="flex justify-center">
+            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 py-6 h-auto rounded-none">
+              Request Full Brochure & ROI Details
+            </Button>
           </div>
         </div>
       </section>
