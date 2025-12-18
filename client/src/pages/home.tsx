@@ -87,14 +87,14 @@ export default function Home() {
             variants={staggerContainer}
             className="max-w-4xl mx-auto space-y-6"
           >
-            <motion.h1 variants={fadeIn} className="text-7xl md:text-9xl font-serif font-bold leading-tight">
+            <motion.h1 variants={fadeIn} className="text-5xl md:text-7xl font-serif font-medium leading-tight">
               Secure Real Estate Investment
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-3xl mx-auto">
+            <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-2xl mx-auto">
               Fully detached luxury villas  ·  Private Pool  ·  Ocean view
             </motion.p>
             <div className="space-y-2">
-              <motion.p variants={fadeIn} className="text-2xl md:text-4xl font-bold text-white/90 max-w-3xl mx-auto leading-tight">
+              <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-2xl mx-auto">
                 Projected 12-15% Annual ROI • Fully Managed • Freehold Available
               </motion.p>
               <motion.p variants={fadeIn} className="text-base font-light text-white/80 max-w-2xl mx-auto">
