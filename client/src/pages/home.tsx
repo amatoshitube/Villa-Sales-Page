@@ -89,7 +89,7 @@ export default function Home() {
     <div className="min-h-screen bg-background font-sans text-foreground">
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
-        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 h-20 flex items-center justify-between">
           <div className="text-2xl font-serif font-bold tracking-tighter text-primary">LOMBOK ESTATES</div>
           <Button variant="outline" className="hidden md:flex border-primary text-primary hover:bg-primary hover:text-white transition-colors">
             Schedule a Private Call
@@ -108,7 +108,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-black/40" />
         </div>
         
-        <div className="container relative z-10 px-6 text-center text-white">
+        <div className="container relative z-10 px-8 md:px-12 lg:px-20 text-center text-white">
           <motion.div 
             initial="hidden" 
             animate="visible" 
@@ -154,7 +154,7 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-black/50" />
         </div>
-        <div className="container relative z-10 mx-auto px-6">
+        <div className="container relative z-10 mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif mb-8 text-white">Why This Investment Is Unique</h2>
           </div>
@@ -217,7 +217,7 @@ export default function Home() {
 
       {/* The Product (Villas) */}
       <section className="py-24 bg-background">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
               <h2 className="text-4xl md:text-5xl font-serif leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
@@ -304,7 +304,7 @@ export default function Home() {
 
       {/* Investment Options */}
       <section className="py-24 bg-primary text-primary-foreground">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif text-white mb-4">Investment Strategies</h2>
             <p className="text-primary-foreground/80">Choose the management model that fits your portfolio goals.</p>
@@ -377,7 +377,7 @@ export default function Home() {
 
       {/* Trust & Process */}
       <section className="py-24 bg-card">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="grid md:grid-cols-2 gap-16">
             <div>
               <h2 className="text-4xl font-serif mb-6">Secure Investment Process</h2>
@@ -444,7 +444,7 @@ export default function Home() {
 
       {/* CTA Section */}
       <section className="py-24 bg-background">
-        <div className="container mx-auto px-6 max-w-4xl">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-4xl">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-serif mb-4">Don't Miss the Opportunity</h2>
             <p className="text-xl text-muted-foreground">
@@ -520,7 +520,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="bg-foreground text-white py-12 border-t border-white/10">
-        <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-2xl font-serif font-bold text-white">LOMBOK ESTATES</div>
           <div className="text-sm text-white/40">
             © 2024 Lombok Estates. All rights reserved. <br/>
