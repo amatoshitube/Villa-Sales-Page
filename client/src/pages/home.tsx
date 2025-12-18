@@ -21,7 +21,7 @@ import diningImage from "@assets/1_1766073570555.png";
 import bedImage from "@assets/12_1766069307448.png";
 import bathImage from "@assets/13_1766069307449.png";
 import livingRoomImage from "@assets/3_1766088823679.png";
-import livingRoomOceanImage from "@assets/4_1766088823681.jpg";
+import bedroomOceanViewImage from "@assets/11_1766089125725.png";
 import masterBedroomOceanImage from "@assets/16_1766088823681.png";
 
 const formSchema = z.object({
@@ -261,7 +261,7 @@ export default function Home() {
               <img src={bedImage} alt="Master Bedroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
               <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
               <img src={livingRoomImage} alt="Living Room Interior" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={livingRoomOceanImage} alt="Living Room with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={bedroomOceanViewImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
               <img src={masterBedroomOceanImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
             </div>
           </div>
