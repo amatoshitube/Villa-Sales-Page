@@ -88,11 +88,16 @@ export default function Home() {
             className="max-w-4xl mx-auto space-y-6"
           >
             <motion.h1 variants={fadeIn} className="text-5xl md:text-7xl font-serif font-medium leading-tight">
-              Secure High-Yield Luxury Real Estate in Lombok
+              Secure Real Estate Investment: Fully detached luxury villas with Private Pool & Ocean view
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-2xl mx-auto">
-              Projected 12-15% Annual ROI • Fully Managed • Freehold Available
-            </motion.p>
+            <div className="space-y-2">
+              <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light text-white/90 max-w-2xl mx-auto">
+                Projected 12-15% Annual ROI • Fully Managed • Freehold Available
+              </motion.p>
+              <motion.p variants={fadeIn} className="text-base font-light text-white/80 max-w-2xl mx-auto">
+                End-to-end legal & notary assistance for international buyers
+              </motion.p>
+            </div>
             <motion.div variants={fadeIn} className="pt-8">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8 py-6 h-auto rounded-none">
                 Request Full Brochure & ROI Details
