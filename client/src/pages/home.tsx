@@ -12,13 +12,14 @@ import { Form, FormControl, FormField, FormItem, FormMessage } from "@/component
 import { useToast } from "@/hooks/use-toast";
 
 // Images
-import heroImage from "@assets/stock_images/infinity_pool_sunset_3c8540c5.jpg";
+import heroImage from "@assets/image_1766073101233.png";
 import villaExterior from "@assets/stock_images/luxury_modern_tropic_de95aa4c.jpg";
 import villaInterior from "@assets/stock_images/luxury_villa_interio_f0fcaec7.jpg";
 import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
 import uniqueBg from "@assets/1_1766069199928.png";
 import bedImage from "@assets/12_1766069307448.png";
 import bathImage from "@assets/13_1766069307449.png";
+import poolViewImage from "@assets/9_1766073142434.jpg";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -228,10 +229,10 @@ export default function Home() {
             </div>
 
             <div className="grid gap-4">
-              <img src={bedImage} alt="Master Bedroom" className="w-full h-64 object-cover rounded-sm shadow-xl" />
+              <img src={poolViewImage} alt="Pool & Terrace View" className="w-full h-64 object-cover rounded-sm shadow-xl" />
               <div className="grid grid-cols-2 gap-4">
+                <img src={bedImage} alt="Master Bedroom" className="w-full h-48 object-cover rounded-sm" />
                 <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm" />
-                <img src={villaExterior} alt="Villa Exterior" className="w-full h-48 object-cover rounded-sm" />
               </div>
             </div>
           </div>
