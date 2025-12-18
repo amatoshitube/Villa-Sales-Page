@@ -94,7 +94,7 @@ export default function Home() {
             <motion.h1 variants={fadeIn} className="text-6xl md:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto">
               Invest in Luxury Ocean-View Villas in Lombok
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-2xl md:text-3xl font-light text-white/90 max-w-4xl mx-auto">
+            <motion.p variants={fadeIn} className="text-2xl md:text-4xl font-light text-white/90 max-w-4xl mx-auto">
               Fully detached villas  ·  Private Pool  ·  Ocean view
             </motion.p>
             <div className="space-y-3 text-center">
