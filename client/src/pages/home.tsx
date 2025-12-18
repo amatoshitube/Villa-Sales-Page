@@ -258,11 +258,11 @@ export default function Home() {
 
             <div className="grid grid-cols-3 gap-4">
               <img src={diningImage} alt="Dining Area with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={bedImage} alt="Master Bedroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
               <img src={livingRoomImage} alt="Living Room Interior" className="w-full h-48 object-cover rounded-sm shadow-md" />
               <img src={bedroomOceanViewImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
-              <img src={masterBedroomOceanImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <div className="w-full h-48 bg-gray-200 rounded-sm shadow-md" />
+              <div className="w-full h-48 bg-gray-200 rounded-sm shadow-md" />
             </div>
           </div>
         </div>
