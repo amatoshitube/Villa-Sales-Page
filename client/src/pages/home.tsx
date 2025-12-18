@@ -191,26 +191,46 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
               <h2 className="text-4xl md:text-5xl font-serif leading-tight">The Signature Collection</h2>
+              <h3 className="text-2xl font-serif font-bold">Modern Tropical Villas Designed for Long-Term Value</h3>
               <p className="text-lg text-muted-foreground">
-                Meticulously designed modern tropical villas that blend concrete, wood, and glass. 
-                Built for privacy, luxury, and durability in the tropical climate.
+                Luxury tropical villas engineered for privacy, durability, and high rental demand.
               </p>
               
-              <ul className="space-y-4">
-                {[
-                  "2-3 Bedrooms with En-suite Bathrooms",
-                  "Private Infinity Pool (30m²)",
-                  "Open-plan Living & Western Kitchen",
-                  "High-end Natural Materials (Teak & Stone)",
-                  "Smart Home Integration",
-                  "Total Privacy Design"
-                ].map((feat, i) => (
-                  <li key={i} className="flex items-center space-x-3">
-                    <Check className="w-5 h-5 text-primary" />
-                    <span>{feat}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="space-y-6">
+                <div>
+                  <h4 className="font-bold text-base mb-3">Key Features:</h4>
+                  <ul className="space-y-2">
+                    {[
+                      "2-Bedroom Villas with En-suite Bathrooms",
+                      "Private Infinity Pool",
+                      "Open-Plan Living & Western Kitchen",
+                      "Total Privacy Design (Standalone Villas)",
+                      "High-End Natural Materials",
+                      "Smart Home Integration for efficient management and guest experience"
+                    ].map((feat, i) => (
+                      <li key={i} className="flex items-center space-x-3">
+                        <Check className="w-5 h-5 text-primary" />
+                        <span>{feat}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div>
+                  <h4 className="font-bold text-base mb-3">On-site Amenities:</h4>
+                  <ul className="space-y-2">
+                    {[
+                      "Ocean-View Café & Lounge (High-quality breakfasts and light lunches)",
+                      "Private Parking for Each Villa"
+                    ].map((amenity, i) => (
+                      <li key={i} className="flex items-center space-x-3">
+                        <Check className="w-5 h-5 text-primary" />
+                        <span>{amenity}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
 
               <div className="grid grid-cols-3 gap-6 pt-6">
                 <div className="text-center p-4 border border-border">
