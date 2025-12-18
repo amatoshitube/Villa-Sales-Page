@@ -190,8 +190,7 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
-              <h2 className="text-4xl md:text-5xl font-serif leading-tight">The Signature Collection</h2>
-              <h3 className="text-2xl font-serif font-bold">Modern Tropical Villas Designed for Long-Term Value</h3>
+              <h2 className="text-4xl md:text-5xl font-serif leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
               <p className="text-lg text-muted-foreground">
                 Luxury tropical villas engineered for privacy, durability, and high rental demand.
               </p>
