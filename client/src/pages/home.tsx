@@ -20,6 +20,9 @@ import uniqueBg from "@assets/1_1766069199928.png";
 import diningImage from "@assets/1_1766073570555.png";
 import bedImage from "@assets/12_1766069307448.png";
 import bathImage from "@assets/13_1766069307449.png";
+import livingRoomImage from "@assets/3_1766088823679.png";
+import livingRoomOceanImage from "@assets/4_1766088823681.jpg";
+import masterBedroomOceanImage from "@assets/16_1766088823681.png";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -253,12 +256,13 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid gap-4">
-              <img src={diningImage} alt="Dining Area with Ocean View" className="w-full h-64 object-cover rounded-sm shadow-xl" />
-              <div className="grid grid-cols-2 gap-4">
-                <img src={bedImage} alt="Master Bedroom" className="w-full h-48 object-cover rounded-sm" />
-                <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm" />
-              </div>
+            <div className="grid grid-cols-3 gap-4">
+              <img src={diningImage} alt="Dining Area with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={bedImage} alt="Master Bedroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={bathImage} alt="Luxury Bathroom" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={livingRoomImage} alt="Living Room Interior" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={livingRoomOceanImage} alt="Living Room with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
+              <img src={masterBedroomOceanImage} alt="Master Bedroom with Ocean View" className="w-full h-48 object-cover rounded-sm shadow-md" />
             </div>
           </div>
         </div>
