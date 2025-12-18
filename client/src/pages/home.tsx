@@ -90,7 +90,7 @@ export default function Home() {
             <motion.h1 variants={fadeIn} className="text-6xl md:text-8xl font-serif font-bold leading-tight">
               Secure Real Estate Investment
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-3xl mx-auto">
+            <motion.p variants={fadeIn} className="text-6xl md:text-8xl font-bold text-white/90 max-w-4xl mx-auto leading-tight">
               Fully detached luxury villas  ·  Private Pool  ·  Ocean view
             </motion.p>
             <div className="space-y-2">
