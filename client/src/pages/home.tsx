@@ -336,8 +336,7 @@ export default function Home() {
             </Card>
 
             {/* Option 2 */}
-            <Card className="bg-accent text-accent-foreground border-none transform md:-translate-y-4 shadow-2xl relative overflow-hidden">
-              <div className="absolute top-0 right-0 bg-white text-xs font-bold px-3 py-1 uppercase">Most Popular</div>
+            <Card className="bg-accent text-accent-foreground border-none shadow-2xl relative overflow-hidden">
               <CardHeader>
                 <CardTitle className="font-serif text-2xl">Revenue Share</CardTitle>
                 <CardDescription className="text-accent-foreground/70">Passive Income</CardDescription>
@@ -357,10 +356,14 @@ export default function Home() {
             </Card>
 
             {/* Option 3 */}
-            <Card className="bg-white/5 border-white/10 text-white backdrop-blur-sm">
-              <CardHeader>
+            <Card className="bg-white/5 border-white/10 text-white backdrop-blur-sm relative overflow-hidden">
+              <div className="p-4 pb-0">
+                <div className="inline-block bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide mb-2">Only 1 slot left</div>
+                <p className="text-[11px] text-white/70 leading-tight">2 villas remaining • Guaranteed Return available for 1 villa only. Allocation is first-come, first-served.</p>
+              </div>
+              <CardHeader className="pt-4">
                 <CardTitle className="font-serif text-2xl">Guaranteed Return</CardTitle>
-                <CardDescription className="text-white/60">Zero Risk</CardDescription>
+                <CardDescription className="text-white/60">Predictable cashflow</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="text-3xl font-bold">€20,000 <span className="text-sm font-normal text-white/60">/ Year</span></div>
@@ -373,8 +376,20 @@ export default function Home() {
                   <li className="flex gap-2"><Check className="w-4 h-4" /> No Maintenance Costs</li>
                   <li className="flex gap-2"><Check className="w-4 h-4" /> 3 Year Contract</li>
                 </ul>
+                <div className="pt-2">
+                  <Button className="w-full bg-white text-primary hover:bg-white/90 font-bold">
+                    Reserve Guaranteed Return Slot
+                  </Button>
+                  <p className="text-[10px] text-center mt-2 text-white/60">We confirm availability within 24h.</p>
+                </div>
               </CardContent>
             </Card>
+          </div>
+          
+          <div className="mt-16 text-center">
+            <p className="text-white/80 text-sm font-light tracking-wide">
+              Legal & notary support included  •  International buyer-friendly process
+            </p>
           </div>
         </div>
       </section>
