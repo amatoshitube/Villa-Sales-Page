@@ -113,19 +113,15 @@ export default function Home() {
             initial="hidden" 
             animate="visible" 
             variants={staggerContainer}
-            className="max-w-4xl mx-auto space-y-10"
+            className="max-w-4xl mx-auto space-y-16"
           >
             <motion.h1 variants={fadeIn} className="text-6xl md:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto">
               Invest in Luxury Ocean-View Villas in Lombok
             </motion.h1>
             
-            <motion.div variants={fadeIn} className="relative py-4">
-              <span className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-[1px] bg-white/30" />
-              <p className="text-xl md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto mt-2 whitespace-nowrap">
-                Fully detached villas <span className="mx-3 opacity-50">|</span> Private Pool <span className="mx-3 opacity-50">|</span> Ocean view
-              </p>
-              <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-[1px] bg-white/30" />
-            </motion.div>
+            <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto whitespace-nowrap">
+              Fully detached villas <span className="mx-3 opacity-50">|</span> Private Pool <span className="mx-3 opacity-50">|</span> Ocean view
+            </motion.p>
 
             <motion.div variants={fadeIn} className="pt-8">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8 py-6 h-auto rounded-none">
