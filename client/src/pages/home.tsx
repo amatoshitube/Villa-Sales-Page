@@ -13,7 +13,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useState, useEffect } from "react";
 
 // Images
-import heroImage from "@assets/image_1766139102950.png";
+import heroImage from "@assets/image_1766139698809.png";
 import villaExterior from "@assets/stock_images/luxury_modern_tropic_de95aa4c.jpg";
 import villaInterior from "@assets/stock_images/luxury_villa_interio_f0fcaec7.jpg";
 import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
