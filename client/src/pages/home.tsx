@@ -47,10 +47,10 @@ export default function Home() {
   ];
 
   useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImageIndex((prev) => (prev + 3) % galleryImages.length);
-    }, 7000);
-    return () => clearInterval(interval);
+    // const interval = setInterval(() => {
+    //   setCurrentImageIndex((prev) => (prev + 3) % galleryImages.length);
+    // }, 7000);
+    // return () => clearInterval(interval);
   }, []);
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -277,26 +277,42 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-4">
-              {[0, 1, 2].map((offset) => {
-                const index = (currentImageIndex + offset) % galleryImages.length;
-                return (
-                  <motion.div
-                    key={offset}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -20 }}
-                    transition={{ duration: 0.6 }}
-                    className="relative overflow-hidden rounded-sm shadow-xl"
+            <div className="flex flex-col gap-4">
+              {/* Main Image */}
+              <motion.div
+                key={currentImageIndex}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.5 }}
+                className="relative overflow-hidden rounded-sm shadow-xl"
+              >
+                <img 
+                  src={galleryImages[currentImageIndex]} 
+                  alt={`Villa Gallery Main`}
+                  className="w-full h-96 object-cover"
+                />
+              </motion.div>
+
+              {/* Thumbnails */}
+              <div className="grid grid-cols-6 gap-2">
+                {galleryImages.map((img, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setCurrentImageIndex(index)}
+                    className={`relative overflow-hidden rounded-sm transition-all duration-300 ${
+                      currentImageIndex === index 
+                        ? "ring-2 ring-primary ring-offset-2 opacity-100" 
+                        : "opacity-70 hover:opacity-100"
+                    }`}
                   >
                     <img 
-                      src={galleryImages[index]} 
-                      alt={`Villa Gallery ${index + 1}`}
-                      className="w-full h-72 object-cover"
+                      src={img} 
+                      alt={`Thumbnail ${index + 1}`}
+                      className="w-full h-16 object-cover"
                     />
-                  </motion.div>
-                );
-              })}
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
         </div>
