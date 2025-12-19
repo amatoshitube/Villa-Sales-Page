@@ -3,6 +3,7 @@ import { ArrowRight, Check, MapPin, TrendingUp, ShieldCheck, Sun, DollarSign, Ho
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
 import { useForm } from "react-hook-form";
@@ -394,70 +395,147 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Trust & Process */}
+      {/* ROI & Cashflow Scenarios */}
       <section className="py-24 bg-card">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
-          <div className="grid md:grid-cols-2 gap-16">
-            <div>
-              <h2 className="text-4xl font-serif mb-6">Secure Investment Process</h2>
-              <p className="text-muted-foreground mb-8">
-                We make investing in Indonesia simple and secure for international buyers. 
-                Our legal team handles all due diligence, notary coordination, and tax structuring.
-              </p>
-              
-              <div className="space-y-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-serif mb-4">ROI & Cashflow Scenarios</h2>
+            <p className="text-muted-foreground">Numbers you can verify. Conservative vs Upside scenarios.</p>
+          </div>
+
+          <Tabs defaultValue="revenue-share" className="max-w-4xl mx-auto mb-12">
+            <div className="flex justify-center mb-12">
+              <TabsList className="grid w-full max-w-xl grid-cols-3">
+                <TabsTrigger value="self-managed">Self-managed</TabsTrigger>
+                <TabsTrigger value="revenue-share">Revenue share</TabsTrigger>
+                <TabsTrigger value="guaranteed">Guaranteed</TabsTrigger>
+              </TabsList>
+            </div>
+
+            <TabsContent value="revenue-share" className="space-y-8">
+              {/* KPIs */}
+              <div className="grid md:grid-cols-3 gap-6">
                 {[
-                  { title: "Reservation", desc: "Lock in your unit and price with a refundable deposit." },
-                  { title: "Legal & Due Diligence", desc: "Contract review with notary. Structure setup (PMA or Leasehold)." },
-                  { title: "Construction Milestones", desc: "Payments linked to physical progress. Regular video updates." },
-                  { title: "Handover & Rental", desc: "Final inspection, furniture installation, and rental listing go-live." }
-                ].map((step, i) => (
-                  <div key={i} className="flex gap-4">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold">
-                      {i + 1}
-                    </div>
-                    <div>
-                      <h4 className="font-bold">{step.title}</h4>
-                      <p className="text-sm text-muted-foreground">{step.desc}</p>
-                    </div>
+                  { label: "Projected ROI range", value: "20-25%", sub: "/ year" },
+                  { label: "Projected annual net income", value: "€27k-32k", sub: "" },
+                  { label: "Payback / break-even estimate", value: "7 years", sub: "" },
+                ].map((stat, i) => (
+                  <Card key={i} className="bg-background border-border">
+                    <CardContent className="p-6 text-center">
+                      <div className="text-sm text-muted-foreground mb-1">{stat.label}</div>
+                      <div className="text-3xl font-bold text-primary font-mono">{stat.value} <span className="text-sm font-normal text-muted-foreground">{stat.sub}</span></div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+
+              {/* Table */}
+              <div className="border border-border rounded-lg overflow-hidden bg-background">
+                <div className="grid grid-cols-3 bg-muted/50 p-4 border-b border-border font-medium text-sm">
+                  <div>Metric</div>
+                  <div className="text-right">Conservative</div>
+                  <div className="text-right">Upside</div>
+                </div>
+                {[
+                  { label: "Avg Nightly Rate (ADR)", cons: "€182", up: "€210" },
+                  { label: "Occupancy %", cons: "70%", up: "85%" },
+                  { label: "Gross revenue / year", cons: "€36,000", up: "€48,000" },
+                  { label: "Operating costs", cons: "€8,000", up: "€8,000" },
+                  { label: "Management fee (20%)", cons: "€5,600", up: "€8,000" },
+                  { label: "Net income / year", cons: "€27,000", up: "€32,000", highlight: true },
+                  { label: "ROI % / year", cons: "20%", up: "25%", highlight: true },
+                ].map((row, i) => (
+                  <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 text-sm ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
+                    <div className={row.highlight ? "text-primary" : "text-muted-foreground"}>{row.label}</div>
+                    <div className="text-right font-mono">{row.cons}</div>
+                    <div className="text-right font-mono">{row.up}</div>
                   </div>
                 ))}
               </div>
-            </div>
-            
-            <div className="bg-background p-8 border border-border">
-              <h3 className="text-2xl font-serif mb-6">Developer Transparency</h3>
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <Building2 className="w-6 h-6 text-primary mt-1" />
+            </TabsContent>
+
+            <TabsContent value="guaranteed" className="space-y-8">
+              <div className="grid md:grid-cols-3 gap-6">
+                {[
+                  { label: "Fixed ROI", value: "12%", sub: "/ year" },
+                  { label: "Guaranteed annual income", value: "€20,000", sub: "fixed" },
+                  { label: "Contract Duration", value: "3 years", sub: "renewable" },
+                ].map((stat, i) => (
+                  <Card key={i} className="bg-background border-border">
+                    <CardContent className="p-6 text-center">
+                      <div className="text-sm text-muted-foreground mb-1">{stat.label}</div>
+                      <div className="text-3xl font-bold text-primary font-mono">{stat.value} <span className="text-sm font-normal text-muted-foreground">{stat.sub}</span></div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+
+              <div className="border border-border rounded-lg overflow-hidden bg-background p-8 text-center">
+                <h3 className="text-2xl font-serif mb-6">Worry-Free Fixed Income</h3>
+                <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto text-left">
                   <div>
-                    <div className="font-bold">Experienced Team</div>
-                    <p className="text-sm text-muted-foreground">Over 10 years of experience building luxury villas in Bali and Lombok.</p>
+                    <h4 className="font-bold mb-4 text-green-600">Included (We Pay)</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> All Marketing & Booking Fees</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Daily Housekeeping & Staff</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Pool & Garden Maintenance</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Utilities (Water, Electricity, WiFi)</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Minor Repairs & Maintenance</li>
+                    </ul>
                   </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <DollarSign className="w-6 h-6 text-primary mt-1" />
                   <div>
-                    <div className="font-bold">Escrow Payments</div>
-                    <p className="text-sm text-muted-foreground">Funds are held in notary escrow and released only upon milestone completion.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <Calendar className="w-6 h-6 text-primary mt-1" />
-                  <div>
-                    <div className="font-bold">On-Time Delivery Guarantee</div>
-                    <p className="text-sm text-muted-foreground">Penalty clauses in contract for any construction delays.</p>
+                    <h4 className="font-bold mb-4 text-primary">Your Responsibilities</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Annual Property Tax (~€100)</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Building Insurance (~€250)</li>
+                      <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Enjoying your passive income</li>
+                    </ul>
                   </div>
                 </div>
               </div>
-              <div className="mt-8 pt-8 border-t border-border">
-                <div className="text-sm text-muted-foreground italic">
-                  "The team at Lombok Estates made the process incredibly smooth. The weekly video updates gave me total peace of mind."
+            </TabsContent>
+
+            <TabsContent value="self-managed" className="space-y-8">
+              <div className="text-center py-12 bg-background border border-border rounded-lg">
+                <h3 className="text-xl font-serif mb-4">Complete Financial Freedom</h3>
+                <p className="text-muted-foreground max-w-lg mx-auto mb-8">
+                  With the self-managed option, you keep 100% of the revenue. You are responsible for marketing, guest communication, and paying staff salaries directly.
+                </p>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto px-4">
+                  <div className="p-4 bg-muted/30 rounded-lg">
+                    <div className="text-2xl font-bold mb-1">100%</div>
+                    <div className="text-xs uppercase text-muted-foreground">Revenue</div>
+                  </div>
+                  <div className="p-4 bg-muted/30 rounded-lg">
+                    <div className="text-2xl font-bold mb-1">Flex</div>
+                    <div className="text-xs uppercase text-muted-foreground">Pricing</div>
+                  </div>
+                  <div className="p-4 bg-muted/30 rounded-lg">
+                    <div className="text-2xl font-bold mb-1">Full</div>
+                    <div className="text-xs uppercase text-muted-foreground">Control</div>
+                  </div>
+                  <div className="p-4 bg-muted/30 rounded-lg">
+                    <div className="text-2xl font-bold mb-1">DIY</div>
+                    <div className="text-xs uppercase text-muted-foreground">Marketing</div>
+                  </div>
                 </div>
-                <div className="mt-2 font-medium">– Marc D., Investor from Switzerland</div>
               </div>
+            </TabsContent>
+
+            <div className="mt-8 bg-muted/30 p-6 rounded-lg">
+              <h4 className="font-bold text-sm mb-3">Assumptions used:</h4>
+              <ul className="grid md:grid-cols-2 gap-2 text-xs text-muted-foreground">
+                <li className="flex items-start gap-2">• Medium season occupancy rates based on comparable local villas</li>
+                <li className="flex items-start gap-2">• OTA Commissions (Airbnb/Booking.com): averaged at 19%</li>
+                <li className="flex items-start gap-2">• Annual housekeeping, pool & garden maintenance: ~€6,000</li>
+                <li className="flex items-start gap-2">• Management fee: 20% of gross revenue (Revenue Share model only)</li>
+                <li className="flex items-start gap-2">• Utilities and staff costs included in operating expenses</li>
+              </ul>
             </div>
-          </div>
+            <p className="text-[10px] text-center text-muted-foreground mt-4 italic">
+              Projections are estimates and not financial advice. Full assumptions available on request.
+            </p>
+          </Tabs>
         </div>
       </section>
 
