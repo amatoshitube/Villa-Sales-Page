@@ -118,22 +118,21 @@ export default function Home() {
             <motion.h1 variants={fadeIn} className="text-6xl md:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto">
               Invest in Luxury Ocean-View Villas in Lombok
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-2xl md:text-4xl font-light text-white/90 max-w-4xl mx-auto">
-              Fully detached villas  ·  Private Pool  ·  Ocean view
-            </motion.p>
-            <div className="space-y-3 text-center">
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                Projected 25% Annual ROI
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                Freehold Available
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                3 different investment strategies
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/80 max-w-4xl mx-auto">
-                End-to-end legal & notary assistance for international buyers
-              </motion.p>
+            <div className="grid md:grid-cols-2 gap-12 w-full max-w-6xl mx-auto mt-12 px-4">
+              {/* Left Column - Property Features */}
+              <motion.div variants={fadeIn} className="flex flex-col items-start space-y-3">
+                 <p className="text-lg md:text-2xl font-light text-white/90 tracking-wide">· Fully detached villas</p>
+                 <p className="text-lg md:text-2xl font-light text-white/90 tracking-wide">· Private Pool</p>
+                 <p className="text-lg md:text-2xl font-light text-white/90 tracking-wide">· Ocean view</p>
+              </motion.div>
+
+              {/* Right Column - Investment Features */}
+              <motion.div variants={fadeIn} className="flex flex-col items-end space-y-3 text-right">
+                <p className="text-base md:text-xl font-medium text-white/95">Projected 25% Annual ROI</p>
+                <p className="text-base md:text-xl font-light text-white/90">Freehold Property</p>
+                <p className="text-base md:text-xl font-light text-white/90">3 different investment strategies</p>
+                <p className="text-sm md:text-lg font-light text-white/80 max-w-md">End-to-end legal & notary assistance for international buyers</p>
+              </motion.div>
             </div>
             <motion.div variants={fadeIn} className="pt-8">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8 py-6 h-auto rounded-none">
