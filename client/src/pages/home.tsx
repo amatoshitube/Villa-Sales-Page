@@ -294,7 +294,7 @@ export default function Home() {
               </motion.div>
 
               {/* Thumbnails */}
-              <div className="grid grid-cols-6 gap-2">
+              <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
                 {galleryImages.map((img, index) => (
                   <button
                     key={index}
