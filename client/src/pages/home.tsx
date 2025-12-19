@@ -118,23 +118,15 @@ export default function Home() {
             <motion.h1 variants={fadeIn} className="text-6xl md:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto">
               Invest in Luxury Ocean-View Villas in Lombok
             </motion.h1>
-            <motion.p variants={fadeIn} className="text-2xl md:text-4xl font-light text-white/90 max-w-4xl mx-auto">
-              Fully detached villas  ·  Private Pool  ·  Ocean view
-            </motion.p>
-            <div className="space-y-3 text-center">
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                Projected 25% Annual ROI
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                Freehold Available
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/90 max-w-4xl mx-auto">
-                3 different investment strategies
-              </motion.p>
-              <motion.p variants={fadeIn} className="text-lg md:text-xl font-light text-white/80 max-w-4xl mx-auto">
-                End-to-end legal & notary assistance for international buyers
-              </motion.p>
-            </div>
+            
+            <motion.div variants={fadeIn} className="relative py-4">
+              <span className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-[1px] bg-white/30" />
+              <p className="text-xl md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto mt-2">
+                Fully detached villas <span className="mx-3 opacity-50">|</span> Private Pool <span className="mx-3 opacity-50">|</span> Ocean view
+              </p>
+              <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-[1px] bg-white/30" />
+            </motion.div>
+
             <motion.div variants={fadeIn} className="pt-8">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8 py-6 h-auto rounded-none">
                 Request Full Brochure & ROI Details
