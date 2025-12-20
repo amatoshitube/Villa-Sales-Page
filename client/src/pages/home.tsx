@@ -28,6 +28,10 @@ import masterBedroomOceanImage from "@assets/16_1766088823681.png";
 import poolTeraceImage from "@assets/9_1766089901521.jpg";
 import bathroomLuxuryImage from "@assets/14_1766089901521.png";
 
+import groundFloorPlan from "@assets/image_1766222238773.png";
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { Download, ZoomIn } from "lucide-react";
+
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
   email: z.string().email("Invalid email address"),
@@ -302,6 +306,46 @@ export default function Home() {
                     />
                   </button>
                 ))}
+              </div>
+
+              {/* Floor Plan */}
+              <div className="pt-8">
+                <h3 className="font-serif text-xl mb-4">Floor Plan</h3>
+                <div className="flex items-start gap-6">
+                  <div className="w-32 h-32 bg-white p-2 border border-border shadow-sm rounded-sm shrink-0">
+                    <img 
+                      src={groundFloorPlan} 
+                      alt="Ground Floor Plan Mini Preview" 
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-3">
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <Button variant="outline" size="sm" className="w-full justify-start gap-2">
+                          <ZoomIn className="w-4 h-4" />
+                          View / Zoom
+                        </Button>
+                      </DialogTrigger>
+                      <DialogContent className="max-w-4xl w-full h-[90vh] p-0 overflow-hidden bg-white/95 backdrop-blur-xl border-none">
+                        <div className="w-full h-full p-4 flex items-center justify-center">
+                          <img 
+                            src={groundFloorPlan} 
+                            alt="Ground Floor Plan Full View" 
+                            className="max-w-full max-h-full object-contain"
+                          />
+                        </div>
+                      </DialogContent>
+                    </Dialog>
+                    
+                    <Button variant="outline" size="sm" className="w-full justify-start gap-2" asChild>
+                      <a href={groundFloorPlan} download="Lombok_Villa_Floor_Plan.png">
+                        <Download className="w-4 h-4" />
+                        Download PDF
+                      </a>
+                    </Button>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
