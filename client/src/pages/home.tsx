@@ -518,7 +518,7 @@ export default function Home() {
             <TabsContent value="guaranteed" className="space-y-8">
               <div className="grid md:grid-cols-3 gap-6">
                 {[
-                  { label: "Fixed ROI", value: "12%", sub: "/ year" },
+                  { label: "Estimated Net Yield *", value: "8.3%", sub: "" },
                   { label: "Guaranteed annual income", value: "€20,000", sub: "fixed" },
                   { label: "Contract Duration", value: "3 years", sub: "renewable" },
                 ].map((stat, i) => (
