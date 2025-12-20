@@ -437,15 +437,15 @@ export default function Home() {
                   <div className="text-right">Upside</div>
                 </div>
                 {[
-                  { label: "ADR gross", cons: "140", up: "180" },
-                  { label: "ADR after OTA (18%)", cons: "115", up: "147.60" },
+                  { label: "ADR gross", cons: "140 €", up: "180 €" },
+                  { label: "ADR after OTA (18%)", cons: "115 €", up: "148 €" },
                   { label: "Occupancy", cons: "65%", up: "85%" },
-                  { label: "Net revenue after OTA", cons: "€27,236", up: "€45,793" },
-                  { label: "Operating costs", cons: "€7,000", up: "€7,000" },
-                  { label: "Management fee", cons: "€4,047", up: "€7,759" },
-                  { label: "Net income", cons: "€16,189", up: "€31,034", highlight: true },
-                  { label: "Estimated Net Yield *", cons: "6.6%", up: "12.7%", highlight: true },
-                  { label: "Total Return", cons: "7.3%", up: "13.7%" },
+                  { label: "Net revenue after OTA", cons: "€27.236", up: "€45.793" },
+                  { label: "Operating costs", cons: "€6.000", up: "€5.000" },
+                  { label: "Management fee", cons: "€4.247", up: "€8.159" },
+                  { label: "Net income", cons: "€16.989", up: "€32.634", highlight: true },
+                  { label: "Estimated Net Yield *", cons: "6,9%", up: "13,3%", highlight: true },
+                  { label: "Total Return", cons: "7,6%", up: "14,4%", highlight: true },
                 ].map((row, i) => (
                   <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 text-sm ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
                     <div className={row.highlight ? "text-primary" : "text-muted-foreground"}>{row.label}</div>
@@ -525,11 +525,11 @@ export default function Home() {
             </TabsContent>
 
             <div className="mt-8 p-6 rounded-lg border border-border/50 bg-blue-50/30 dark:bg-blue-950/20">
-              <h4 className="font-bold text-sm mb-3 text-primary">* What does "Estimated Net Yield" include?</h4>
-              <ul className="space-y-2 text-xs text-muted-foreground">
-                <li className="flex items-start gap-2">✓ OTA fees (18%)</li>
-                <li className="flex items-start gap-2">✓ Operating costs</li>
-                <li className="flex items-start gap-2">✓ Management fee (20% of operating profit)</li>
+              <h4 className="font-bold text-sm mb-4 text-primary">* What does "Estimated Net Yield" include?</h4>
+              <ul className="space-y-2 text-xs text-muted-foreground ml-2">
+                <li>✓ OTA fees (18%)</li>
+                <li>✓ Operating costs</li>
+                <li>✓ Management fee (20% of operating profit)</li>
               </ul>
               <p className="text-[10px] mt-3 text-muted-foreground italic">
                 Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
@@ -540,7 +540,7 @@ export default function Home() {
               <h4 className="font-bold text-sm mb-3">Assumptions used:</h4>
               <ul className="grid md:grid-cols-2 gap-2 text-xs text-muted-foreground">
                 <li className="flex items-start gap-2">• Medium season occupancy rates based on comparable local villas</li>
-                <li className="flex items-start gap-2">• OTA Commissions (Airbnb/Booking.com): averaged at 19%</li>
+                <li className="flex items-start gap-2">• OTA Commissions (Airbnb/Booking.com): averaged at 18%</li>
                 <li className="flex items-start gap-2">• Annual housekeeping, pool & garden maintenance: ~€6,000</li>
                 <li className="flex items-start gap-2">• Management fee: 20% of gross revenue (Revenue Share model only)</li>
                 <li className="flex items-start gap-2">• Utilities and staff costs included in operating expenses</li>
