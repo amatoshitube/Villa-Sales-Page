@@ -416,9 +416,9 @@ export default function Home() {
               {/* KPIs */}
               <div className="grid md:grid-cols-3 gap-6">
                 {[
-                  { label: "Projected ROI range", value: "20-25%", sub: "/ year" },
-                  { label: "Projected annual net income", value: "€27k-32k", sub: "" },
-                  { label: "Payback / break-even estimate", value: "7 years", sub: "" },
+                  { label: "Projected ROI range", value: "6.6% - 12.7%", sub: "/ year" },
+                  { label: "Projected annual net income", value: "€16k-31k", sub: "" },
+                  { label: "Payback / break-even estimate", value: "8-15 years", sub: "" },
                 ].map((stat, i) => (
                   <Card key={i} className="bg-background border-border">
                     <CardContent className="p-6 text-center">
@@ -437,13 +437,15 @@ export default function Home() {
                   <div className="text-right">Upside</div>
                 </div>
                 {[
-                  { label: "Avg Nightly Rate (ADR)", cons: "€182", up: "€210" },
-                  { label: "Occupancy %", cons: "70%", up: "85%" },
-                  { label: "Gross revenue / year", cons: "€36,000", up: "€48,000" },
-                  { label: "Operating costs", cons: "€8,000", up: "€8,000" },
-                  { label: "Management fee (20%)", cons: "€5,600", up: "€8,000" },
-                  { label: "Net income / year", cons: "€27,000", up: "€32,000", highlight: true },
-                  { label: "ROI % / year", cons: "20%", up: "25%", highlight: true },
+                  { label: "ADR gross", cons: "140", up: "180" },
+                  { label: "ADR after OTA (18%)", cons: "115", up: "147.60" },
+                  { label: "Occupancy", cons: "65%", up: "85%" },
+                  { label: "Net revenue after OTA", cons: "€27,236", up: "€45,793" },
+                  { label: "Operating costs", cons: "€7,000", up: "€7,000" },
+                  { label: "Management fee", cons: "€4,047", up: "€7,759" },
+                  { label: "Net income", cons: "€16,189", up: "€31,034", highlight: true },
+                  { label: "ROI", cons: "6.6%", up: "12.7%", highlight: true },
+                  { label: "Total Return", cons: "7.3%", up: "13.7%" },
                 ].map((row, i) => (
                   <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 text-sm ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
                     <div className={row.highlight ? "text-primary" : "text-muted-foreground"}>{row.label}</div>
