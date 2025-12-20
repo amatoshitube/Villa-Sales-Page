@@ -29,8 +29,16 @@ import poolTeraceImage from "@assets/9_1766089901521.jpg";
 import bathroomLuxuryImage from "@assets/14_1766089901521.png";
 
 import groundFloorPlan from "@assets/image_1766222238773.png";
+import firstFloorPlan from "@assets/image_1766222264738.png";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { Download, ZoomIn } from "lucide-react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -327,14 +335,27 @@ export default function Home() {
                           View / Zoom
                         </Button>
                       </DialogTrigger>
-                      <DialogContent className="max-w-4xl w-full h-[90vh] p-0 overflow-hidden bg-white/95 backdrop-blur-xl border-none">
-                        <div className="w-full h-full p-4 flex items-center justify-center">
-                          <img 
-                            src={groundFloorPlan} 
-                            alt="Ground Floor Plan Full View" 
-                            className="max-w-full max-h-full object-contain"
-                          />
-                        </div>
+                      <DialogContent className="max-w-5xl w-full h-[90vh] p-0 overflow-hidden bg-white/95 backdrop-blur-xl border-none flex items-center justify-center">
+                         <Carousel className="w-full max-w-4xl">
+                          <CarouselContent>
+                            <CarouselItem className="flex items-center justify-center h-[80vh] p-4">
+                              <img 
+                                src={groundFloorPlan} 
+                                alt="Ground Floor Plan" 
+                                className="max-w-full max-h-full object-contain"
+                              />
+                            </CarouselItem>
+                            <CarouselItem className="flex items-center justify-center h-[80vh] p-4">
+                              <img 
+                                src={firstFloorPlan} 
+                                alt="First Floor Plan" 
+                                className="max-w-full max-h-full object-contain"
+                              />
+                            </CarouselItem>
+                          </CarouselContent>
+                          <CarouselPrevious className="-left-4 lg:-left-12" />
+                          <CarouselNext className="-right-4 lg:-right-12" />
+                        </Carousel>
                       </DialogContent>
                     </Dialog>
                     
