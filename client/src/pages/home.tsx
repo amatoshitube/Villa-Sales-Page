@@ -28,8 +28,8 @@ import masterBedroomOceanImage from "@assets/16_1766088823681.png";
 import poolTeraceImage from "@assets/9_1766089901521.jpg";
 import bathroomLuxuryImage from "@assets/14_1766089901521.png";
 
-import groundFloorPlan from "@assets/image_1766222238773.png";
-import firstFloorPlan from "@assets/image_1766222264738.png";
+import groundFloorPlan from "@assets/image_1766224338258.png";
+import firstFloorPlan from "@assets/image_1766224348470.png";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { Download, ZoomIn } from "lucide-react";
 import {
@@ -268,7 +268,7 @@ export default function Home() {
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Living Area</div>
                 </div>
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">30m²</div>
+                  <div className="text-2xl font-serif font-bold text-primary">32m²</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Deck</div>
                 </div>
                 <div className="text-center p-4 border border-border">
@@ -358,13 +358,6 @@ export default function Home() {
                         </Carousel>
                       </DialogContent>
                     </Dialog>
-                    
-                    <Button variant="outline" size="sm" className="w-full justify-start gap-2" asChild>
-                      <a href={groundFloorPlan} download="Lombok_Villa_Floor_Plan.png">
-                        <Download className="w-4 h-4" />
-                        Download PDF
-                      </a>
-                    </Button>
                   </div>
                 </div>
               </div>
