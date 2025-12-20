@@ -416,9 +416,9 @@ export default function Home() {
               {/* KPIs */}
               <div className="grid md:grid-cols-3 gap-6">
                 {[
-                  { label: "Projected ROI range", value: "6.6% - 12.7%", sub: "/ year" },
-                  { label: "Projected annual net income", value: "€16k-31k", sub: "" },
-                  { label: "Payback / break-even estimate", value: "8-15 years", sub: "" },
+                  { label: "Estimated Net Yield *", value: "13.3%", sub: "" },
+                  { label: "Projected annual net income", value: "32 k", sub: "" },
+                  { label: "Payback / break-even estimate", value: "7 years", sub: "" },
                 ].map((stat, i) => (
                   <Card key={i} className="bg-background border-border">
                     <CardContent className="p-6 text-center">
