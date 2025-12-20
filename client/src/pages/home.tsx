@@ -444,7 +444,7 @@ export default function Home() {
                   { label: "Operating costs", cons: "€7,000", up: "€7,000" },
                   { label: "Management fee", cons: "€4,047", up: "€7,759" },
                   { label: "Net income", cons: "€16,189", up: "€31,034", highlight: true },
-                  { label: "ROI", cons: "6.6%", up: "12.7%", highlight: true },
+                  { label: "Estimated Net Yield *", cons: "6.6%", up: "12.7%", highlight: true },
                   { label: "Total Return", cons: "7.3%", up: "13.7%" },
                 ].map((row, i) => (
                   <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 text-sm ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
@@ -524,7 +524,19 @@ export default function Home() {
               </div>
             </TabsContent>
 
-            <div className="mt-8 bg-muted/30 p-6 rounded-lg">
+            <div className="mt-8 p-6 rounded-lg border border-border/50 bg-blue-50/30 dark:bg-blue-950/20">
+              <h4 className="font-bold text-sm mb-3 text-primary">* What does "Estimated Net Yield" include?</h4>
+              <ul className="space-y-2 text-xs text-muted-foreground">
+                <li className="flex items-start gap-2">✓ OTA fees (18%)</li>
+                <li className="flex items-start gap-2">✓ Operating costs</li>
+                <li className="flex items-start gap-2">✓ Management fee (20% of operating profit)</li>
+              </ul>
+              <p className="text-[10px] mt-3 text-muted-foreground italic">
+                Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
+              </p>
+            </div>
+
+            <div className="mt-6 bg-muted/30 p-6 rounded-lg">
               <h4 className="font-bold text-sm mb-3">Assumptions used:</h4>
               <ul className="grid md:grid-cols-2 gap-2 text-xs text-muted-foreground">
                 <li className="flex items-start gap-2">• Medium season occupancy rates based on comparable local villas</li>
