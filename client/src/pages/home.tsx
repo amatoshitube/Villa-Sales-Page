@@ -260,8 +260,9 @@ export default function Home() {
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Deck</div>
                 </div>
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">13%</div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Est. Net Yield</div>
+                  <div className="text-2xl font-serif font-bold text-primary">€245,000</div>
+                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Price</div>
+                  <div className="text-[11px] text-muted-foreground mt-3">Payment schedule and contract terms available in the brochure.</div>
                 </div>
               </div>
             </div>
