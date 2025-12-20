@@ -260,7 +260,7 @@ export default function Home() {
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Deck</div>
                 </div>
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">12-15%</div>
+                  <div className="text-2xl font-serif font-bold text-primary">13%</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Est. Yield</div>
                 </div>
               </div>
