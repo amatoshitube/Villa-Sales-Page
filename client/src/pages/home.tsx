@@ -612,32 +612,178 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
+      {/* Trust, Legal & Purchase Process */}
       <section className="py-24 bg-background">
-        <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-4xl">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-serif mb-4">Don't Miss the Opportunity</h2>
-            <p className="text-xl text-muted-foreground">
-              Only 4 units remaining in Phase 1 at pre-construction prices.
-            </p>
+        <div className="container mx-auto px-8 md:px-12 lg:px-20">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-serif mb-4">Trust, Legal & Purchase Process</h2>
+            <p className="text-muted-foreground text-lg">Clear steps, transparent documentation, and end-to-end support for international buyers.</p>
           </div>
 
-          <div className="bg-card p-8 md:p-12 border border-border shadow-lg">
-            <div className="grid md:grid-cols-2 gap-12">
-              <div className="space-y-6">
-                <h3 className="text-2xl font-serif">Get the Investment Deck</h3>
-                <p className="text-muted-foreground">
-                  Receive our comprehensive brochure including:
-                </p>
-                <ul className="space-y-3">
-                  <li className="flex items-center gap-2 text-sm"><Check className="w-4 h-4 text-primary" /> Full Floor Plans</li>
-                  <li className="flex items-center gap-2 text-sm"><Check className="w-4 h-4 text-primary" /> Detailed ROI Projections</li>
-                  <li className="flex items-center gap-2 text-sm"><Check className="w-4 h-4 text-primary" /> Location Analysis</li>
-                  <li className="flex items-center gap-2 text-sm"><Check className="w-4 h-4 text-primary" /> Legal Guide for Foreigners</li>
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {/* Box 1 - Legal & Notary */}
+            <Card className="bg-card border-border flex flex-col h-full">
+              <CardHeader>
+                <CardTitle className="font-serif text-2xl">Legal & Notary (International Buyers)</CardTitle>
+                <CardDescription className="text-muted-foreground mt-2">
+                  We guide you through the full legal process with clear documentation and notary support.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow space-y-6">
+                <ul className="space-y-3 text-sm">
+                  <li className="flex items-start gap-3">
+                    <ShieldCheck className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Ownership structure explained (freehold/leasehold options and eligibility)</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <ShieldCheck className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Certified notary support for contracts and official steps</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <ShieldCheck className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Due diligence document package shared before signing</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <ShieldCheck className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Contract clarity + payment schedule explained in plain English</span>
+                  </li>
                 </ul>
-              </div>
+                <div className="mt-auto pt-4">
+                  <Button 
+                    className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
+                    onClick={() => {
+                      document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" });
+                    }}
+                  >
+                    Get Legal Steps (PDF)
+                  </Button>
+                  <p className="text-[10px] text-center mt-2 text-muted-foreground">Delivered by email in 2 minutes.</p>
+                  <div className="text-center mt-3">
+                     <a href="#" className="text-xs text-primary hover:underline">Prefer WhatsApp? Message us →</a>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
 
-              <Form {...form}>
+            {/* Box 2 - Build Timeline */}
+            <Card className="bg-card border-border flex flex-col h-full">
+              <CardHeader>
+                <CardTitle className="font-serif text-2xl">Build Timeline (Estimated)</CardTitle>
+                <CardDescription className="text-muted-foreground mt-2">
+                  Transparent milestones so you know what happens and when.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow space-y-6">
+                <ul className="space-y-3 text-sm">
+                  <li className="flex items-start gap-3">
+                    <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Site preparation</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Structural works</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>MEP (electrical & plumbing)</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Finishes & furnishing</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <span>Final inspection & handover</span>
+                  </li>
+                </ul>
+                <p className="text-[11px] text-muted-foreground italic border-l-2 border-primary/20 pl-3 py-1">
+                  Timeline is an estimate and may vary due to permits, weather, and construction scheduling. Full milestones shared in the brochure.
+                </p>
+                <div className="mt-auto pt-4">
+                  <Button 
+                    variant="outline" 
+                    className="w-full border-primary text-primary hover:bg-primary hover:text-white"
+                    onClick={() => {
+                      document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" });
+                    }}
+                  >
+                    Request Milestone Plan
+                  </Button>
+                   <p className="text-[10px] text-center mt-2 text-muted-foreground">We’ll email the estimated timeline + key milestones.</p>
+                   <div className="text-center mt-3">
+                     <a href="#" className="text-xs text-primary hover:underline">Ask on WhatsApp →</a>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Box 3 - Step-by-Step Process */}
+            <Card className="bg-card border-border flex flex-col h-full">
+              <CardHeader>
+                <CardTitle className="font-serif text-2xl">Step-by-Step Process</CardTitle>
+                <CardDescription className="text-muted-foreground mt-2">
+                  A simple, guided flow from brochure to handover.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow space-y-6">
+                <ol className="space-y-4 text-sm list-none ml-0">
+                  <li className="flex gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">1</span>
+                    <span>Request the brochure & ROI model (2 minutes)</span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">2</span>
+                    <span>Private call (availability + best strategy for you)</span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">3</span>
+                    <span>Reserve your unit (refundable / non-refundable once you decide)</span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">4</span>
+                    <span>Contract + notary (documents, due diligence, signatures)</span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">5</span>
+                    <span>Handover + management setup (ready to rent)</span>
+                  </li>
+                </ol>
+                <div className="mt-auto pt-4">
+                  <Button className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white">
+                    WhatsApp: Check Availability
+                  </Button>
+                  <p className="text-[10px] text-center mt-2 text-muted-foreground">We confirm within 24 hours.</p>
+                  <div className="text-center mt-3">
+                     <button 
+                       onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
+                       className="text-xs text-primary hover:underline"
+                     >
+                       Or request brochure by email →
+                     </button>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+          
+          <div className="text-center border-t border-border pt-8 mt-12">
+            <h3 className="text-lg font-medium mb-2">Get documents by email or message us on WhatsApp — your choice.</h3>
+            <p className="text-sm text-muted-foreground">
+              Email: brochure + ROI model + legal steps • WhatsApp: availability + quick answers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Final Contact Form Section (Hidden anchor for scrolls) */}
+      <div id="contact-form" className="bg-muted/30 py-16">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
+           <div className="bg-card p-8 border border-border shadow-sm rounded-lg">
+             <div className="text-center mb-6">
+               <h3 className="text-2xl font-serif">Request Full Information Package</h3>
+               <p className="text-muted-foreground text-sm mt-2">Enter your details to receive the brochure, ROI model, and legal guide.</p>
+             </div>
+             <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
                   <FormField
                     control={form.control}
@@ -679,14 +825,13 @@ export default function Home() {
                     )}
                   />
                   <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg">
-                    Download Brochure Now
+                    Send Me The Package
                   </Button>
                 </form>
               </Form>
-            </div>
-          </div>
+           </div>
         </div>
-      </section>
+      </div>
 
       {/* Footer */}
       <footer className="bg-foreground text-white py-12 border-t border-white/10">
