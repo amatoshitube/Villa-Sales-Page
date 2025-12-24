@@ -761,21 +761,22 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            
            {/* Scarcity Strip attached to top of card - ELEGANT DARK VERSION */}
-           <div className="bg-primary border-b-0 rounded-t-lg p-4 flex flex-col sm:flex-row justify-between items-center px-6 gap-3 shadow-md">
-              <div className="flex flex-col gap-1">
+           <div className="bg-primary border-b-0 rounded-t-lg p-5 flex flex-col items-center justify-center gap-4 shadow-md text-center">
+              <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-white">
                  <div className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
-                    <span className="text-sm font-medium text-white tracking-wide">
+                    <span className="text-sm font-semibold tracking-wide uppercase">
                       Only 2 villas remaining
                     </span>
                  </div>
-                 <p className="text-xs text-white/70 pl-3.5">
-                   Guaranteed Return: <span className="text-white font-medium">1 slot left</span>
+                 <span className="hidden sm:inline text-white/40">•</span>
+                 <p className="text-sm text-white/90">
+                   Guaranteed Return: <span className="font-semibold text-white">1 slot left</span>
                  </p>
               </div>
               <Button 
                 size="sm" 
-                className="w-full sm:w-auto bg-white hover:bg-white/90 text-primary border-0 h-9 text-xs font-bold px-5 uppercase tracking-wider"
+                className="bg-white hover:bg-white/90 text-primary border-0 h-8 text-xs font-bold px-6 uppercase tracking-wider rounded-full"
                 onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
               >
                  Check Availability <ArrowRight className="w-3 h-3 ml-2" />
@@ -785,7 +786,7 @@ export default function Home() {
            <div className="bg-card p-8 border border-border shadow-sm rounded-b-lg rounded-tr-lg relative overflow-hidden -mt-[1px]">
              
              <div className="text-center mb-6">
-               <h3 className="text-2xl">Request the Brochure + ROI Model (PDF)</h3>
+               <h3 className="text-2xl font-sans font-semibold text-foreground">Request the Brochure + ROI Model (PDF)</h3>
                <p className="text-muted-foreground text-sm mt-2">Includes: ROI scenarios, assumptions, legal steps, and floor plan preview.</p>
              </div>
              <Form {...form}>
