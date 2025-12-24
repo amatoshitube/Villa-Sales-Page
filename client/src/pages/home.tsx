@@ -30,6 +30,7 @@ import bathroomLuxuryImage from "@assets/14_1766089901521.png";
 
 import groundFloorPlan from "@assets/image_1766224338258.png";
 import firstFloorPlan from "@assets/image_1766224348470.png";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { Download, ZoomIn } from "lucide-react";
 import {
@@ -43,7 +44,10 @@ import {
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
   email: z.string().email("Invalid email address"),
-  phone: z.string().min(6, "Phone number is required"),
+  phone: z.string().optional(),
+  preferredContact: z.enum(["email", "whatsapp"], {
+    required_error: "Please select a preferred contact method",
+  }),
 });
 
 export default function Home() {
@@ -72,6 +76,7 @@ export default function Home() {
       name: "",
       email: "",
       phone: "",
+      preferredContact: "email",
     },
   });
 
@@ -850,8 +855,9 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            <div className="bg-card p-8 border border-border shadow-sm rounded-lg">
              <div className="text-center mb-6">
-               <h3 className="text-2xl">Request Full Information Package</h3>
-               <p className="text-muted-foreground text-sm mt-2">Enter your details to receive the brochure, ROI model, and legal guide.</p>
+               <p className="text-sm font-medium text-red-600 mb-2">Only 2 villas remaining (Guaranteed Return: 1 slot left)</p>
+               <h3 className="text-2xl">Request the Brochure + ROI Model (PDF)</h3>
+               <p className="text-muted-foreground text-sm mt-2">Includes: ROI scenarios, assumptions, legal steps, and floor plan preview.</p>
              </div>
              <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
@@ -886,7 +892,7 @@ export default function Home() {
                     name="phone"
                     render={({ field }) => (
                       <FormItem>
-                        <Label>WhatsApp / Phone</Label>
+                        <Label>WhatsApp (optional)</Label>
                         <FormControl>
                           <Input placeholder="+1 234 567 890" {...field} className="bg-background" />
                         </FormControl>
@@ -894,9 +900,46 @@ export default function Home() {
                       </FormItem>
                     )}
                   />
-                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg">
-                    Send Me The Package
-                  </Button>
+                  <FormField
+                    control={form.control}
+                    name="preferredContact"
+                    render={({ field }) => (
+                      <FormItem className="space-y-3">
+                        <Label>Preferred contact</Label>
+                        <FormControl>
+                          <RadioGroup
+                            onValueChange={field.onChange}
+                            defaultValue={field.value}
+                            className="flex flex-col space-y-1"
+                          >
+                            <FormItem className="flex items-center space-x-3 space-y-0">
+                              <FormControl>
+                                <RadioGroupItem value="email" />
+                              </FormControl>
+                              <Label className="font-normal">
+                                Email
+                              </Label>
+                            </FormItem>
+                            <FormItem className="flex items-center space-x-3 space-y-0">
+                              <FormControl>
+                                <RadioGroupItem value="whatsapp" />
+                              </FormControl>
+                              <Label className="font-normal">
+                                WhatsApp
+                              </Label>
+                            </FormItem>
+                          </RadioGroup>
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  <div className="pt-2">
+                    <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg">
+                      Send Me The Package
+                    </Button>
+                    <p className="text-[10px] text-center mt-2 text-muted-foreground">We reply within 24h • No spam • Unsubscribe anytime</p>
+                  </div>
                 </form>
               </Form>
            </div>
