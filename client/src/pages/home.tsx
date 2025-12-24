@@ -784,12 +784,11 @@ export default function Home() {
       </section>
 
       {/* Scarcity Section - Full-Width Strip */}
-      <section className="relative py-16 md:py-20 border-y border-border/50">
-        <div className="absolute inset-0 bg-gradient-to-r from-red-50 via-background to-red-50" />
+      <section className="relative py-16 md:py-20 border-y border-border/50 bg-primary/5">
         <div className="relative">
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div className="space-y-8">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div className="space-y-6">
                 <div>
                   <span className="inline-block px-3 py-1 bg-red-500/10 text-red-600 text-xs font-bold tracking-widest uppercase rounded-full">
                     Limited Availability
@@ -802,45 +801,48 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="space-y-4">
-                  <h3 className="text-base font-medium">Next Steps</h3>
+                <div className="flex flex-col md:flex-row gap-6 text-sm text-muted-foreground pt-2">
                   {[
-                    "Check availability (WhatsApp or email)",
-                    "15-min private call (choose your best strategy)",
-                    "Reserve your unit (terms confirmed in writing before payment)"
+                    "Check availability",
+                    "15-min private call",
+                    "Reserve your unit"
                   ].map((step, i) => (
-                    <div key={i} className="flex gap-3 items-start">
+                    <div key={i} className="flex items-center gap-2">
                       <span className="flex-shrink-0 w-5 h-5 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">
                         {i + 1}
                       </span>
-                      <p className="text-sm text-muted-foreground leading-relaxed">{step}</p>
+                      <span className="font-medium text-foreground/80 whitespace-nowrap">{step}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="space-y-4 flex flex-col justify-start">
-                <Button 
-                  size="lg"
-                  className="w-full md:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white h-12 text-base shadow-md"
-                  onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
-                >
-                  WhatsApp: Check Availability (24h)
-                </Button>
-                <Button 
-                  variant="outline" 
-                  size="lg"
-                  className="w-full md:w-auto h-11"
-                  onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
-                >
-                  Request Brochure (Email)
-                </Button>
-                
-                <div className="flex items-center gap-2 mt-2">
-                  <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-                  <p className="text-[10px] text-muted-foreground">
-                    Availability changes fast. We confirm within 24 hours.
-                  </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-end items-center">
+                <div className="w-full sm:w-auto space-y-4">
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <Button 
+                      size="lg"
+                      className="w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white h-12 text-base shadow-md px-8"
+                      onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
+                    >
+                      WhatsApp: Check Availability (24h)
+                    </Button>
+                    <Button 
+                      variant="outline" 
+                      size="lg"
+                      className="w-full sm:w-auto h-12 px-8 bg-transparent border-primary/20 hover:bg-primary/5"
+                      onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
+                    >
+                      Request Brochure (Email)
+                    </Button>
+                  </div>
+                  
+                  <div className="flex items-center justify-end gap-2 text-right w-full">
+                    <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+                    <p className="text-[10px] text-muted-foreground">
+                      Availability changes fast. We confirm within 24 hours.
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
