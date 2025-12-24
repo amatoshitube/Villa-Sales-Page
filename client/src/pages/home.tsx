@@ -760,22 +760,25 @@ export default function Home() {
       <div id="contact-form" className="bg-muted/30 pb-24 pt-4">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            
-           {/* Scarcity Strip attached to top of card */}
-           <div className="bg-red-50 border border-red-100 border-b-0 rounded-t-lg p-3 flex justify-between items-center px-6">
-              <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+           {/* Scarcity Strip attached to top of card - ELEGANT DARK VERSION */}
+           <div className="bg-primary border-b-0 rounded-t-lg p-4 flex flex-col sm:flex-row justify-between items-center px-6 gap-3 shadow-md">
+              <div className="flex flex-col gap-1">
                  <div className="flex items-center gap-2">
-                    <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
-                    <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Only 2 villas remaining</span>
+                    <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+                    <span className="text-sm font-medium text-white tracking-wide">
+                      Only 2 villas remaining
+                    </span>
                  </div>
-                 <span className="hidden sm:inline text-red-300">|</span>
-                 <span className="text-xs text-red-600/80 font-medium">Guaranteed Return: 1 slot left</span>
+                 <p className="text-xs text-white/70 pl-3.5">
+                   Guaranteed Return: <span className="text-white font-medium">1 slot left</span>
+                 </p>
               </div>
               <Button 
                 size="sm" 
-                className="bg-red-600 hover:bg-red-700 text-white border-0 h-8 text-xs px-4 shadow-none"
+                className="w-full sm:w-auto bg-white hover:bg-white/90 text-primary border-0 h-9 text-xs font-bold px-5 uppercase tracking-wider"
                 onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
               >
-                 Check Availability <ArrowRight className="w-3 h-3 ml-1" />
+                 Check Availability <ArrowRight className="w-3 h-3 ml-2" />
               </Button>
            </div>
 
