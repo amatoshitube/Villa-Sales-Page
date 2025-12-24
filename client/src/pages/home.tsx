@@ -157,7 +157,7 @@ export default function Home() {
         </div>
         <div className="container relative z-10 mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif mb-8 text-white">Why This Investment Is Unique</h2>
+            <h2 className="text-4xl mb-8 text-white">Why This Investment Is Unique</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
@@ -221,7 +221,7 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
-              <h2 className="text-4xl md:text-5xl font-serif leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
+              <h2 className="text-4xl md:text-5xl leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
               <p className="text-lg text-muted-foreground">
                 Luxury tropical villas engineered for privacy, durability, and high rental demand.
               </p>
@@ -264,15 +264,15 @@ export default function Home() {
 
               <div className="grid grid-cols-3 gap-6 pt-6">
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">140m²</div>
+                  <div className="text-2xl font-bold text-primary">140m²</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Living Area</div>
                 </div>
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">32m²</div>
+                  <div className="text-2xl font-bold text-primary">32m²</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Deck</div>
                 </div>
                 <div className="text-center p-4 border border-border">
-                  <div className="text-2xl font-serif font-bold text-primary">€245,000</div>
+                  <div className="text-2xl font-bold text-primary">€245,000</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Price</div>
                   <div className="text-[11px] text-muted-foreground mt-3">Payment schedule and contract terms available in the brochure.</div>
                 </div>
@@ -318,7 +318,7 @@ export default function Home() {
 
               {/* Floor Plan */}
               <div className="pt-8">
-                <h3 className="font-serif text-xl mb-4">Floor Plan</h3>
+                <h3 className="text-xl mb-4">Floor Plan</h3>
                 <div className="flex items-start gap-6">
                   <div className="w-32 h-32 bg-white p-2 border border-border shadow-sm rounded-sm shrink-0">
                     <img 
@@ -370,7 +370,7 @@ export default function Home() {
       <section className="py-24 bg-primary text-primary-foreground">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif text-white mb-4">Investment Strategies</h2>
+            <h2 className="text-4xl text-white mb-4">Investment Strategies</h2>
             <p className="text-primary-foreground/80">Choose the management model that fits your portfolio goals.</p>
           </div>
 
@@ -378,7 +378,7 @@ export default function Home() {
             {/* Option 1 */}
             <Card className="bg-white/5 border-white/10 text-white backdrop-blur-sm">
               <CardHeader>
-                <CardTitle className="font-serif text-2xl">Self Management</CardTitle>
+                <CardTitle className="text-2xl">Self Management</CardTitle>
                 <CardDescription className="text-white/60">Maximum Control</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
@@ -398,7 +398,7 @@ export default function Home() {
             {/* Option 2 */}
             <Card className="bg-accent text-accent-foreground border-none shadow-2xl relative overflow-hidden">
               <CardHeader>
-                <CardTitle className="font-serif text-2xl">Revenue Share</CardTitle>
+                <CardTitle className="text-2xl">Revenue Share</CardTitle>
                 <CardDescription className="text-accent-foreground/70">Passive Income</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
@@ -422,7 +422,7 @@ export default function Home() {
                 <p className="text-[11px] text-white/70 leading-tight">2 villas remaining • Guaranteed Return available for 1 villa only. Allocation is first-come, first-served.</p>
               </div>
               <CardHeader className="pt-4">
-                <CardTitle className="font-serif text-2xl">Guaranteed Return</CardTitle>
+                <CardTitle className="text-2xl">Guaranteed Return</CardTitle>
                 <CardDescription className="text-white/60">Predictable cashflow</CardDescription>
               </CardHeader>
               <CardContent className="space-y-6">
@@ -458,7 +458,7 @@ export default function Home() {
       <section className="py-24 bg-card">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-serif mb-4">ROI & Cashflow Scenarios</h2>
+            <h2 className="text-4xl mb-4">ROI & Cashflow Scenarios</h2>
             <p className="text-muted-foreground">Numbers you can verify. Conservative vs Upside scenarios.</p>
           </div>
 
@@ -532,7 +532,7 @@ export default function Home() {
               </div>
 
               <div className="border border-border rounded-lg overflow-hidden bg-background p-8 text-center">
-                <h3 className="text-2xl font-serif mb-6">Worry-Free Fixed Income</h3>
+                <h3 className="text-2xl mb-6">Worry-Free Fixed Income</h3>
                 <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto text-left">
                   <div>
                     <h4 className="font-bold mb-4 text-green-600">Included (We Pay)</h4>
@@ -558,7 +558,7 @@ export default function Home() {
 
             <TabsContent value="self-managed" className="space-y-8">
               <div className="text-center py-12 bg-background border border-border rounded-lg">
-                <h3 className="text-xl font-serif mb-4">Complete Financial Freedom</h3>
+                <h3 className="text-xl mb-4">Complete Financial Freedom</h3>
                 <p className="text-muted-foreground max-w-lg mx-auto mb-8">
                   With the self-managed option, you keep 100% of the revenue. You are responsible for marketing, guest communication, and paying staff salaries directly.
                 </p>
@@ -616,7 +616,7 @@ export default function Home() {
       <section className="py-24 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-serif mb-4">Trust, Legal & Purchase Process</h2>
+            <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
             <p className="text-muted-foreground text-lg">Clear steps, transparent documentation, and end-to-end support for international buyers.</p>
           </div>
 
@@ -624,7 +624,7 @@ export default function Home() {
             {/* Box 1 - Legal & Notary */}
             <Card className="bg-card border-border flex flex-col h-full">
               <CardHeader>
-                <CardTitle className="font-serif text-2xl">Legal & Notary (International Buyers)</CardTitle>
+                <CardTitle className="text-2xl">Legal & Notary (International Buyers)</CardTitle>
                 <CardDescription className="text-muted-foreground mt-2">
                   We guide you through the full legal process with clear documentation and notary support.
                 </CardDescription>
@@ -668,7 +668,7 @@ export default function Home() {
             {/* Box 2 - Build Timeline */}
             <Card className="bg-card border-border flex flex-col h-full">
               <CardHeader>
-                <CardTitle className="font-serif text-2xl">Build Timeline (Estimated)</CardTitle>
+                <CardTitle className="text-2xl">Build Timeline (Estimated)</CardTitle>
                 <CardDescription className="text-muted-foreground mt-2">
                   Transparent milestones so you know what happens and when.
                 </CardDescription>
@@ -720,7 +720,7 @@ export default function Home() {
             {/* Box 3 - Step-by-Step Process */}
             <Card className="bg-card border-border flex flex-col h-full">
               <CardHeader>
-                <CardTitle className="font-serif text-2xl">Step-by-Step Process</CardTitle>
+                <CardTitle className="text-2xl">Step-by-Step Process</CardTitle>
                 <CardDescription className="text-muted-foreground mt-2">
                   A simple, guided flow from brochure to handover.
                 </CardDescription>
@@ -788,7 +788,7 @@ export default function Home() {
                 <span className="inline-block px-3 py-1 bg-red-500/10 text-red-600 text-xs font-bold tracking-widest uppercase mb-4 rounded-full">
                   Limited Availability
                 </span>
-                <h2 className="text-3xl md:text-5xl font-serif mb-4">
+                <h2 className="text-3xl md:text-5xl mb-4">
                   Only <span className="text-red-600 font-semibold">2</span> villas remaining
                 </h2>
                 <p className="text-xl text-muted-foreground font-light">
@@ -850,7 +850,7 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            <div className="bg-card p-8 border border-border shadow-sm rounded-lg">
              <div className="text-center mb-6">
-               <h3 className="text-2xl font-serif">Request Full Information Package</h3>
+               <h3 className="text-2xl">Request Full Information Package</h3>
                <p className="text-muted-foreground text-sm mt-2">Enter your details to receive the brochure, ROI model, and legal guide.</p>
              </div>
              <Form {...form}>
