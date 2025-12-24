@@ -768,7 +768,7 @@ export default function Home() {
                    Only 2 villas remaining
                  </span>
               </div>
-              <span className="hidden sm:inline text-white/40">•</span>
+              <div className="hidden sm:block w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
               <p className="text-xs sm:text-sm text-white/90">
                 Guaranteed Return: <span className="font-semibold text-white whitespace-nowrap">1 slot left</span>
               </p>
