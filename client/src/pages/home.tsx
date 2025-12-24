@@ -43,11 +43,26 @@ import {
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
-  email: z.string().email("Invalid email address"),
-  phone: z.string().optional(),
   preferredContact: z.enum(["email", "whatsapp"], {
     required_error: "Please select a preferred contact method",
   }),
+  email: z.string().optional(),
+  phone: z.string().optional(),
+}).superRefine((data, ctx) => {
+  if (data.preferredContact === "email" && (!data.email || !z.string().email().safeParse(data.email).success)) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      message: "Valid email is required",
+      path: ["email"],
+    });
+  }
+  if (data.preferredContact === "whatsapp" && (!data.phone || data.phone.length < 5)) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      message: "Valid phone number is required for WhatsApp",
+      path: ["phone"],
+    });
+  }
 });
 
 export default function Home() {
@@ -618,7 +633,7 @@ export default function Home() {
       </section>
 
       {/* Trust, Legal & Purchase Process */}
-      <section className="py-24 bg-background">
+      <section className="pt-24 pb-12 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
@@ -731,18 +746,26 @@ export default function Home() {
       </section>
 
       {/* Final Contact Form Section (with Integrated Scarcity Header) */}
-      <div id="contact-form" className="bg-muted/30 py-24">
+      <div id="contact-form" className="bg-muted/30 pb-24 pt-4">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            
            {/* Scarcity Strip attached to top of card */}
            <div className="bg-red-50 border border-red-100 border-b-0 rounded-t-lg p-3 flex justify-between items-center px-6">
-              <div className="flex items-center gap-2">
-                 <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
-                 <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Only 2 villas remaining</span>
+              <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+                 <div className="flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
+                    <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Only 2 villas remaining</span>
+                 </div>
+                 <span className="hidden sm:inline text-red-300">|</span>
+                 <span className="text-xs text-red-600/80 font-medium">Guaranteed Return: 1 slot left</span>
               </div>
-              <a href="https://wa.me/6281234567890" target="_blank" className="text-xs font-medium text-red-700 hover:text-red-800 flex items-center gap-1">
-                 Check Availability <ArrowRight className="w-3 h-3" />
-              </a>
+              <Button 
+                size="sm" 
+                className="bg-red-600 hover:bg-red-700 text-white border-0 h-8 text-xs px-4 shadow-none"
+                onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
+              >
+                 Check Availability <ArrowRight className="w-3 h-3 ml-1" />
+              </Button>
            </div>
 
            <div className="bg-card p-8 border border-border shadow-sm rounded-b-lg rounded-tr-lg relative overflow-hidden -mt-[1px]">
@@ -753,7 +776,7 @@ export default function Home() {
              </div>
              <Form {...form}>
 
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">
                   <FormField
                     control={form.control}
                     name="name"
@@ -767,57 +790,32 @@ export default function Home() {
                       </FormItem>
                     )}
                   />
-                  <FormField
-                    control={form.control}
-                    name="email"
-                    render={({ field }) => (
-                      <FormItem>
-                        <Label>Email Address</Label>
-                        <FormControl>
-                          <Input placeholder="john@example.com" {...field} className="bg-background" />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  <FormField
-                    control={form.control}
-                    name="phone"
-                    render={({ field }) => (
-                      <FormItem>
-                        <Label>WhatsApp (optional)</Label>
-                        <FormControl>
-                          <Input placeholder="+1 234 567 890" {...field} className="bg-background" />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
+
                   <FormField
                     control={form.control}
                     name="preferredContact"
                     render={({ field }) => (
                       <FormItem className="space-y-3">
-                        <Label>Preferred contact</Label>
+                        <Label>How should we send you the package?</Label>
                         <FormControl>
                           <RadioGroup
                             onValueChange={field.onChange}
                             defaultValue={field.value}
-                            className="flex flex-col space-y-1"
+                            className="flex gap-6"
                           >
-                            <FormItem className="flex items-center space-x-3 space-y-0">
+                            <FormItem className="flex items-center space-x-2 space-y-0">
                               <FormControl>
                                 <RadioGroupItem value="email" />
                               </FormControl>
-                              <Label className="font-normal">
+                              <Label className="font-normal cursor-pointer">
                                 Email
                               </Label>
                             </FormItem>
-                            <FormItem className="flex items-center space-x-3 space-y-0">
+                            <FormItem className="flex items-center space-x-2 space-y-0">
                               <FormControl>
                                 <RadioGroupItem value="whatsapp" />
                               </FormControl>
-                              <Label className="font-normal">
+                              <Label className="font-normal cursor-pointer">
                                 WhatsApp
                               </Label>
                             </FormItem>
@@ -827,6 +825,40 @@ export default function Home() {
                       </FormItem>
                     )}
                   />
+
+                  {/* Conditional Logic based on form watch */}
+                   {form.watch("preferredContact") === "email" && (
+                      <FormField
+                        control={form.control}
+                        name="email"
+                        render={({ field }) => (
+                          <FormItem>
+                            <Label>Email Address <span className="text-red-500">*</span></Label>
+                            <FormControl>
+                              <Input placeholder="john@example.com" {...field} className="bg-background" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                   )}
+
+                   {form.watch("preferredContact") === "whatsapp" && (
+                      <FormField
+                        control={form.control}
+                        name="phone"
+                        render={({ field }) => (
+                          <FormItem>
+                            <Label>WhatsApp Number (with country code) <span className="text-red-500">*</span></Label>
+                            <FormControl>
+                              <Input placeholder="+1 234 567 890" {...field} className="bg-background" />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                   )}
+
                   <div className="pt-2">
                     <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg">
                       Send Me The Package
