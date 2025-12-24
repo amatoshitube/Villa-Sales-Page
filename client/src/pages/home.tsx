@@ -486,7 +486,7 @@ export default function Home() {
       </section>
 
       {/* ROI & Cashflow Scenarios */}
-      <section className="py-24 bg-card">
+      <section className="pt-24 pb-8 bg-card">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-12">
             <h2 className="text-4xl mb-4">ROI & Cashflow Scenarios</h2>
@@ -644,7 +644,7 @@ export default function Home() {
       </section>
 
       {/* Trust, Legal & Purchase Process */}
-      <section className="pt-20 pb-12 bg-background">
+      <section className="pt-8 pb-12 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
