@@ -659,7 +659,7 @@ export default function Home() {
                   </Button>
                   <p className="text-[10px] text-center mt-2 text-muted-foreground">Delivered by email in 2 minutes.</p>
                   <div className="text-center mt-3">
-                     <button onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })} className="text-xs text-primary hover:underline">Prefer WhatsApp? Message us →</button>
+                     <a href="https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20know%20more%20about%20the%20legal%20process%20for%20international%20buyers." target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:underline">Prefer WhatsApp? Message us →</a>
                   </div>
                 </div>
               </CardContent>
@@ -711,7 +711,7 @@ export default function Home() {
                   </Button>
                    <p className="text-[10px] text-center mt-2 text-muted-foreground">We’ll email the estimated timeline + key milestones.</p>
                    <div className="text-center mt-3">
-                     <button onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })} className="text-xs text-primary hover:underline">Ask on WhatsApp →</button>
+                     <a href="https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20request%20the%20milestone%20plan%20and%20estimated%20timeline." target="_blank" rel="noopener noreferrer" className="text-xs text-primary hover:underline">Ask on WhatsApp →</a>
                   </div>
                 </div>
               </CardContent>
@@ -751,7 +751,7 @@ export default function Home() {
                 <div className="mt-auto pt-4">
                   <Button 
                     className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white"
-                    onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
+                    onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20villas.', '_blank')}
                   >
                     WhatsApp: Check Availability
                   </Button>
