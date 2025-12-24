@@ -47,7 +47,8 @@ const formSchema = z.object({
     required_error: "Please select a preferred contact method",
   }),
   email: z.string().optional(),
-  phone: z.string().optional(),
+  phoneCode: z.string().optional(),
+  phoneNumber: z.string().optional(),
 }).superRefine((data, ctx) => {
   if (data.preferredContact === "email" && (!data.email || !z.string().email().safeParse(data.email).success)) {
     ctx.addIssue({
@@ -56,12 +57,21 @@ const formSchema = z.object({
       path: ["email"],
     });
   }
-  if (data.preferredContact === "whatsapp" && (!data.phone || data.phone.length < 5)) {
-    ctx.addIssue({
-      code: z.ZodIssueCode.custom,
-      message: "Valid phone number is required for WhatsApp",
-      path: ["phone"],
-    });
+  if (data.preferredContact === "whatsapp") {
+    if (!data.phoneCode || data.phoneCode.length < 2) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: "Code required",
+        path: ["phoneCode"],
+      });
+    }
+    if (!data.phoneNumber || data.phoneNumber.length < 5) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: "Number required",
+        path: ["phoneNumber"],
+      });
+    }
   }
 });
 
@@ -90,7 +100,8 @@ export default function Home() {
     defaultValues: {
       name: "",
       email: "",
-      phone: "",
+      phoneCode: "",
+      phoneNumber: "",
       preferredContact: "email",
     },
   });
@@ -633,7 +644,7 @@ export default function Home() {
       </section>
 
       {/* Trust, Legal & Purchase Process */}
-      <section className="pt-24 pb-12 bg-background">
+      <section className="pt-20 pb-12 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
@@ -844,19 +855,35 @@ export default function Home() {
                    )}
 
                    {form.watch("preferredContact") === "whatsapp" && (
-                      <FormField
-                        control={form.control}
-                        name="phone"
-                        render={({ field }) => (
-                          <FormItem>
-                            <Label>WhatsApp Number (with country code) <span className="text-red-500">*</span></Label>
-                            <FormControl>
-                              <Input placeholder="+1 234 567 890" {...field} className="bg-background" />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
+                      <div className="space-y-2">
+                        <Label>WhatsApp Number <span className="text-red-500">*</span></Label>
+                        <div className="flex gap-3">
+                          <FormField
+                            control={form.control}
+                            name="phoneCode"
+                            render={({ field }) => (
+                              <FormItem className="w-24">
+                                <FormControl>
+                                  <Input placeholder="+62" {...field} className="bg-background h-11 text-center" />
+                                </FormControl>
+                                <FormMessage />
+                              </FormItem>
+                            )}
+                          />
+                          <FormField
+                            control={form.control}
+                            name="phoneNumber"
+                            render={({ field }) => (
+                              <FormItem className="flex-1">
+                                <FormControl>
+                                  <Input placeholder="812 3456 7890" {...field} className="bg-background h-11" />
+                                </FormControl>
+                                <FormMessage />
+                              </FormItem>
+                            )}
+                          />
+                        </div>
+                      </div>
                    )}
 
                   <div className="pt-2">
