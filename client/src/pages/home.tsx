@@ -134,8 +134,8 @@ export default function Home() {
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 h-20 flex items-center justify-between">
-          <div className="text-2xl font-serif font-bold tracking-tighter text-primary">LOMBOK ESTATES</div>
-          <Button variant="outline" className="hidden md:flex border-primary text-primary hover:bg-primary hover:text-white transition-colors">
+          <div className="text-2xl font-serif font-bold tracking-tighter text-primary truncate mr-4">LOMBOK ESTATES</div>
+          <Button variant="outline" className="flex border-primary text-primary hover:bg-primary hover:text-white transition-colors text-xs px-3 h-9 md:h-10 md:text-sm md:px-4 shrink-0">
             Schedule a Private Call
           </Button>
         </div>
@@ -157,18 +157,22 @@ export default function Home() {
             initial="hidden" 
             animate="visible" 
             variants={staggerContainer}
-            className="max-w-4xl mx-auto space-y-16"
+            className="max-w-4xl mx-auto space-y-8 md:space-y-16"
           >
-            <motion.h1 variants={fadeIn} className="text-6xl md:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto">
+            <motion.h1 variants={fadeIn} className="text-4xl md:text-6xl lg:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto drop-shadow-lg">
               Invest in Luxury Ocean-View Villas in Lombok
             </motion.h1>
             
-            <motion.p variants={fadeIn} className="text-xl md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto whitespace-nowrap">
-              Fully detached villas <span className="mx-3 opacity-50">|</span> Private Pool <span className="mx-3 opacity-50">|</span> Ocean view
-            </motion.p>
+            <motion.div variants={fadeIn} className="flex flex-col md:block items-center gap-2 text-base md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto drop-shadow-md">
+              <span>Fully detached villas</span>
+              <span className="hidden md:inline mx-3 opacity-50">|</span>
+              <span>Private Pool</span>
+              <span className="hidden md:inline mx-3 opacity-50">|</span>
+              <span>Ocean view</span>
+            </motion.div>
 
-            <motion.div variants={fadeIn} className="pt-8">
-              <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg px-8 py-6 h-auto rounded-none">
+            <motion.div variants={fadeIn} className="pt-4 md:pt-8">
+              <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-sm md:text-lg px-6 py-6 md:px-8 h-auto rounded-none w-full md:w-auto whitespace-normal">
                 Request Full Brochure & ROI Details
               </Button>
             </motion.div>
@@ -293,7 +297,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-6 pt-6">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
                 <div className="text-center p-4 border border-border">
                   <div className="text-2xl font-bold text-primary">140m²</div>
                   <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Living Area</div>
@@ -384,8 +388,8 @@ export default function Home() {
                               />
                             </CarouselItem>
                           </CarouselContent>
-                          <CarouselPrevious className="-left-4 lg:-left-12" />
-                          <CarouselNext className="-right-4 lg:-right-12" />
+                          <CarouselPrevious className="left-2 lg:-left-12 bg-white/80 hover:bg-white border-none shadow-md" />
+                          <CarouselNext className="right-2 lg:-right-12 bg-white/80 hover:bg-white border-none shadow-md" />
                         </Carousel>
                       </DialogContent>
                     </Dialog>
@@ -486,7 +490,7 @@ export default function Home() {
       </section>
 
       {/* ROI & Cashflow Scenarios */}
-      <section className="pt-24 pb-12 bg-card">
+      <section className="pt-24 pb-24 bg-card">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-12">
             <h2 className="text-4xl mb-4">ROI & Cashflow Scenarios</h2>
@@ -644,7 +648,7 @@ export default function Home() {
       </section>
 
       {/* Trust, Legal & Purchase Process */}
-      <section className="pt-24 pb-12 bg-background">
+      <section className="pt-24 pb-24 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
