@@ -757,7 +757,7 @@ export default function Home() {
       </section>
 
       {/* Final Contact Form Section (with Integrated Scarcity Header) */}
-      <div id="contact-form" className="bg-muted/30 pb-24 pt-4">
+      <div id="contact-form" className="bg-muted/30 pb-24 pt-24">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            
            {/* Scarcity Strip attached to top of card - COMPACT VERSION */}
