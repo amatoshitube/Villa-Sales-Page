@@ -659,7 +659,7 @@ export default function Home() {
                   </Button>
                   <p className="text-[10px] text-center mt-2 text-muted-foreground">Delivered by email in 2 minutes.</p>
                   <div className="text-center mt-3">
-                     <a href="#" className="text-xs text-primary hover:underline">Prefer WhatsApp? Message us →</a>
+                     <button onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })} className="text-xs text-primary hover:underline">Prefer WhatsApp? Message us →</button>
                   </div>
                 </div>
               </CardContent>
@@ -711,7 +711,7 @@ export default function Home() {
                   </Button>
                    <p className="text-[10px] text-center mt-2 text-muted-foreground">We’ll email the estimated timeline + key milestones.</p>
                    <div className="text-center mt-3">
-                     <a href="#" className="text-xs text-primary hover:underline">Ask on WhatsApp →</a>
+                     <button onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })} className="text-xs text-primary hover:underline">Ask on WhatsApp →</button>
                   </div>
                 </div>
               </CardContent>
@@ -749,7 +749,10 @@ export default function Home() {
                   </li>
                 </ol>
                 <div className="mt-auto pt-4">
-                  <Button className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white">
+                  <Button 
+                    className="w-full bg-[#25D366] hover:bg-[#128C7E] text-white"
+                    onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
+                  >
                     WhatsApp: Check Availability
                   </Button>
                   <p className="text-[10px] text-center mt-2 text-muted-foreground">We confirm within 24 hours.</p>
