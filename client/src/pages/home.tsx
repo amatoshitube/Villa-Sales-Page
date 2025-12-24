@@ -486,7 +486,7 @@ export default function Home() {
       </section>
 
       {/* ROI & Cashflow Scenarios */}
-      <section className="pt-24 pb-24 bg-card">
+      <section className="pt-24 pb-12 bg-card">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-12">
             <h2 className="text-4xl mb-4">ROI & Cashflow Scenarios</h2>
