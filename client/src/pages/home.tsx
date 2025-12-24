@@ -730,86 +730,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Scarcity Section - Full-Width Strip */}
-      <section className="relative py-16 md:py-20 border-y border-border/50 bg-primary/5">
-        <div className="relative">
-          <div className="container mx-auto px-8 md:px-12 lg:px-20">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <div className="space-y-6">
-                <div>
-                  <span className="inline-block px-3 py-1 bg-red-500/10 text-red-600 text-xs font-bold tracking-widest uppercase rounded-full">
-                    Limited Availability
-                  </span>
-                  <h2 className="text-4xl md:text-5xl mt-4 mb-2">
-                    Only <span className="text-red-600 font-semibold">2</span> villas remaining
-                  </h2>
-                  <p className="text-lg text-muted-foreground">
-                    Guaranteed Return: <span className="text-foreground font-medium">1 slot left</span>
-                  </p>
-                </div>
-
-                <div className="flex flex-col md:flex-row gap-6 text-sm text-muted-foreground pt-2">
-                  {[
-                    "Check availability",
-                    "15-min private call",
-                    "Reserve your unit"
-                  ].map((step, i) => (
-                    <div key={i} className="flex items-center gap-2">
-                      <span className="flex-shrink-0 w-5 h-5 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">
-                        {i + 1}
-                      </span>
-                      <span className="font-medium text-foreground/80 whitespace-nowrap">{step}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="flex flex-col sm:flex-row gap-4 justify-end items-center">
-                <div className="w-full sm:w-auto space-y-4">
-                  <div className="flex flex-col sm:flex-row gap-4">
-                    <Button 
-                      size="lg"
-                      className="w-full sm:w-auto bg-[#25D366] hover:bg-[#128C7E] text-white h-12 text-base shadow-md px-8"
-                      onClick={() => window.open('https://wa.me/6281234567890?text=Hi,%20I%20would%20like%20to%20check%20availability%20for%20the%20last%20units.', '_blank')}
-                    >
-                      WhatsApp: Check Availability (24h)
-                    </Button>
-                    <Button 
-                      variant="outline" 
-                      size="lg"
-                      className="w-full sm:w-auto h-12 px-8 bg-transparent border-primary/20 hover:bg-primary/5"
-                      onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}
-                    >
-                      Request Brochure (Email)
-                    </Button>
-                  </div>
-                  
-                  <div className="flex items-center justify-end gap-2 text-right w-full">
-                    <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-                    <p className="text-[10px] text-muted-foreground">
-                      Availability changes fast. We confirm within 24 hours.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Final Contact Form Section (Hidden anchor for scrolls) */}
-      <div id="contact-form" className="bg-muted/30 pb-24 pt-8">
+      {/* Final Contact Form Section (with Integrated Scarcity Header) */}
+      <div id="contact-form" className="bg-muted/30 py-24">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
-           <div className="bg-card p-8 border border-border shadow-sm rounded-lg relative overflow-hidden">
-             {/* Mini Header Strip */}
-             <div className="absolute top-0 left-0 right-0 bg-primary/5 py-2 px-4 flex justify-between items-center border-b border-border/50">
-                <span className="text-xs font-medium text-red-600 font-bold uppercase tracking-wider">Only 2 villas remaining</span>
-                <a href="https://wa.me/6281234567890" target="_blank" className="text-[10px] font-medium text-primary hover:underline flex items-center gap-1">
-                   Check Availability <ArrowRight className="w-3 h-3" />
-                </a>
-             </div>
+           
+           {/* Scarcity Strip attached to top of card */}
+           <div className="bg-red-50 border border-red-100 border-b-0 rounded-t-lg p-3 flex justify-between items-center px-6">
+              <div className="flex items-center gap-2">
+                 <div className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
+                 <span className="text-xs font-bold text-red-600 uppercase tracking-wider">Only 2 villas remaining</span>
+              </div>
+              <a href="https://wa.me/6281234567890" target="_blank" className="text-xs font-medium text-red-700 hover:text-red-800 flex items-center gap-1">
+                 Check Availability <ArrowRight className="w-3 h-3" />
+              </a>
+           </div>
 
-             <div className="text-center mb-6 mt-6">
+           <div className="bg-card p-8 border border-border shadow-sm rounded-b-lg rounded-tr-lg relative overflow-hidden -mt-[1px]">
+             
+             <div className="text-center mb-6">
                <h3 className="text-2xl">Request the Brochure + ROI Model (PDF)</h3>
                <p className="text-muted-foreground text-sm mt-2">Includes: ROI scenarios, assumptions, legal steps, and floor plan preview.</p>
              </div>
