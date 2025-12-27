@@ -445,7 +445,7 @@ export default function Home() {
                 <ul className="space-y-2 text-sm font-medium">
                   <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
                   <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4" /> 30 Days Personal Use</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
                 </ul>
               </CardContent>
             </Card>
@@ -468,7 +468,7 @@ export default function Home() {
                 <Separator className="bg-white/10" />
                 <ul className="space-y-2 text-sm">
                   <li className="flex gap-2"><Check className="w-4 h-4" /> Fixed Bankable Income</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4" /> No Maintenance Costs</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4" /> Routine maintenance included</li>
                   <li className="flex gap-2"><Check className="w-4 h-4" /> 3 Year Contract</li>
                 </ul>
                 <div className="pt-2">
