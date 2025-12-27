@@ -258,7 +258,7 @@ export default function Home() {
             <div className="space-y-8">
               <h2 className="text-4xl md:text-5xl leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
               <p className="text-lg text-muted-foreground">
-                Luxury tropical villas engineered for privacy, durability, and high rental demand.
+                Luxury tropical villas engineered for privacy, durability and high rental demand.
               </p>
               
               <div className="space-y-6">
