@@ -439,7 +439,7 @@ export default function Home() {
               <CardContent className="space-y-6">
                 <div className="text-3xl font-bold">80/20 <span className="text-sm font-normal text-accent-foreground/70">Split</span></div>
                 <p className="text-sm">
-                  We handle all marketing, guests, and maintenance. You receive 80% of the rental profit. Completely hands-off.
+                  We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
                 </p>
                 <Separator className="bg-black/10" />
                 <ul className="space-y-2 text-sm font-medium">
