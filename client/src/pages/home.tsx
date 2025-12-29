@@ -652,7 +652,7 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-4xl mb-4">Trust, Legal & Purchase Process</h2>
-            <p className="text-muted-foreground text-lg">Clear steps, transparent documentation, and end-to-end support for international buyers.</p>
+            <p className="text-muted-foreground text-lg">Clear steps, transparent documentation and end-to-end support for international buyers.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-12 mb-12">
@@ -669,7 +669,7 @@ export default function Home() {
               <ul className="space-y-3 text-sm text-left">
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-0.5">•</span>
-                  <span>Ownership structure explained (freehold/leasehold options and eligibility)</span>
+                  <span>Freehold ownership</span>
                 </li>
                 <li className="flex items-start gap-3">
                    <span className="text-primary mt-0.5">•</span>
@@ -744,7 +744,7 @@ export default function Home() {
                 </li>
                 <li className="flex gap-3">
                   <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">3</span>
-                  <span>Reserve your unit (refundable / non-refundable once you decide)</span>
+                  <span>Reserve your unit</span>
                 </li>
                 <li className="flex gap-3">
                   <span className="flex-shrink-0 w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center">4</span>
