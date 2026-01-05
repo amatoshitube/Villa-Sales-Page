@@ -86,23 +86,20 @@ export default function AvailableVillas() {
             <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
             
             {/* Main Large Image with Ambient Blur Background */}
-            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto aspect-video bg-neutral-900 flex items-center justify-center">
+            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto aspect-video bg-black flex items-center justify-center">
               <motion.div
                 key={currentImageIndex}
                 initial={{ opacity: 0.8 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.4 }}
-                className="w-full h-full flex items-center justify-center"
+                className="w-full h-full flex items-center justify-center relative"
               >
-                {/* Blurred background layer */}
-                <div 
-                  className="absolute inset-0 z-0 scale-150 opacity-100 brightness-110"
-                  style={{
-                    backgroundImage: `url(${galleryImages[currentImageIndex]})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                    filter: 'blur(100px)'
-                  }}
+                {/* Blurred background layer using IMG tag for reliability */}
+                <img 
+                  src={galleryImages[currentImageIndex]} 
+                  alt="" 
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 brightness-75"
                 />
 
                 <img 

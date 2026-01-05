@@ -298,24 +298,21 @@ export default function Home() {
                 initial={{ opacity: 0.8 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.4 }}
-                className="relative overflow-hidden rounded-sm shadow-xl aspect-video flex items-center justify-center bg-neutral-900"
+                className="relative overflow-hidden rounded-sm shadow-xl aspect-video flex items-center justify-center bg-black"
               >
-                {/* Blurred background layer */}
-                <div 
-                  className="absolute inset-0 z-0 scale-150 opacity-100 brightness-110"
-                  style={{
-                    backgroundImage: `url(${galleryImages[currentImageIndex]})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                    filter: 'blur(100px)'
-                  }}
+                {/* Blurred background layer using IMG tag for reliability */}
+                <img 
+                  src={galleryImages[currentImageIndex]} 
+                  alt="" 
+                  aria-hidden="true"
+                  className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 brightness-75"
                 />
                 
                 {/* Crisp foreground image */}
                 <img 
                   src={galleryImages[currentImageIndex]} 
                   alt={`Villa Gallery Main`}
-                  className="relative z-10 max-w-full max-h-full w-auto h-auto object-contain shadow-2xl"
+                  className="relative z-10 max-w-full max-h-full w-auto h-auto object-contain shadow-xl"
                 />
               </motion.div>
 
