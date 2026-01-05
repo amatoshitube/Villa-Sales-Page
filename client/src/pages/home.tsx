@@ -292,18 +292,29 @@ export default function Home() {
             </div>
 
             <div className="flex flex-col gap-4">
-              {/* Main Image */}
+              {/* Main Image with Ambient Blur Background */}
               <motion.div
                 key={currentImageIndex}
                 initial={{ opacity: 0.8 }}
                 animate={{ opacity: 1 }}
-                transition={{ duration: 0.3 }}
-                className="relative overflow-hidden rounded-sm shadow-xl aspect-video bg-neutral-900 flex items-center justify-center"
+                transition={{ duration: 0.4 }}
+                className="relative overflow-hidden rounded-sm shadow-xl aspect-video flex items-center justify-center bg-neutral-900"
               >
+                {/* Blurred background layer */}
+                <div 
+                  className="absolute inset-0 z-0 scale-110 blur-2xl opacity-40 brightness-50"
+                  style={{
+                    backgroundImage: `url(${galleryImages[currentImageIndex]})`,
+                    backgroundSize: 'cover',
+                    backgroundPosition: 'center'
+                  }}
+                />
+                
+                {/* Crisp foreground image */}
                 <img 
                   src={galleryImages[currentImageIndex]} 
                   alt={`Villa Gallery Main`}
-                  className="max-w-full max-h-full w-auto h-auto object-contain"
+                  className="relative z-10 max-w-full max-h-full w-auto h-auto object-contain shadow-2xl"
                 />
               </motion.div>
 
