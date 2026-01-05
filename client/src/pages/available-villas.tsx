@@ -86,13 +86,13 @@ export default function AvailableVillas() {
             <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
             
             {/* Main Large Image */}
-            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto">
+            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto bg-neutral-900">
               <motion.div
                 key={currentImageIndex}
-                initial={{ opacity: 0 }}
+                initial={{ opacity: 0.8 }}
                 animate={{ opacity: 1 }}
-                transition={{ duration: 0.5 }}
-                className="w-full flex justify-center bg-black/5"
+                transition={{ duration: 0.3, ease: "easeInOut" }}
+                className="w-full flex justify-center"
               >
                 <img 
                   src={galleryImages[currentImageIndex]} 
