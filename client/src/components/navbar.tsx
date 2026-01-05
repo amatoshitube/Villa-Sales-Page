@@ -19,9 +19,11 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Available Villas", href: "/villas" },
-    { name: "Investment Strategies", href: "/investment" },
+    { name: "Investment", href: "/investment" },
     { name: "Why Lombok", href: "/why-lombok" },
   ];
+
+  const isDarkBg = location === "/" || location === "/why-lombok" || location === "/investment";
 
   return (
     <nav className={cn(
@@ -32,7 +34,7 @@ export default function Navbar() {
         <Link href="/">
           <a className={cn(
             "text-2xl font-serif font-bold tracking-tighter truncate mr-8 transition-colors",
-            scrolled || mobileMenuOpen ? "text-primary" : "text-white"
+            (scrolled || mobileMenuOpen || !isDarkBg) ? "text-primary" : "text-white"
           )}>
             LOMBOK ESTATES
           </a>
@@ -45,8 +47,8 @@ export default function Navbar() {
               <a className={cn(
                 "text-sm font-medium transition-colors hover:opacity-100",
                 location === link.href 
-                  ? (scrolled ? "text-primary font-bold" : "text-white font-bold")
-                  : (scrolled ? "text-foreground/80 hover:text-primary" : "text-white/80 hover:text-white")
+                  ? ((scrolled || !isDarkBg) ? "text-primary font-bold" : "text-white font-bold")
+                  : ((scrolled || !isDarkBg) ? "text-foreground/80 hover:text-primary" : "text-white/80 hover:text-white")
               )}>
                 {link.name}
               </a>
@@ -56,7 +58,7 @@ export default function Navbar() {
             variant="outline" 
             className={cn(
               "transition-colors text-xs px-4 h-9",
-              scrolled 
+              (scrolled || !isDarkBg)
                 ? "border-primary text-primary hover:bg-primary hover:text-white" 
                 : "border-white text-white hover:bg-white hover:text-primary bg-transparent"
             )}
