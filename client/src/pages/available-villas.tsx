@@ -25,7 +25,7 @@ import img9 from "@assets/9_realistica_1767633395451.png";
 import img10 from "@assets/10_realistica_1767633395452.png";
 import img11 from "@assets/11_realistica_1767633395453.png";
 import img12 from "@assets/12_realistica_1767633395454.png";
-import img13 from "@assets/13_realistica_1767634580316.png";
+import img13 from "@assets/13_realistica_1767635330786.png";
 import img14 from "@assets/14_realistica_1767633395455.png";
 import img15 from "@assets/15_realistica_1767633395457.png";
 import img16 from "@assets/16_realistica_1767633395458.png";
