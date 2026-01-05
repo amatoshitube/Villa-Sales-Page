@@ -13,14 +13,23 @@ import {
 import { motion } from "framer-motion";
 
 // Images
-import diningImage from "@assets/1_1766073570555.png";
-import bedImage from "@assets/12_1766069307448.png";
-import bathImage from "@assets/13_1766069307449.png";
-import livingRoomImage from "@assets/3_1766088823679.png";
-import bedroomOceanViewImage from "@assets/11_1766089125725.png";
-import masterBedroomOceanImage from "@assets/16_1766088823681.png";
-import poolTeraceImage from "@assets/9_1766089901521.jpg";
-import bathroomLuxuryImage from "@assets/14_1766089901521.png";
+import img1 from "@assets/1_realistica_1767633395443.png";
+import img2 from "@assets/2_realistica_1767633395444.png";
+import img3 from "@assets/3_realistica_1767633395444.png";
+import img4 from "@assets/4_realistica_1767633395445.jpg";
+import img5 from "@assets/5_realistica_1767633395446.jpg";
+import img6 from "@assets/6_realistica_1767633395448.png";
+import img7 from "@assets/7_realistica_1767633395449.png";
+import img8 from "@assets/8_realistica_1767633395450.png";
+import img9 from "@assets/9_realistica_1767633395451.png";
+import img10 from "@assets/10_realistica_1767633395452.png";
+import img11 from "@assets/11_realistica_1767633395453.png";
+import img12 from "@assets/12_realistica_1767633395454.png";
+import img13 from "@assets/13_realistica_1767633395454.png";
+import img14 from "@assets/14_realistica_1767633395455.png";
+import img15 from "@assets/15_realistica_1767633395457.png";
+import img16 from "@assets/16_realistica_1767633395458.png";
+import img17 from "@assets/17_realistica_1767633395459.png";
 import groundFloorPlan from "@assets/image_1766224338258.png";
 import firstFloorPlan from "@assets/image_1766224348470.png";
 
@@ -28,14 +37,8 @@ export default function AvailableVillas() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const galleryImages = [
-    diningImage,
-    livingRoomImage,
-    bedroomOceanViewImage,
-    bathImage,
-    bathroomLuxuryImage,
-    poolTeraceImage,
-    bedImage,
-    masterBedroomOceanImage
+    img1, img2, img3, img4, img5, img6, img7, img8, img9, 
+    img10, img11, img12, img13, img14, img15, img16, img17
   ];
 
   const handleHotspotClick = (index: number) => {
@@ -135,10 +138,10 @@ export default function AvailableVillas() {
                     onClick={() => handleHotspotClick(1)}
                     title="View Living Area"
                   />
-                  {/* Pool Terrace (Index 5) */}
+                  {/* Pool Terrace (Index 8) */}
                   <div 
                     className="hidden md:block absolute top-[50%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => handleHotspotClick(5)}
+                    onClick={() => handleHotspotClick(8)}
                     title="View Pool Terrace"
                   />
                 </div>
@@ -156,16 +159,16 @@ export default function AvailableVillas() {
                     className="max-w-full max-h-full object-contain"
                   />
                    {/* Desktop Hotspots - First Floor */}
-                  {/* Master Bedroom (Index 7) */}
+                  {/* Master Bedroom (Index 10) */}
                   <div 
                     className="hidden md:block absolute top-[45%] left-[45%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => handleHotspotClick(7)}
+                    onClick={() => handleHotspotClick(10)}
                     title="View Master Bedroom"
                   />
-                   {/* Bathroom (Index 4) */}
+                   {/* Bathroom (Index 12) */}
                    <div 
                     className="hidden md:block absolute top-[30%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => handleHotspotClick(4)}
+                    onClick={() => handleHotspotClick(12)}
                     title="View Bathroom"
                   />
                 </div>
