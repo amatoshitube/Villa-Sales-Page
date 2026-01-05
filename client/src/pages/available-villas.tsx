@@ -111,30 +111,62 @@ export default function AvailableVillas() {
             <h2 className="text-3xl font-serif mb-8">Floor Plans</h2>
             <div className="grid md:grid-cols-2 gap-12">
               <div className="space-y-4">
-                <div className="bg-white p-4 border border-border shadow-sm rounded-lg h-[400px] flex items-center justify-center overflow-hidden">
+                <div className="bg-white p-4 border border-border shadow-sm rounded-lg h-[400px] flex items-center justify-center overflow-hidden relative">
                   <img 
                     src={groundFloorPlan} 
                     alt="Ground Floor Plan" 
-                    className="max-w-full max-h-full object-contain hover:scale-110 transition-transform duration-500"
+                    className="max-w-full max-h-full object-contain"
+                  />
+                  {/* Desktop Hotspots - Ground Floor */}
+                  {/* Dining Room (Index 0) */}
+                  <div 
+                    className="hidden md:block absolute top-[40%] left-[30%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
+                    onClick={() => setCurrentImageIndex(0)}
+                    title="View Dining Area"
+                  />
+                  {/* Living Room (Index 1) */}
+                  <div 
+                    className="hidden md:block absolute top-[55%] left-[30%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
+                    onClick={() => setCurrentImageIndex(1)}
+                    title="View Living Area"
+                  />
+                  {/* Pool Terrace (Index 5) */}
+                  <div 
+                    className="hidden md:block absolute top-[50%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
+                    onClick={() => setCurrentImageIndex(5)}
+                    title="View Pool Terrace"
                   />
                 </div>
                 <h3 className="text-xl font-bold text-center">Ground Floor</h3>
                 <p className="text-center text-muted-foreground text-sm">
-                  Open-plan living, kitchen, dining, pool terrace, and guest bedroom.
+                  Click on the highlighted areas to view photos.
                 </p>
               </div>
 
               <div className="space-y-4">
-                <div className="bg-white p-4 border border-border shadow-sm rounded-lg h-[400px] flex items-center justify-center overflow-hidden">
+                <div className="bg-white p-4 border border-border shadow-sm rounded-lg h-[400px] flex items-center justify-center overflow-hidden relative">
                   <img 
                     src={firstFloorPlan} 
                     alt="First Floor Plan" 
-                    className="max-w-full max-h-full object-contain hover:scale-110 transition-transform duration-500"
+                    className="max-w-full max-h-full object-contain"
+                  />
+                   {/* Desktop Hotspots - First Floor */}
+                  {/* Master Bedroom (Index 7) */}
+                  <div 
+                    className="hidden md:block absolute top-[45%] left-[45%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
+                    onClick={() => setCurrentImageIndex(7)}
+                    title="View Master Bedroom"
+                  />
+                   {/* Bathroom (Index 4) */}
+                   <div 
+                    className="hidden md:block absolute top-[30%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
+                    onClick={() => setCurrentImageIndex(4)}
+                    title="View Bathroom"
                   />
                 </div>
                 <h3 className="text-xl font-bold text-center">First Floor</h3>
                 <p className="text-center text-muted-foreground text-sm">
-                  Master suite with panoramic ocean views and private balcony.
+                  Click on the highlighted areas to view photos.
                 </p>
               </div>
             </div>
