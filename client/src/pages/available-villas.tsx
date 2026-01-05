@@ -13,21 +13,21 @@ import {
 import { motion } from "framer-motion";
 
 // Images
-import img1 from "@assets/1_realistica_1767633395443.png";
+import img1 from "@assets/1_realistica_1767635457571.png";
 import img2 from "@assets/2_realistica_1767633395444.png";
-import img3 from "@assets/3_realistica_1767633395444.png";
-import img4 from "@assets/4_realistica_1767633395445.jpg";
+import img3 from "@assets/3_realistica_1767635457572.png";
+import img4 from "@assets/4_realistica_1767635457573.jpg";
 import img5 from "@assets/5_realistica_1767633395446.jpg";
 import img6 from "@assets/6_realistica_1767633395448.png";
 import img7 from "@assets/7_realistica_1767633395449.png";
 import img8 from "@assets/8_realistica_1767633395450.png";
-import img9 from "@assets/9_realistica_1767633395451.png";
+import img9 from "@assets/9_realistica_1767635457574.png";
 import img10 from "@assets/10_realistica_1767633395452.png";
-import img11 from "@assets/11_realistica_1767633395453.png";
+import img11 from "@assets/11_realistica_1767635457575.png";
 import img12 from "@assets/12_realistica_1767633395454.png";
-import img13 from "@assets/13_realistica_1767635330786.png";
+import img13 from "@assets/13_realistica_1767635457575.png";
 import img14 from "@assets/14_realistica_1767633395455.png";
-import img15 from "@assets/15_realistica_1767633395457.png";
+import img15 from "@assets/15_realistica_1767635457576.png";
 import img16 from "@assets/16_realistica_1767633395458.png";
 import img17 from "@assets/17_realistica_1767633395459.png";
 import groundFloorPlan from "@assets/image_1766224338258.png";

@@ -8,7 +8,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Form, FormControl, FormField, FormItem, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Layout from "@/components/layout";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
@@ -21,17 +21,16 @@ import {
 } from "@/components/ui/carousel";
 
 // Images
+import img1 from "@assets/1_realistica_1767635457571.png";
+import img3 from "@assets/3_realistica_1767635457572.png";
+import img4 from "@assets/4_realistica_1767635457573.jpg";
+import img9 from "@assets/9_realistica_1767635457574.png";
+import img11 from "@assets/11_realistica_1767635457575.png";
+import img13 from "@assets/13_realistica_1767635457575.png";
+import img15 from "@assets/15_realistica_1767635457576.png";
+
 import heroImage from "@assets/image_1766139698809.png";
 import uniqueBg from "@assets/1_1766069199928.png";
-import diningImage from "@assets/1_1766073570555.png";
-import bedImage from "@assets/12_1766069307448.png";
-import bathImage from "@assets/13_1766069307449.png";
-import livingRoomImage from "@assets/3_1766088823679.png";
-import bedroomOceanViewImage from "@assets/11_1766089125725.png";
-import masterBedroomOceanImage from "@assets/16_1766088823681.png";
-import poolTeraceImage from "@assets/9_1766089901521.jpg";
-import bathroomLuxuryImage from "@assets/14_1766089901521.png";
-
 import groundFloorPlan from "@assets/image_1766224338258.png";
 import firstFloorPlan from "@assets/image_1766224348470.png";
 
@@ -74,12 +73,13 @@ export default function Home() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   
   const galleryImages = [
-    diningImage,
-    livingRoomImage,
-    bedroomOceanViewImage,
-    bathImage,
-    bathroomLuxuryImage,
-    poolTeraceImage
+    img1,
+    img3,
+    img4,
+    img9,
+    img11,
+    img13,
+    img15
   ];
 
   const form = useForm<z.infer<typeof formSchema>>({
