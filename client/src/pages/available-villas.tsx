@@ -96,11 +96,12 @@ export default function AvailableVillas() {
               >
                 {/* Blurred background layer */}
                 <div 
-                  className="absolute inset-0 z-0 scale-110 blur-3xl opacity-30 brightness-75"
+                  className="absolute inset-0 z-0 scale-125 blur-3xl opacity-60 brightness-75"
                   style={{
                     backgroundImage: `url(${galleryImages[currentImageIndex]})`,
                     backgroundSize: 'cover',
-                    backgroundPosition: 'center'
+                    backgroundPosition: 'center',
+                    filter: 'blur(50px)'
                   }}
                 />
 
