@@ -85,8 +85,8 @@ export default function AvailableVillas() {
           <div id="gallery-section" className="mb-24 scroll-mt-32">
             <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
             
-            {/* Main Large Image with Ambient Blur Background */}
-            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto aspect-video bg-black flex items-center justify-center">
+            {/* Main Large Image with Cohesive Neutral Background */}
+            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto aspect-video bg-muted/30 border border-border flex items-center justify-center">
               <motion.div
                 key={currentImageIndex}
                 initial={{ opacity: 0.8 }}
@@ -94,18 +94,10 @@ export default function AvailableVillas() {
                 transition={{ duration: 0.4 }}
                 className="w-full h-full flex items-center justify-center relative"
               >
-                {/* Blurred background layer using IMG tag for reliability */}
-                <img 
-                  src={galleryImages[currentImageIndex]} 
-                  alt="" 
-                  aria-hidden="true"
-                  className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 brightness-75"
-                />
-
                 <img 
                   src={galleryImages[currentImageIndex]} 
                   alt={`Villa Gallery Main`}
-                  className="relative z-10 max-w-full max-h-[70vh] w-auto h-auto object-contain shadow-2xl"
+                  className="relative z-10 max-w-full max-h-[70vh] w-auto h-auto object-contain"
                 />
               </motion.div>
 
