@@ -38,6 +38,11 @@ export default function AvailableVillas() {
     masterBedroomOceanImage
   ];
 
+  const handleHotspotClick = (index: number) => {
+    setCurrentImageIndex(index);
+    document.getElementById("gallery-section")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <Layout>
       <div className="pt-24 pb-12 bg-background">
@@ -66,7 +71,7 @@ export default function AvailableVillas() {
           </div>
 
           {/* Gallery Section */}
-          <div className="mb-24">
+          <div id="gallery-section" className="mb-24 scroll-mt-32">
             <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
             
             {/* Main Large Image */}
@@ -121,19 +126,19 @@ export default function AvailableVillas() {
                   {/* Dining Room (Index 0) */}
                   <div 
                     className="hidden md:block absolute top-[40%] left-[30%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => setCurrentImageIndex(0)}
+                    onClick={() => handleHotspotClick(0)}
                     title="View Dining Area"
                   />
                   {/* Living Room (Index 1) */}
                   <div 
                     className="hidden md:block absolute top-[55%] left-[30%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => setCurrentImageIndex(1)}
+                    onClick={() => handleHotspotClick(1)}
                     title="View Living Area"
                   />
                   {/* Pool Terrace (Index 5) */}
                   <div 
                     className="hidden md:block absolute top-[50%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => setCurrentImageIndex(5)}
+                    onClick={() => handleHotspotClick(5)}
                     title="View Pool Terrace"
                   />
                 </div>
@@ -154,13 +159,13 @@ export default function AvailableVillas() {
                   {/* Master Bedroom (Index 7) */}
                   <div 
                     className="hidden md:block absolute top-[45%] left-[45%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => setCurrentImageIndex(7)}
+                    onClick={() => handleHotspotClick(7)}
                     title="View Master Bedroom"
                   />
                    {/* Bathroom (Index 4) */}
                    <div 
                     className="hidden md:block absolute top-[30%] left-[60%] w-4 h-4 bg-primary rounded-full cursor-pointer animate-pulse hover:scale-125 transition-transform shadow-[0_0_10px_rgba(255,255,255,0.8)] border-2 border-white"
-                    onClick={() => setCurrentImageIndex(4)}
+                    onClick={() => handleHotspotClick(4)}
                     title="View Bathroom"
                   />
                 </div>
