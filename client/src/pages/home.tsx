@@ -302,12 +302,12 @@ export default function Home() {
               >
                 {/* Blurred background layer */}
                 <div 
-                  className="absolute inset-0 z-0 scale-125 blur-3xl opacity-60 brightness-75"
+                  className="absolute inset-0 z-0 scale-150 opacity-100 brightness-110"
                   style={{
                     backgroundImage: `url(${galleryImages[currentImageIndex]})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
-                    filter: 'blur(40px)'
+                    filter: 'blur(100px)'
                   }}
                 />
                 
