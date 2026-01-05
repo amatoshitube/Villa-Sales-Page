@@ -8,10 +8,10 @@ import { Check, ShieldCheck, Calendar, TrendingUp, DollarSign } from "lucide-rea
 export default function InvestmentStrategies() {
   return (
     <Layout>
-      <div className="pt-24 pb-12 bg-background min-h-screen">
+      <div className="pb-12 bg-background min-h-screen">
         
         {/* Header */}
-        <section className="bg-primary text-primary-foreground py-20">
+        <section className="bg-primary text-primary-foreground py-32">
           <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
             <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Investment Strategies</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">

@@ -190,6 +190,7 @@ export default function AvailableVillas() {
                <ul className="space-y-3">
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Emergency Generator (Full Power)</li>
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> High-speed Starlink Internet</li>
+                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Private Parking</li>
                </ul>
              </div>
           </div>

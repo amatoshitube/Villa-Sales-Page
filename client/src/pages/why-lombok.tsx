@@ -7,7 +7,7 @@ import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
 export default function WhyLombok() {
   return (
     <Layout>
-      <div className="pt-24 pb-12 bg-background min-h-screen">
+      <div className="pb-12 bg-background min-h-screen">
         
         {/* Header Section */}
         <section className="relative h-[80vh] flex items-center justify-center overflow-hidden mb-24">
