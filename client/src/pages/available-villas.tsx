@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { Check, ZoomIn } from "lucide-react";
+import { Check, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import {
   Carousel,
@@ -46,6 +46,14 @@ export default function AvailableVillas() {
     document.getElementById("gallery-section")?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const nextImage = () => {
+    setCurrentImageIndex((prev) => (prev + 1) % galleryImages.length);
+  };
+
+  const prevImage = () => {
+    setCurrentImageIndex((prev) => (prev - 1 + galleryImages.length) % galleryImages.length);
+  };
+
   return (
     <Layout>
       <div className="pt-24 pb-12 bg-background">
@@ -78,19 +86,37 @@ export default function AvailableVillas() {
             <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
             
             {/* Main Large Image */}
-            <motion.div
-              key={currentImageIndex}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.5 }}
-              className="relative overflow-hidden rounded-lg shadow-2xl mb-6 aspect-video"
-            >
-              <img 
-                src={galleryImages[currentImageIndex]} 
-                alt={`Villa Gallery Main`}
-                className="w-full h-full object-cover"
-              />
-            </motion.div>
+            <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 aspect-video">
+              <motion.div
+                key={currentImageIndex}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.5 }}
+                className="w-full h-full"
+              >
+                <img 
+                  src={galleryImages[currentImageIndex]} 
+                  alt={`Villa Gallery Main`}
+                  className="w-full h-full object-cover"
+                />
+              </motion.div>
+
+              {/* Navigation Arrows */}
+              <button 
+                onClick={prevImage}
+                className="absolute left-4 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-black/20 hover:bg-black/40 text-white transition-all opacity-0 group-hover:opacity-100 backdrop-blur-sm"
+                data-testid="button-prev-image"
+              >
+                <ChevronLeft className="w-8 h-8" strokeWidth={1.5} />
+              </button>
+              <button 
+                onClick={nextImage}
+                className="absolute right-4 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-black/20 hover:bg-black/40 text-white transition-all opacity-0 group-hover:opacity-100 backdrop-blur-sm"
+                data-testid="button-next-image"
+              >
+                <ChevronRight className="w-8 h-8" strokeWidth={1.5} />
+              </button>
+            </div>
 
             {/* Grid Thumbnails */}
             <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4">
