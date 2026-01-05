@@ -295,15 +295,15 @@ export default function Home() {
               {/* Main Image */}
               <motion.div
                 key={currentImageIndex}
-                initial={{ opacity: 0 }}
+                initial={{ opacity: 0.8 }}
                 animate={{ opacity: 1 }}
-                transition={{ duration: 0.5 }}
-                className="relative overflow-hidden rounded-sm shadow-xl"
+                transition={{ duration: 0.3 }}
+                className="relative overflow-hidden rounded-sm shadow-xl aspect-video bg-neutral-900 flex items-center justify-center"
               >
                 <img 
                   src={galleryImages[currentImageIndex]} 
                   alt={`Villa Gallery Main`}
-                  className="w-full h-96 object-cover"
+                  className="max-w-full max-h-full w-auto h-auto object-contain"
                 />
               </motion.div>
 
