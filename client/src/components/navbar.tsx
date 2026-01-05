@@ -60,7 +60,7 @@ export default function Navbar() {
               "transition-colors text-xs px-4 h-9",
               (scrolled || !isDarkBg)
                 ? "border-primary text-primary hover:bg-primary hover:text-white" 
-                : "border-white text-white hover:bg-white hover:text-primary bg-transparent"
+                : "border-white text-white hover:bg-white hover:text-primary bg-transparent shadow-[0_0_15px_rgba(0,0,0,0.2)]"
             )}
           >
             Schedule a Private Call
@@ -69,13 +69,13 @@ export default function Navbar() {
 
         {/* Mobile Menu Toggle */}
         <button 
-          className="md:hidden text-foreground p-2"
+          className="md:hidden p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? (
             <X className="w-6 h-6 text-primary" />
           ) : (
-            <Menu className={cn("w-6 h-6", scrolled ? "text-foreground" : "text-white")} />
+            <Menu className={cn("w-6 h-6 shadow-sm", (scrolled || !isDarkBg) ? "text-foreground" : "text-white")} />
           )}
         </button>
       </div>

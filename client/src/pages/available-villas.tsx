@@ -176,7 +176,7 @@ export default function AvailableVillas() {
           {/* Specs List */}
           <div className="bg-muted/30 p-8 rounded-xl border border-border">
              <h3 className="text-2xl font-bold mb-6">Villa Specifications</h3>
-             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+             <div className="grid md:grid-cols-3 gap-6">
                <ul className="space-y-3">
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 140m² Living Area</li>
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 32m² Pool Deck</li>
@@ -185,9 +185,11 @@ export default function AvailableVillas() {
                <ul className="space-y-3">
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Private Infinity Pool</li>
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Western Kitchen</li>
+                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Fully Furnished Option</li>
+               </ul>
+               <ul className="space-y-3">
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Emergency Generator (Full Power)</li>
                  <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> High-speed Starlink Internet</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 24/7 Security</li>
                </ul>
              </div>
           </div>
