@@ -132,10 +132,6 @@ export default function InvestmentStrategies() {
                   ))}
                 </div>
 
-                <p className="text-center text-sm text-muted-foreground mt-2">
-                  Total Return includes a conservative land appreciation assumption (11%).
-                </p>
-
                 {/* Table */}
                 <div className="border border-border rounded-lg overflow-hidden bg-background shadow-sm">
                   <div className="grid grid-cols-3 bg-muted/50 p-4 text-xs font-bold uppercase tracking-wider text-muted-foreground border-b border-border">
