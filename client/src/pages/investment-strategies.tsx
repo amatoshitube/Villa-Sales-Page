@@ -244,6 +244,9 @@ export default function InvestmentStrategies() {
                 <p className="text-xs text-muted-foreground mt-4 italic">
                   Operating costs include: utilities, housekeeping, pool & garden, minor repairs, guest support.
                 </p>
+                <p className="text-xs text-muted-foreground mt-4 italic">
+                  Total Return includes a conservative land appreciation assumption (11%).
+                </p>
               </div>
             </Tabs>
           </div>
