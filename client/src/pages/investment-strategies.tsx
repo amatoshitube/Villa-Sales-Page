@@ -133,7 +133,7 @@ export default function InvestmentStrategies() {
                 </div>
 
                 {/* Table */}
-                <div className="border border-border rounded-lg overflow-hidden bg-background">
+                <div className="border border-border rounded-lg overflow-hidden bg-background shadow-sm">
                   <div className="grid grid-cols-3 bg-muted/50 p-4 text-xs font-bold uppercase tracking-wider text-muted-foreground border-b border-border">
                     <div>Metric</div>
                     <div className="text-right">Conservative</div>
@@ -142,13 +142,20 @@ export default function InvestmentStrategies() {
                   {[
                     { label: "Occupancy Rate", cons: "65%", up: "75%", highlight: false },
                     { label: "Daily Rate (Avg)", cons: "€180", up: "€200", highlight: false },
-                    { label: "Gross Revenue", cons: "€42,705", up: "€54,750", highlight: false },
-                    { label: "Net to Owner (80%)", cons: "€34,164", up: "€43,800", highlight: true },
+                    { label: "Gross Revenue", cons: "€42,705", up: "€54,750", highlight: true, border: true },
+                    
+                    { label: "Platform Fees (OTA ~15%)", cons: "- €6,405", up: "- €8,210", highlight: false, textClass: "text-red-500/80" },
+                    { label: "Operational Costs", cons: "- €3,500", up: "- €4,000", highlight: false, textClass: "text-red-500/80" },
+                    
+                    { label: "Net Operating Income", cons: "€32,800", up: "€42,540", highlight: false, fontClass: "font-semibold" },
+                    { label: "Management Fee (20%)", cons: "- €6,560", up: "- €8,508", highlight: false, textClass: "text-red-500/80" },
+                    
+                    { label: "Net to Owner (Pre-Tax)", cons: "€26,240", up: "€34,032", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
-                    <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
-                      <div className={row.highlight ? "text-primary" : "text-muted-foreground"}>{row.label}</div>
-                      <div className="text-right font-mono">{row.cons}</div>
-                      <div className="text-right font-mono">{row.up}</div>
+                    <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""} ${row.border ? "border-b-2 border-primary/20" : ""}`}>
+                      <div className={`${row.fontClass || "font-medium"} ${row.textClass || "text-foreground"}`}>{row.label}</div>
+                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.cons}</div>
+                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.up}</div>
                     </div>
                   ))}
                 </div>
