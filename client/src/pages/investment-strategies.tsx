@@ -140,15 +140,15 @@ export default function InvestmentStrategies() {
                     <div className="text-right">Upside</div>
                   </div>
                   {[
-                    { label: "ADR gross", cons: "140", up: "180", highlight: false },
-                    { label: "ADR after OTA (18%)", cons: "114,8", up: "147,6", highlight: false },
+                    { label: "ADR gross", cons: "140 €", up: "180 €", highlight: false },
+                    { label: "ADR after OTA (18%)", cons: "115 €", up: "148 €", highlight: false },
                     { label: "Occupancy", cons: "65%", up: "85%", highlight: false },
                     { label: "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
-                    { label: "operating costs", cons: "7.000 €", up: "7.000 €", highlight: false },
-                    { label: "managment fee", cons: "4.047 €", up: "7.759 €", highlight: false },
-                    { label: "net income", cons: "16.189 €", up: "31.034 €", highlight: false, fontClass: "font-bold" },
-                    { label: "ROI", cons: "6,6%", up: "12,7%", highlight: false },
-                    { label: "Total Return", cons: "7,3%", up: "13,7%", highlight: true, fontClass: "font-bold text-lg text-primary" },
+                    { label: "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
+                    { label: "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
+                    { label: "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
+                    { label: "Estimated Net Yield", cons: "6,9%", up: "13,3%", highlight: false },
+                    { label: "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
                     <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""}`}>
                       <div className={`${row.fontClass || "font-medium"} ${row.textClass || "text-foreground"}`}>{row.label}</div>
