@@ -237,7 +237,7 @@ export default function InvestmentStrategies() {
                 <p className="text-sm font-medium text-foreground mt-4 italic">
                   Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
                 </p>
-                <p className="text-xs text-muted-foreground mt-4 italic">
+                <p className="text-xs text-muted-foreground mt-6 italic">
                   Operating costs include: utilities, housekeeping, pool & garden, minor repairs, guest support.
                 </p>
                 <p className="text-xs text-muted-foreground mt-4 italic">
