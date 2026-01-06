@@ -468,7 +468,7 @@ export default function Home() {
 
             <Button 
               className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-8 py-8 text-lg font-bold shadow-xl group border-none min-w-[280px]"
-              onClick={() => window.location.href = "/investment#roi-scenarios"}
+              onClick={() => window.location.href = "/investment-strategies"}
             >
               See Full ROI Model & Assumptions <TrendingUp className="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" />
             </Button>
