@@ -231,10 +231,13 @@ export default function InvestmentStrategies() {
                 <h4 className="font-bold text-sm mb-4 text-primary">* What does "Estimated Net Yield" include?</h4>
                 <ul className="space-y-2 text-sm font-medium text-foreground ml-8">
                   <li>✓ OTA fees (18%)</li>
-                  <li>✓ Operating costs: utilities, housekeeping, pool & garden, minor repairs, guest support.</li>
+                  <li>✓ Operating costs</li>
                   <li>✓ Management fee (20% of operating profit)</li>
                 </ul>
-                <p className="text-[10px] mt-3 text-muted-foreground italic">
+                <p className="text-xs text-muted-foreground mt-3 ml-8 italic">
+                  Operating costs include: utilities, housekeeping, pool & garden, minor repairs, guest support.
+                </p>
+                <p className="text-[10px] mt-2 ml-8 text-muted-foreground italic">
                   Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
                 </p>
               </div>
