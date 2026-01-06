@@ -388,7 +388,7 @@ export default function Home() {
             Choose between active control, passive income, or guaranteed returns.
           </p>
 
-          <div className="grid md:grid-cols-3 gap-8 text-left">
+          <div className="grid md:grid-cols-3 gap-8 text-left mb-16">
             {/* Option 1 */}
             <div className="bg-white text-foreground p-8 rounded-sm shadow-md">
               <h3 className="text-2xl font-bold mb-1">Self Management</h3>
@@ -439,27 +439,46 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* ROI & Cashflow Scenarios */}
-      <section className="py-24 bg-background">
-        <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
-          <h2 className="text-4xl font-serif mb-12 text-foreground">ROI & Cashflow Scenarios</h2>
-          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {[
-              { label: "Estimated Net Yield *", value: "13%" },
-              { label: "Annual Net Income", value: "€32k" },
-              { label: "Break-even", value: "7.5 Years" },
-            ].map((stat, i) => (
-              <div key={i} className="bg-card p-8 border border-border rounded-sm shadow-sm">
-                <div className="text-sm text-muted-foreground mb-2">{stat.label}</div>
-                <div className="text-4xl font-bold text-primary font-mono">{stat.value}</div>
+          {/* ROI Footer Strip */}
+          <div className="bg-white/10 backdrop-blur-sm rounded-sm p-4 md:p-6 flex flex-col lg:flex-row items-center justify-between gap-8 border border-white/20">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+              <div className="text-left">
+                <div className="text-xs uppercase tracking-widest text-white/60 font-bold mb-1">ROI Snapshot</div>
+                <div className="text-sm font-medium text-white/90 whitespace-nowrap">(Upside Scenario)</div>
               </div>
-            ))}
+              
+              <div className="flex flex-wrap justify-center gap-4 md:gap-8">
+                <div className="text-center md:text-left">
+                  <div className="text-[10px] uppercase tracking-wider text-white/50">Net Yield</div>
+                  <div className="text-xl font-bold text-white">13%</div>
+                </div>
+                <div className="hidden md:block w-px h-8 bg-white/10" />
+                <div className="text-center md:text-left">
+                  <div className="text-[10px] uppercase tracking-wider text-white/50">Annual Income</div>
+                  <div className="text-xl font-bold text-white">€32k</div>
+                </div>
+                <div className="hidden md:block w-px h-8 bg-white/10" />
+                <div className="text-center md:text-left">
+                  <div className="text-[10px] uppercase tracking-wider text-white/50">Break-even</div>
+                  <div className="text-xl font-bold text-white">7.5 Yrs</div>
+                </div>
+              </div>
+            </div>
+
+            <Button 
+              variant="outline" 
+              className="bg-transparent border-white/30 text-white hover:bg-white hover:text-primary transition-all rounded-none px-6 group"
+              onClick={() => window.location.href = "/investment-strategies"}
+            >
+              See Full ROI Model <TrendingUp className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </Button>
           </div>
         </div>
       </section>
+
+      {/* Removed separate ROI & Cashflow Scenarios section as it's now integrated */}
+
 
       {/* Final Contact Form Section (with Integrated Scarcity Header) */}
       <div id="contact-form" className="bg-muted/30 pb-24 pt-24">
