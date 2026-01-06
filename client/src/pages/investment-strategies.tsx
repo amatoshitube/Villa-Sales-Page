@@ -142,16 +142,13 @@ export default function InvestmentStrategies() {
                   {[
                     { label: "Occupancy Rate", cons: "65%", up: "75%", highlight: false },
                     { label: "Daily Rate (Avg)", cons: "€180", up: "€200", highlight: false },
-                    { label: "Gross Revenue", cons: "€42,705", up: "€54,750", highlight: true, border: true },
-                    
-                    { label: "Management Fee & Expenses (20%)", cons: "- €8,541", up: "- €10,950", highlight: false, textClass: "text-red-500/80" },
-                    
-                    { label: "Net to Owner (80%)", cons: "€34,164", up: "€43,800", highlight: true, fontClass: "font-bold text-lg text-primary" },
+                    { label: "Gross Revenue", cons: "€42,705", up: "€54,750", highlight: false },
+                    { label: "Net to Owner (80%)", cons: "€34,164", up: "€43,800", highlight: true },
                   ].map((row, i) => (
-                    <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""} ${row.border ? "border-b-2 border-primary/20" : ""}`}>
-                      <div className={`${row.fontClass || "font-medium"} ${row.textClass || "text-foreground"}`}>{row.label}</div>
-                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.cons}</div>
-                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.up}</div>
+                    <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5 font-bold" : ""}`}>
+                      <div className={row.highlight ? "text-primary" : "text-muted-foreground"}>{row.label}</div>
+                      <div className="text-right font-mono">{row.cons}</div>
+                      <div className="text-right font-mono">{row.up}</div>
                     </div>
                   ))}
                 </div>
