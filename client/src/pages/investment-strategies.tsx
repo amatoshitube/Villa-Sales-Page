@@ -229,7 +229,7 @@ export default function InvestmentStrategies() {
 
               <div className="mt-8 p-6 rounded-lg border border-border/50 bg-blue-50/30 dark:bg-blue-950/20">
                 <h4 className="font-bold text-sm mb-4 text-primary">* What does "Estimated Net Yield" include?</h4>
-                <ul className="space-y-2 text-xs text-muted-foreground ml-8">
+                <ul className="space-y-2 text-sm font-medium text-foreground ml-8">
                   <li>✓ OTA fees (18%)</li>
                   <li>✓ Operating costs: utilities, housekeeping, pool & garden, minor repairs, guest support.</li>
                   <li>✓ Management fee (20% of operating profit)</li>
