@@ -467,10 +467,10 @@ export default function Home() {
             </div>
 
             <Button 
-              className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-8 py-8 text-lg font-bold shadow-xl group border-none min-w-[280px]"
+              className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-6 py-4 text-base font-bold shadow-xl group border-none min-w-[200px]"
               onClick={() => window.location.href = "/investment-strategies"}
             >
-              See Full ROI Model & Assumptions <TrendingUp className="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" />
+              See Full ROI Model & Assumptions <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
         </div>
