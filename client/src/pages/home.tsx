@@ -441,37 +441,36 @@ export default function Home() {
           </div>
 
           {/* ROI Footer Strip */}
-          <div className="bg-white/10 backdrop-blur-sm rounded-sm p-4 md:p-6 flex flex-col lg:flex-row items-center justify-between gap-8 border border-white/20">
-            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
-              <div className="text-left">
-                <div className="text-xs uppercase tracking-widest text-white/60 font-bold mb-1">ROI Snapshot</div>
-                <div className="text-sm font-medium text-white/90 whitespace-nowrap">(Upside Scenario)</div>
+          <div className="bg-white/5 backdrop-blur-md rounded-sm p-6 md:p-10 flex flex-col lg:flex-row items-center justify-between gap-10 border border-white/10 shadow-2xl">
+            <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+              <div className="text-center md:text-left">
+                <div className="text-xl md:text-2xl font-serif font-semibold text-white mb-1">ROI Snapshot</div>
+                <div className="text-sm font-medium text-white/70 italic">(Upside Scenario)</div>
               </div>
               
-              <div className="flex flex-wrap justify-center gap-4 md:gap-8">
-                <div className="text-center md:text-left">
-                  <div className="text-[10px] uppercase tracking-wider text-white/50">Net Yield</div>
-                  <div className="text-xl font-bold text-white">13%</div>
+              <div className="flex flex-wrap justify-center gap-8 md:gap-12">
+                <div className="text-center md:text-left group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Net Yield</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">13%</div>
                 </div>
-                <div className="hidden md:block w-px h-8 bg-white/10" />
-                <div className="text-center md:text-left">
-                  <div className="text-[10px] uppercase tracking-wider text-white/50">Annual Income</div>
-                  <div className="text-xl font-bold text-white">€32k</div>
+                <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
+                <div className="text-center md:text-left group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Annual Income</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">€32k</div>
                 </div>
-                <div className="hidden md:block w-px h-8 bg-white/10" />
-                <div className="text-center md:text-left">
-                  <div className="text-[10px] uppercase tracking-wider text-white/50">Break-even</div>
-                  <div className="text-xl font-bold text-white">7.5 Yrs</div>
+                <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
+                <div className="text-center md:text-left group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Break-even</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7.5 <span className="text-lg">Yrs</span></div>
                 </div>
               </div>
             </div>
 
             <Button 
-              variant="outline" 
-              className="bg-transparent border-white/30 text-white hover:bg-white hover:text-primary transition-all rounded-none px-6 group"
+              className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-8 py-8 text-lg font-bold shadow-xl group border-none min-w-[280px]"
               onClick={() => window.location.href = "/investment-strategies"}
             >
-              See Full ROI Model <TrendingUp className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              See Full ROI Model & Assumptions <TrendingUp className="ml-3 w-6 h-6 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
         </div>
