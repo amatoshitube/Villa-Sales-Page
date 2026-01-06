@@ -379,6 +379,88 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Investment Strategies - Added from Investment Page */}
+      <section className="py-24 bg-[#5c6e4a] text-white">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
+          <h2 className="text-4xl md:text-5xl font-serif mb-6">Investment Strategies</h2>
+          <p className="text-xl text-white/80 max-w-2xl mx-auto mb-16">
+            Flexible ownership models designed to match your financial goals and lifestyle.
+            Choose between active control, passive income, or guaranteed returns.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-8 text-left">
+            {/* Option 1 */}
+            <div className="bg-white text-foreground p-8 rounded-sm shadow-md">
+              <h3 className="text-2xl font-bold mb-1">Self Management</h3>
+              <p className="text-sm text-muted-foreground mb-6">Maximum Control</p>
+              <div className="text-3xl font-bold text-primary mb-6">100% <span className="text-sm font-normal text-muted-foreground">Profit</span></div>
+              <p className="text-sm text-muted-foreground mb-8">
+                You own the villa and manage it entirely. Ideal for those who want a holiday home they can also rent out privately.
+              </p>
+              <ul className="space-y-3 text-sm border-t pt-6">
+                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
+                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
+                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Low HOA Fees</li>
+              </ul>
+            </div>
+
+            {/* Option 2 */}
+            <div className="bg-[#c2a35d] text-white p-8 rounded-sm shadow-xl transform md:-translate-y-4">
+              <h3 className="text-2xl font-bold mb-1">Revenue Share</h3>
+              <p className="text-white/80 text-sm mb-6">Passive Income</p>
+              <div className="text-3xl font-bold mb-6">80/20 <span className="text-sm font-normal text-white/80">Split</span></div>
+              <p className="text-sm mb-8">
+                We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
+              </p>
+              <ul className="space-y-3 text-sm border-t border-white/20 pt-6">
+                <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
+                <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
+                <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
+              </ul>
+            </div>
+
+            {/* Option 3 */}
+            <div className="bg-white text-foreground p-8 rounded-sm shadow-md relative">
+              <div className="absolute top-4 left-4">
+                <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">Only 1 slot left</div>
+              </div>
+              <div className="mt-8">
+                <h3 className="text-2xl font-bold mb-1">Guaranteed Return</h3>
+                <p className="text-sm text-muted-foreground mb-6">Predictable cashflow</p>
+                <div className="text-3xl font-bold text-primary mb-6">€20,000 <span className="text-sm font-normal text-muted-foreground">/ Year</span></div>
+                <p className="text-sm text-muted-foreground mb-8">
+                  Fixed income guaranteed for the first 3 years, regardless of occupancy rates. We take all the risk.
+                </p>
+                <ul className="space-y-3 text-sm border-t pt-6">
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Fixed Bankable Income</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Routine maintenance included</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> 3 Year Contract</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ROI & Cashflow Scenarios */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
+          <h2 className="text-4xl font-serif mb-12 text-foreground">ROI & Cashflow Scenarios</h2>
+          <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {[
+              { label: "Estimated Net Yield *", value: "13%" },
+              { label: "Annual Net Income", value: "€32k" },
+              { label: "Break-even", value: "7.5 Years" },
+            ].map((stat, i) => (
+              <div key={i} className="bg-card p-8 border border-border rounded-sm shadow-sm">
+                <div className="text-sm text-muted-foreground mb-2">{stat.label}</div>
+                <div className="text-4xl font-bold text-primary font-mono">{stat.value}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Final Contact Form Section (with Integrated Scarcity Header) */}
       <div id="contact-form" className="bg-muted/30 pb-24 pt-24">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
