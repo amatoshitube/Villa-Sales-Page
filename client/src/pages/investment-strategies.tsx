@@ -119,9 +119,9 @@ export default function InvestmentStrategies() {
               <TabsContent value="revenue-share" className="space-y-8">
                 <div className="grid md:grid-cols-3 gap-6">
                   {[
-                    { label: "Estimated Net Yield *", value: "11 - 14%", sub: "conservative" },
-                    { label: "Annual Net Income", value: "€26k - €34k", sub: "projected" },
-                    { label: "Break-even", value: "6-7 Years", sub: "from rental income" },
+                    { label: "Estimated Net Yield *", value: "11 - 14%", sub: "" },
+                    { label: "Annual Net Income", value: "€26k - €34k", sub: "" },
+                    { label: "Break-even", value: "6-7 Years", sub: "" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
