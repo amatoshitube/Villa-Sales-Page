@@ -234,10 +234,10 @@ export default function InvestmentStrategies() {
                   <li>✓ Operating costs</li>
                   <li>✓ Management fee (20% of operating profit)</li>
                 </ul>
-                <p className="text-[10px] mt-3 text-muted-foreground italic">
+                <p className="text-sm font-medium text-foreground mt-4 italic">
                   Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
                 </p>
-                <p className="text-xs text-muted-foreground mt-3 ml-8 italic">
+                <p className="text-xs text-muted-foreground mt-4 italic">
                   Operating costs include: utilities, housekeeping, pool & garden, minor repairs, guest support.
                 </p>
               </div>
