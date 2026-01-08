@@ -3,7 +3,7 @@ import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, Mountain, Waves, Anchor, Wind, ExternalLink } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
+import lombokCoastline from "@assets/6_1767896023312.png";
 import mandalikaCircuit from "@assets/8_1767895782795.png";
 
 export default function WhyLombok() {
@@ -15,7 +15,7 @@ export default function WhyLombok() {
         <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img 
-              src={aerialView} 
+              src={lombokCoastline} 
               alt="Lombok Pristine Coastline" 
               className="w-full h-full object-cover"
             />
