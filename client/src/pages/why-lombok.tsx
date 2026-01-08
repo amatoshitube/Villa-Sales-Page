@@ -11,6 +11,16 @@ import rinjani from "@assets/3_1767896459130.png";
 import waterfalls from "@assets/Transform_to_vertical_portrait_format_916_maintai-176789719823_1767897250639.png";
 import surfing1 from "@assets/Edit_this_surfing_scene_in_the_areas_of_mark_1_s-1767896845803_1767900267648.png";
 import surfing2 from "@assets/6_1767900397857.png";
+import cliff1 from "@assets/image_1767901970596.png";
+import cliff2 from "@assets/image_1767901978451.png";
+import beach1 from "@assets/image_1767901982409.png";
+import sunset from "@assets/image_1767901992641.png";
+import jungle from "@assets/image_1767901999444.png";
+import culture from "@assets/image_1767902005606.png";
+import beach2 from "@assets/image_1767902010759.png";
+import beach3 from "@assets/image_1767902020234.png";
+import buffalos from "@assets/image_1767902029476.png";
+import localLife from "@assets/image_1767902032144.png";
 
 export default function WhyLombok() {
   return (
@@ -270,6 +280,88 @@ export default function WhyLombok() {
                 </div>
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
                   <img src={surfing2} alt="Lombok Coastline for Surfing" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Section: Beautiful Beaches */}
+          <section className="py-24 border-t border-border">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4">Beautiful Beaches</h2>
+              <p className="text-lg text-muted-foreground">Pristine white sand, crystal-clear waters, and untouched coastline.</p>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                <img src={beach1} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                <img src={beach2} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                <img src={beach3} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                <img src={buffalos} alt="Lombok Beach Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+            </div>
+          </section>
+
+          {/* Section: Dramatic Cliffs */}
+          <section className="py-24 border-t border-border">
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="space-y-6">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Dramatic Cliffs</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Lombok's southern coastline features dramatic limestone cliffs that plunge into turquoise waters—a striking contrast to the calm beaches of the north.
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                  <img src={cliff1} alt="Lombok Cliffs" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                  <img src={cliff2} alt="Lombok Cliffs" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Section: Tropical Nature & Sunsets */}
+          <section className="py-24 border-t border-border">
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="grid grid-cols-2 gap-4 order-2 lg:order-1">
+                <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                  <img src={jungle} alt="Lombok Jungle" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                  <img src={sunset} alt="Lombok Sunset" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+              </div>
+              <div className="space-y-6 order-1 lg:order-2">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Tropical Paradise</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Lush rainforests, swaying palms, and legendary sunsets—Lombok offers the unspoiled tropical experience that travelers dream of.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Section: Local Culture */}
+          <section className="py-24 border-t border-border">
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="space-y-6">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Authentic Local Culture</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Experience the rich Sasak culture—traditional ceremonies, warm hospitality, and a way of life that has remained unchanged for generations.
+                </p>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                  <img src={culture} alt="Sasak Culture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                  <img src={localLife} alt="Local Life Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
             </div>
