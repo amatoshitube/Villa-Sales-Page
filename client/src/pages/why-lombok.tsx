@@ -3,12 +3,14 @@ import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, ExternalLink } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import lombokCoastline from "@assets/6_1767896023312.png";
+import lombokHero from "@assets/1_1767900471308.png";
 import mandalikaCircuit from "@assets/8_1767895782795.png";
 import pinkBeach1 from "@assets/4_1767896449460.png";
 import pinkBeach2 from "@assets/5_1767896453733.png";
 import rinjani from "@assets/3_1767896459130.png";
 import waterfalls from "@assets/Transform_to_vertical_portrait_format_916_maintai-176789719823_1767897250639.png";
+import surfing1 from "@assets/Edit_this_surfing_scene_in_the_areas_of_mark_1_s-1767896845803_1767900267648.png";
+import surfing2 from "@assets/6_1767900397857.png";
 
 export default function WhyLombok() {
   return (
@@ -19,7 +21,7 @@ export default function WhyLombok() {
         <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
             <img 
-              src={lombokCoastline} 
+              src={lombokHero} 
               alt="Lombok Pristine Coastline" 
               className="w-full h-full object-cover"
             />
@@ -236,12 +238,46 @@ export default function WhyLombok() {
 
               {/* Waterfalls */}
               <div className="space-y-4">
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
-                  <img src={waterfalls} alt="Lombok Waterfalls" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/10">
+                  <img src={waterfalls} alt="Lombok Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="text-center pt-2">
                   <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
                   <p className="text-sm text-muted-foreground mt-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Section: Surfing */}
+          <section className="py-24 border-t border-border">
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="space-y-8">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">World-Class Surf Breaks</h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  South Lombok is home to some of Asia's best surf spots. From beginner-friendly beach breaks to challenging reef breaks, Lombok attracts surfers from around the world year-round.
+                </p>
+                <ul className="space-y-3 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Desert Point—one of the world's longest left-handers</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Gerupuk Bay—5 breaks for all skill levels</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>Consistent swells from April to October</span>
+                  </li>
+                </ul>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
+                  <img src={surfing1} alt="Surfing in Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
+                  <img src={surfing2} alt="Lombok Coastline for Surfing" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
             </div>
