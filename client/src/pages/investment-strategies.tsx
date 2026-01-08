@@ -100,7 +100,7 @@ export default function InvestmentStrategies() {
         </section>
 
         {/* ROI Calculator Section */}
-        <section className="py-24 bg-card">
+        <section id="roi-section" className="py-24 bg-card">
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl mb-4 font-serif">ROI & Cashflow Scenarios</h2>
