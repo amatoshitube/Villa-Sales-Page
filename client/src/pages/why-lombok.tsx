@@ -66,7 +66,7 @@ export default function WhyLombok() {
           {/* Section A: The Bali Comparison */}
           <section className="py-24">
             <div className="max-w-4xl mx-auto text-center space-y-8">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight">
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">
                 "The 'Bali of 20 years ago'—but with infrastructure from day one."
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
@@ -84,18 +84,18 @@ export default function WhyLombok() {
               <p className="text-lg text-muted-foreground leading-relaxed mb-8 text-center">
                 Government-backed destination development means lower friction for travelers—and stronger long-term demand for quality stays.
               </p>
-              <h3 className="text-xl font-bold mb-6 text-center">Why this matters to investors:</h3>
+              <h3 className="text-xl font-bold mb-6 text-center text-foreground">Why this matters to investors:</h3>
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="font-bold mb-3 text-primary">Better access</h4>
+                  <h4 className="font-semibold mb-3 text-foreground">Better access</h4>
                   <p className="text-sm text-muted-foreground">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
                 </div>
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="font-bold mb-3 text-primary">Destination visibility</h4>
+                  <h4 className="font-semibold mb-3 text-foreground">Destination visibility</h4>
                   <p className="text-sm text-muted-foreground">Recurring international events and national promotion increase awareness and demand.</p>
                 </div>
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="font-bold mb-3 text-primary">Long-term positioning</h4>
+                  <h4 className="font-semibold mb-3 text-foreground">Long-term positioning</h4>
                   <p className="text-sm text-muted-foreground">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
                 </div>
               </div>
@@ -106,7 +106,7 @@ export default function WhyLombok() {
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
               <div className="space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight">Massive Institutional Support</h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Massive Institutional Support</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   Lombok's Mandalika area is being developed as a strategic tourism destination—supported by large-scale infrastructure and international events that bring global visibility and recurring visitor demand.
                 </p>
@@ -160,7 +160,7 @@ export default function WhyLombok() {
                 <span className="text-muted-foreground text-sm">[Immagine placeholder]</span>
               </div>
               <div className="order-1 lg:order-2 space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight">Lombok is easier to reach than ever</h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Lombok is easier to reach than ever</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   Air connectivity is improving, and passenger volumes continue to grow—supporting higher tourism flow and longer seasons.
                 </p>
@@ -188,7 +188,7 @@ export default function WhyLombok() {
           {/* Section D: Tourism Trending */}
           <section className="py-24 border-t border-border">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight mb-8">Tourism is trending upward</h2>
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight mb-8 text-foreground font-medium">Tourism is trending upward</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
                 Official statistics track foreign visitor arrivals through Lombok's main international gateway—providing transparent, month-by-month signals of demand.
               </p>
@@ -202,7 +202,7 @@ export default function WhyLombok() {
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight">A destination with depth (not just beach)</h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">A destination with depth (not just beach)</h2>
                 <ul className="space-y-5">
                   <li className="flex items-start gap-4">
                     <Mountain className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
@@ -233,7 +233,7 @@ export default function WhyLombok() {
             <div className="max-w-3xl mx-auto">
               <Card className="border-none shadow-lg bg-muted/30">
                 <CardContent className="pt-8 pb-8 px-8 space-y-4 text-center">
-                  <h3 className="text-2xl font-bold">Investment Process Support</h3>
+                  <h3 className="text-2xl font-bold text-foreground">Investment Process Support</h3>
                   <p className="text-muted-foreground">
                     Clear purchase steps, document package, and notary-led process for international buyers.
                   </p>
