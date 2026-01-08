@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, Mountain, Waves, Anchor, Wind, ExternalLink } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import aerialView from "@assets/stock_images/aerial_view_lombok_c_b01fa180.jpg";
+import mandalikaCircuit from "@assets/8_1767895782795.png";
 
 export default function WhyLombok() {
   return (
@@ -147,8 +148,12 @@ export default function WhyLombok() {
                   </a>
                 </div>
               </div>
-              <div className="aspect-[4/3] bg-muted/30 border border-border rounded-sm flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">[Immagine placeholder]</span>
+              <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
+                <img 
+                  src={mandalikaCircuit} 
+                  alt="Mandalika International Street Circuit" 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </section>
