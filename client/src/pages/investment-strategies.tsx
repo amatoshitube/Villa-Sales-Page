@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
@@ -6,6 +7,16 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Check, ShieldCheck, Calendar, TrendingUp, DollarSign } from "lucide-react";
 
 export default function InvestmentStrategies() {
+  useEffect(() => {
+    if (window.location.hash === "#roi-section") {
+      setTimeout(() => {
+        const element = document.getElementById("roi-section");
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }, []);
   return (
     <Layout>
       <div className="pb-12 bg-background min-h-screen">
