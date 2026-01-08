@@ -1,10 +1,14 @@
 import { motion } from "framer-motion";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { Check, Landmark, Plane, Mountain, Waves, Anchor, Wind, ExternalLink } from "lucide-react";
+import { Check, Landmark, Plane, ExternalLink } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import lombokCoastline from "@assets/6_1767896023312.png";
 import mandalikaCircuit from "@assets/8_1767895782795.png";
+import pinkBeach1 from "@assets/4_1767896449460.png";
+import pinkBeach2 from "@assets/5_1767896453733.png";
+import rinjani from "@assets/3_1767896459130.png";
+import waterfalls from "@assets/Transform_to_vertical_portrait_format_916_maintai-176789719823_1767897250639.png";
 
 export default function WhyLombok() {
   return (
@@ -158,77 +162,87 @@ export default function WhyLombok() {
             </div>
           </section>
 
-          {/* Section C: Air Connectivity */}
+          {/* Section C: Air Connectivity - NO IMAGE */}
           <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-start">
-              <div className="order-2 lg:order-1 aspect-[4/3] bg-muted/30 border border-border rounded-sm flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">[Immagine placeholder]</span>
-              </div>
-              <div className="order-1 lg:order-2 space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Lombok is easier to reach than ever</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  Air connectivity is improving, and passenger volumes continue to grow—supporting higher tourism flow and longer seasons.
-                </p>
-                <ul className="space-y-4">
-                  <li className="flex items-start gap-4">
-                    <Plane className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Lombok Airport served 2.36M+ passengers in 2024 (reported)</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Infrastructure readiness for international operations (Antara)</span>
-                  </li>
-                </ul>
+            <div className="max-w-3xl mx-auto space-y-8">
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium text-center">Lombok is easier to reach than ever</h2>
+              <p className="text-lg text-muted-foreground leading-relaxed text-center">
+                Air connectivity is improving, and passenger volumes continue to grow—supporting higher tourism flow and longer seasons.
+              </p>
+              <ul className="space-y-4 max-w-xl mx-auto">
+                <li className="flex items-start gap-4">
+                  <Plane className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                  <span>Lombok Airport served 2.36M+ passengers in 2024 (reported)</span>
+                </li>
+                <li className="flex items-start gap-4">
+                  <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                  <span>Infrastructure readiness for international operations (Antara)</span>
+                </li>
+              </ul>
 
-                <div className="pt-4 text-xs text-muted-foreground border-t border-border/50">
-                  <span className="font-medium">Source: </span>
-                  <a href="https://en.tempo.co/read/1960796/lombok-airport-serves-over-2-3mn-passengers-throughout-2024" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                    Tempo <ExternalLink className="w-3 h-3 inline" />
-                  </a>
-                </div>
+              <div className="pt-4 text-xs text-muted-foreground border-t border-border/50 text-center">
+                <span className="font-medium">Source: </span>
+                <a href="https://en.tempo.co/read/1960796/lombok-airport-serves-over-2-3mn-passengers-throughout-2024" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  Tempo <ExternalLink className="w-3 h-3 inline" />
+                </a>
               </div>
             </div>
           </section>
 
-          {/* Section D: Tourism Trending */}
+          {/* Section D: Tourism Trending - NO IMAGE */}
           <section className="py-24 border-t border-border">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-serif leading-tight mb-8 text-foreground font-medium">Tourism is trending upward</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
                 Official statistics track foreign visitor arrivals through Lombok's main international gateway—providing transparent, month-by-month signals of demand.
               </p>
-              <div className="mt-12 aspect-[16/9] bg-muted/30 border border-border rounded-sm flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">[Immagine/Grafico placeholder]</span>
-              </div>
             </div>
           </section>
 
-          {/* Section E: Destination with Depth */}
+          {/* Section: What to Visit */}
           <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">A destination with depth (not just beach)</h2>
-                <ul className="space-y-5">
-                  <li className="flex items-start gap-4">
-                    <Mountain className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Mount Rinjani & crater lake trekking</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Waves className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Waterfalls and rainforest landscapes in the north</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Anchor className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>The Gili Islands for diving, sailing, and slow luxury</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Wind className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>World-class surf breaks (South Lombok)</span>
-                  </li>
-                </ul>
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4">What to Visit</h2>
+              <p className="text-lg text-muted-foreground">A destination with depth—not just beach.</p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-8">
+              {/* Pink Beach */}
+              <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={pinkBeach1} alt="Pink Beach Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={pinkBeach2} alt="Pink Beach Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
+                  <p className="text-sm text-muted-foreground mt-2">One of the world's few pink sand beaches—rare coral creates the stunning color.</p>
+                </div>
               </div>
-              <div className="aspect-[4/3] bg-muted/30 border border-border rounded-sm flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">[Immagine placeholder]</span>
+
+              {/* Mount Rinjani */}
+              <div className="space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
+                  <img src={rinjani} alt="Mount Rinjani Crater Lake" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Mount Rinjani</h3>
+                  <p className="text-sm text-muted-foreground mt-2">Indonesia's second-highest volcano with a stunning crater lake—world-class trekking.</p>
+                </div>
+              </div>
+
+              {/* Waterfalls */}
+              <div className="space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
+                  <img src={waterfalls} alt="Lombok Waterfalls" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
+                  <p className="text-sm text-muted-foreground mt-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
+                </div>
               </div>
             </div>
           </section>
