@@ -164,40 +164,32 @@ export default function WhyLombok() {
             </div>
           </section>
 
-          {/* Section C: Air Connectivity - NO IMAGE */}
-          <section className="py-24 border-t border-border">
-            <div className="max-w-3xl mx-auto space-y-8">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium text-center">Lombok is easier to reach than ever</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed text-center">
-                Air connectivity is improving, and passenger volumes continue to grow—supporting higher tourism flow and longer seasons.
-              </p>
-              <ul className="space-y-4 max-w-xl mx-auto">
-                <li className="flex items-start gap-4">
-                  <Plane className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                  <span>Lombok Airport served 2.36M+ passengers in 2024 (reported)</span>
-                </li>
-                <li className="flex items-start gap-4">
-                  <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                  <span>Infrastructure readiness for international operations (Antara)</span>
-                </li>
-              </ul>
-
-              <div className="pt-4 text-xs text-muted-foreground border-t border-border/50 text-center">
-                <span className="font-medium">Source: </span>
-                <a href="https://en.tempo.co/read/1960796/lombok-airport-serves-over-2-3mn-passengers-throughout-2024" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                  Tempo <ExternalLink className="w-3 h-3 inline" />
-                </a>
+          {/* Section C & D: Connectivity & Tourism Combined */}
+          <section className="py-16 border-t border-border">
+            <div className="grid md:grid-cols-2 gap-12">
+              <div className="space-y-4">
+                <div className="flex items-center gap-3">
+                  <Plane className="w-6 h-6 text-primary" />
+                  <h3 className="text-xl font-bold text-foreground">Easier to Reach Than Ever</h3>
+                </div>
+                <p className="text-muted-foreground">
+                  Lombok Airport served 2.36M+ passengers in 2024, with infrastructure ready for international operations.
+                </p>
+                <div className="text-xs text-muted-foreground">
+                  <a href="https://en.tempo.co/read/1960796/lombok-airport-serves-over-2-3mn-passengers-throughout-2024" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                    Source: Tempo <ExternalLink className="w-3 h-3 inline" />
+                  </a>
+                </div>
               </div>
-            </div>
-          </section>
-
-          {/* Section D: Tourism Trending - NO IMAGE */}
-          <section className="py-24 border-t border-border">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight mb-8 text-foreground font-medium">Tourism is trending upward</h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Official statistics track foreign visitor arrivals through Lombok's main international gateway—providing transparent, month-by-month signals of demand.
-              </p>
+              <div className="space-y-4">
+                <div className="flex items-center gap-3">
+                  <Check className="w-6 h-6 text-primary" />
+                  <h3 className="text-xl font-bold text-foreground">Tourism Trending Upward</h3>
+                </div>
+                <p className="text-muted-foreground">
+                  Official statistics track foreign visitor arrivals through Lombok's main gateway—providing transparent, month-by-month signals of growing demand.
+                </p>
+              </div>
             </div>
           </section>
 
