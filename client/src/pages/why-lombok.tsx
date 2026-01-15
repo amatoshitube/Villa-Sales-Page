@@ -95,8 +95,8 @@ export default function WhyLombok() {
           {/* Section A: The Bali Comparison */}
           <section className="py-24">
             <div className="grid lg:grid-cols-[1fr_2fr_1fr] gap-12 items-center">
-              <div className="hidden lg:block aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                <img src={sideCliff} alt="Lombok Coastal Beauty" className="w-full h-full object-contain" />
+              <div className="hidden lg:block aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <img src={sideCliff} alt="Lombok Coastal Beauty" className="w-full h-full object-cover" />
               </div>
               <div className="max-w-4xl mx-auto text-center space-y-8">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">
@@ -109,8 +109,8 @@ export default function WhyLombok() {
                   The difference: Lombok's growth is being accelerated by planned destination development and infrastructure upgrades—rather than purely organic demand.
                 </p>
               </div>
-              <div className="hidden lg:block aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                <img src={sideJungle} alt="Lombok Tropical Nature" className="w-full h-full object-contain" />
+              <div className="hidden lg:block aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <img src={sideJungle} alt="Lombok Tropical Nature" className="w-full h-full object-cover" />
               </div>
             </div>
           </section>
