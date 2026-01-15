@@ -28,6 +28,9 @@ import horseRiding from "@assets/12_1768466448916.png";
 import paragliding from "@assets/13_1768467087237.png";
 import motocross from "@assets/14_1768466448918.png";
 import riceFields from "@assets/15_1768466448919.png";
+import warungSunrise from "@assets/16_1768467310254.png";
+import foodPlatter from "@assets/17_1768467310254.png";
+import diningExperience from "@assets/18_1768467310255.png";
 
 export default function WhyLombok() {
   return (
@@ -302,6 +305,25 @@ export default function WhyLombok() {
                 <div className="text-center pt-2">
                   <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
                   <p className="text-sm text-muted-foreground mt-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
+                </div>
+              </div>
+
+              {/* Local Flavors & Dining */}
+              <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={warungSunrise} alt="Warung Sunrise Gili Islands" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={foodPlatter} alt="Lombok Traditional Food" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
+                    <img src={diningExperience} alt="Dining with a View" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Local Flavors & Dining</h3>
+                  <p className="text-sm text-muted-foreground mt-2">From beachfront warungs to elevated dining experiences with panoramic views.</p>
                 </div>
               </div>
             </div>
