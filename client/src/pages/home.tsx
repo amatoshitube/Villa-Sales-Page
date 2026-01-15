@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Check, TrendingUp, ShieldCheck, Sun, DollarSign, ZoomIn } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { useForm } from "react-hook-form";
@@ -138,7 +139,7 @@ export default function Home() {
           >
             <motion.h1 variants={fadeIn} className="text-4xl md:text-6xl lg:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto drop-shadow-lg">
               Invest in Luxury Ocean-View Villas in Lombok
-            </motion.h1>
+         </motion.h1>
             
             <motion.div variants={fadeIn} className="flex flex-col md:block items-center gap-2 text-base md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto drop-shadow-md mt-12 md:mt-32">
               <span>Fully detached villas</span>
@@ -157,78 +158,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why This Investment Is Unique */}
-      <section className="relative py-24 overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img 
-            src={uniqueBg} 
-            alt="Luxury Villa Interior" 
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-black/50" />
-        </div>
-        <div className="container relative z-10 mx-auto px-8 md:px-12 lg:px-20">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl mb-8 text-white">Why This Investment Is Unique</h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-            {[
-              {
-                icon: TrendingUp,
-                title: "High Capital Appreciation",
-                desc: "Early entry into a booming Lombok market with projected land value increase of 15–20% per year."
-              },
-              {
-                icon: DollarSign,
-                title: "Flexible Ownership & Management Options",
-                desc: "Autonomous management, Revenue Share, or Guaranteed Income – you choose your level of involvement."
-              },
-              {
-                icon: ShieldCheck,
-                title: "Legal & Notary Support",
-                desc: "All legal and bureaucratic steps are handled by a certified Indonesian notary, so you can invest safely from anywhere in the world."
-              },
-              {
-                icon: Sun,
-                title: "Limited Availability & Tourism Growth",
-                desc: ["Limited opportunity: only 2 ocean-view villas left.", "Visitor numbers are surging with new Moto GP circuit and international airport expansion."]
-              }
-            ].map((item, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
-                viewport={{ once: true }}
-                className="flex flex-col items-start space-y-4 p-6 bg-background/90 border border-border hover-elevate rounded-sm backdrop-blur-sm"
-              >
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                  <item.icon className="w-6 h-6" />
-                </div>
-                <h3 className="text-lg font-bold">{item.title}</h3>
-                {Array.isArray(item.desc) ? (
-                  <div className="space-y-3">
-                    {item.desc.map((line, idx) => (
-                      <p key={idx} className="text-sm text-muted-foreground leading-relaxed">{line}</p>
-                    ))}
-                  </div>
-                ) : (
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-                )}
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="flex justify-center">
-            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 py-6 h-auto rounded-none" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-              Request Full Brochure & ROI Details
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* The Product (Villas) */}
+      {/* The Product (Villas) - SECOND SECTION */}
       <section className="py-24 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -379,7 +309,78 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Investment Strategies - Added from Investment Page */}
+      {/* Why This Investment Is Unique - THIRD SECTION */}
+      <section className="relative py-24 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={uniqueBg} 
+            alt="Luxury Villa Interior" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-black/50" />
+        </div>
+        <div className="container relative z-10 mx-auto px-8 md:px-12 lg:px-20">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl mb-8 text-white">Why This Investment Is Unique</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            {[
+              {
+                icon: TrendingUp,
+                title: "High Capital Appreciation",
+                desc: "Early entry into a booming Lombok market with projected land value increase of 15–20% per year."
+              },
+              {
+                icon: DollarSign,
+                title: "Flexible Ownership & Management Options",
+                desc: "Autonomous management, Revenue Share, or Guaranteed Income – you choose your level of involvement."
+              },
+              {
+                icon: ShieldCheck,
+                title: "Legal & Notary Support",
+                desc: "All legal and bureaucratic steps are handled by a certified Indonesian notary, so you can invest safely from anywhere in the world."
+              },
+              {
+                icon: Sun,
+                title: "Limited Availability & Tourism Growth",
+                desc: ["Limited opportunity: only 2 ocean-view villas left.", "Visitor numbers are surging with new Moto GP circuit and international airport expansion."]
+              }
+            ].map((item, i) => (
+              <motion.div 
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: i * 0.1 }}
+                viewport={{ once: true }}
+                className="flex flex-col items-start space-y-4 p-6 bg-background/90 border border-border hover-elevate rounded-sm backdrop-blur-sm"
+              >
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                  <item.icon className="w-6 h-6" />
+                </div>
+                <h3 className="text-lg font-bold">{item.title}</h3>
+                {Array.isArray(item.desc) ? (
+                  <div className="space-y-3">
+                    {item.desc.map((line, idx) => (
+                      <p key={idx} className="text-sm text-muted-foreground leading-relaxed">{line}</p>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                )}
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="flex justify-center">
+            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 py-6 h-auto rounded-none" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
+              Request Full Brochure & ROI Details
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Investment Strategies */}
       <section className="py-24 bg-[#5c6e4a] text-white">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
           <h2 className="text-4xl md:text-5xl font-serif mb-6">Investment Strategies</h2>
@@ -476,14 +477,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Removed separate ROI & Cashflow Scenarios section as it's now integrated */}
-
-
-      {/* Final Contact Form Section (with Integrated Scarcity Header) */}
+      {/* Final Contact Form Section */}
       <div id="contact-form" className="bg-muted/30 pb-24 pt-24">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 max-w-xl">
            
-           {/* Scarcity Strip attached to top of card - COMPACT VERSION */}
            <div className="bg-primary border-b-0 rounded-t-lg py-3 px-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-6 shadow-md text-center">
               <div className="flex items-center gap-2">
                  <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse flex-shrink-0" />
@@ -491,21 +488,17 @@ export default function Home() {
                    Only 2 villas remaining
                  </span>
               </div>
-              <div className="hidden sm:block w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
-              <p className="text-xs sm:text-sm text-white/90">
-                Guaranteed Return: <span className="font-semibold text-white whitespace-nowrap">1 slot left</span>
-              </p>
            </div>
 
-           <div className="bg-card p-8 border border-border shadow-sm rounded-b-lg rounded-tr-lg relative overflow-hidden -mt-[1px]">
-             
-             <div className="text-center mb-6">
-               <h3 className="text-2xl font-sans font-semibold text-foreground">Request the Brochure + ROI Model (PDF)</h3>
-               <p className="text-muted-foreground text-sm mt-2">Includes: ROI scenarios, assumptions, legal steps, and floor plan preview.</p>
-             </div>
-             <Form {...form}>
+           <Card className="border-none shadow-2xl rounded-t-none">
+            <CardContent className="p-8 md:p-10">
+              <div className="text-center mb-10">
+                <h2 className="text-3xl font-serif mb-3">Request Investment Deck</h2>
+                <p className="text-muted-foreground text-sm">Leave your details to receive the full brochure, floor plans, and ROI breakdown.</p>
+              </div>
 
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <FormField
                     control={form.control}
                     name="name"
@@ -513,7 +506,7 @@ export default function Home() {
                       <FormItem>
                         <Label>Full Name</Label>
                         <FormControl>
-                          <Input placeholder="John Doe" {...field} className="bg-background" />
+                          <Input placeholder="John Doe" className="rounded-none h-12" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -525,7 +518,7 @@ export default function Home() {
                     name="preferredContact"
                     render={({ field }) => (
                       <FormItem className="space-y-3">
-                        <Label>How should we send you the package?</Label>
+                        <Label>Preferred Contact Method</Label>
                         <FormControl>
                           <RadioGroup
                             onValueChange={field.onChange}
@@ -536,17 +529,13 @@ export default function Home() {
                               <FormControl>
                                 <RadioGroupItem value="email" />
                               </FormControl>
-                              <Label className="font-normal cursor-pointer">
-                                Email
-                              </Label>
+                              <Label className="font-normal">Email</Label>
                             </FormItem>
                             <FormItem className="flex items-center space-x-2 space-y-0">
                               <FormControl>
                                 <RadioGroupItem value="whatsapp" />
                               </FormControl>
-                              <Label className="font-normal cursor-pointer">
-                                WhatsApp
-                              </Label>
+                              <Label className="font-normal">WhatsApp</Label>
                             </FormItem>
                           </RadioGroup>
                         </FormControl>
@@ -555,64 +544,62 @@ export default function Home() {
                     )}
                   />
 
-                  {/* Conditional Logic based on form watch */}
-                   {form.watch("preferredContact") === "email" && (
-                      <FormField
-                        control={form.control}
-                        name="email"
-                        render={({ field }) => (
-                          <FormItem>
-                            <Label>Email Address <span className="text-red-500">*</span></Label>
-                            <FormControl>
-                              <Input placeholder="john@example.com" {...field} className="bg-background" />
-                            </FormControl>
-                            <FormMessage />
-                          </FormItem>
-                        )}
-                      />
-                   )}
-
-                   {form.watch("preferredContact") === "whatsapp" && (
-                      <div className="space-y-2">
-                        <Label>WhatsApp Number <span className="text-red-500">*</span></Label>
-                        <div className="flex gap-3">
-                          <FormField
-                            control={form.control}
-                            name="phoneCode"
-                            render={({ field }) => (
-                              <FormItem className="w-24">
-                                <FormControl>
-                                  <Input placeholder="+62" {...field} className="bg-background h-11 text-center" />
-                                </FormControl>
-                                <FormMessage />
-                              </FormItem>
-                            )}
-                          />
-                          <FormField
-                            control={form.control}
-                            name="phoneNumber"
-                            render={({ field }) => (
-                              <FormItem className="flex-1">
-                                <FormControl>
-                                  <Input placeholder="812 3456 7890" {...field} className="bg-background h-11" />
-                                </FormControl>
-                                <FormMessage />
-                              </FormItem>
-                            )}
-                          />
-                        </div>
+                  {form.watch("preferredContact") === "email" ? (
+                    <FormField
+                      control={form.control}
+                      name="email"
+                      render={({ field }) => (
+                        <FormItem>
+                          <Label>Email Address</Label>
+                          <FormControl>
+                            <Input placeholder="john@example.com" className="rounded-none h-12" {...field} />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  ) : (
+                    <div className="grid grid-cols-4 gap-4">
+                      <div className="col-span-1">
+                        <FormField
+                          control={form.control}
+                          name="phoneCode"
+                          render={({ field }) => (
+                            <FormItem>
+                              <Label>Code</Label>
+                              <FormControl>
+                                <Input placeholder="+39" className="rounded-none h-12" {...field} />
+                              </FormControl>
+                              <FormMessage />
+                            </FormItem>
+                          )}
+                        />
                       </div>
-                   )}
+                      <div className="col-span-3">
+                        <FormField
+                          control={form.control}
+                          name="phoneNumber"
+                          render={({ field }) => (
+                            <FormItem>
+                              <Label>WhatsApp Number</Label>
+                              <FormControl>
+                                <Input placeholder="340 1234567" className="rounded-none h-12" {...field} />
+                              </FormControl>
+                              <FormMessage />
+                            </FormItem>
+                          )}
+                        />
+                      </div>
+                    </div>
+                  )}
 
-                  <div className="pt-2">
-                    <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg">
-                      Send Me The Package
-                    </Button>
-                    <p className="text-[10px] text-center mt-2 text-muted-foreground">We reply within 24h • No spam • Unsubscribe anytime</p>
-                  </div>
+                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 text-lg rounded-none shadow-lg">
+                    Send Me the Brochure
+                  </Button>
                 </form>
               </Form>
-           </div>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </Layout>
