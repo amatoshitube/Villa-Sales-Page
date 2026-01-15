@@ -354,26 +354,6 @@ export default function WhyLombok() {
             </div>
           </section>
 
-          {/* Section: Dramatic Cliffs */}
-          <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-6">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Dramatic Cliffs</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lombok's southern coastline features dramatic limestone cliffs that plunge into turquoise waters—a striking contrast to the calm beaches of the north.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                  <img src={cliff1} alt="Lombok Cliffs" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                  <img src={cliff2} alt="Lombok Cliffs" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-              </div>
-            </div>
-          </section>
-
           {/* Section: Authentic Island Life */}
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
