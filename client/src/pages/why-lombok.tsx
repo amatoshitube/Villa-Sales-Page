@@ -332,50 +332,44 @@ export default function WhyLombok() {
 
           {/* Section: Authentic Island Life */}
           <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16">
-              {/* Left Column: Authentic Sasak Culture */}
-              <div className="space-y-8">
-                <div className="space-y-4">
-                  <h3 className="text-2xl font-serif italic text-foreground">Authentic Sasak Culture</h3>
-                  <p className="text-muted-foreground">Traditional ceremonies, craftsmanship, and daily island life lived authentically.</p>
-                </div>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                </div>
-              </div>
-
-              {/* Right Column: Easy Modern Comfort */}
-              <div className="space-y-8">
-                <div className="space-y-4">
-                  <h3 className="text-2xl font-serif italic text-foreground">Easy Modern Comfort</h3>
-                  <p className="text-muted-foreground">Premium dining, modern services, and the convenience international guests expect.</p>
-                </div>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={modernCafe} alt="Beach Cafe Comfort" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={poolExperience} alt="Modern Pool Lounge" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={infinityPool} alt="Luxury Infinity Pool View" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                </div>
-              </div>
-
-              {/* Text Content Footer */}
-              <div className="lg:col-span-2 mt-12 text-center max-w-3xl mx-auto space-y-6">
+            <div className="space-y-16">
+              {/* Single Centered Title */}
+              <div className="text-center max-w-3xl mx-auto space-y-6">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium italic">Authentic Island Life, Easy Modern Comfort</h2>
                 <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
                   <p>Lombok feels real—yet it’s easy for international travelers. Traditional Sasak culture and daily island life are still visible and lived—not staged. At the same time, guests find everything for an effortless stay: quality dining, modern services and a smooth tourism ecosystem.</p>
+                </div>
+              </div>
+
+              <div className="grid lg:grid-cols-2 gap-16">
+                {/* Left Column: Authentic Sasak Culture */}
+                <div className="space-y-6">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                  </div>
+                </div>
+
+                {/* Right Column: Easy Modern Comfort */}
+                <div className="space-y-6">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={modernCafe} alt="Beach Cafe Comfort" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={poolExperience} alt="Modern Pool Lounge" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={infinityPool} alt="Luxury Infinity Pool View" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
