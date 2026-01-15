@@ -231,9 +231,9 @@ export default function WhyLombok() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
-              {/* Signature Card: Mount Rinjani */}
-              <div className="md:col-span-2 lg:col-span-4 space-y-4">
-                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              {/* Row 1: Mount Rinjani (1/2) and Pink Beach (1/2) */}
+              <div className="md:col-span-1 lg:col-span-3 space-y-4">
+                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -242,9 +242,8 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              {/* Standard Card: Pink Beach */}
-              <div className="md:col-span-1 lg:col-span-2 space-y-4">
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              <div className="md:col-span-1 lg:col-span-3 space-y-4">
+                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -253,19 +252,9 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              {/* Row 2: Four standard cards in 2x2 grid layout using grid spans */}
-              <div className="md:col-span-1 lg:col-span-3 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
-                </div>
-              </div>
-
-              <div className="md:col-span-1 lg:col-span-3 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              {/* Row 2: Adventure & Sports (1/3) and Snorkeling & Diving (2/3) */}
+              <div className="md:col-span-1 lg:col-span-2 space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -275,7 +264,18 @@ export default function WhyLombok() {
               </div>
 
               <div className="md:col-span-1 lg:col-span-4 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
+                </div>
+              </div>
+
+              {/* Row 3: Tetebatu Rice Fields (2/3) and Waterfalls (1/3) */}
+              <div className="md:col-span-1 lg:col-span-4 space-y-4">
+                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -285,7 +285,7 @@ export default function WhyLombok() {
               </div>
 
               <div className="md:col-span-1 lg:col-span-2 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
