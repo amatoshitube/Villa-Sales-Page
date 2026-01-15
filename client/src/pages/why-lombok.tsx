@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, ExternalLink } from "lucide-react";
-import { Card, CardContent } from "@/components/ui/card";
 import lombokHero from "@assets/1_1767900471308.png";
 import mandalikaCircuit from "@assets/8_1767895782795.png";
 import pinkBeach1 from "@assets/4_1767896449460.png";
@@ -16,11 +15,11 @@ import cliff2 from "@assets/image_1767901978451.png";
 import beach1 from "@assets/image_1767901982409.png";
 import sunset from "@assets/utilizzata_nel_sito_2_1768468138750.png";
 import jungle from "@assets/image_1767901999444.png";
-import culture from "@assets/image_1767902005606.png";
-import beach2 from "@assets/image_1767902010759.png";
-import beach3 from "@assets/image_1767902020234.png";
-import buffalos from "@assets/image_1767902029476.png";
-import localLife from "@assets/image_1767902032144.png";
+import cultureProcession from "@assets/image_1768469280474.png";
+import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
+import beachBuffalo from "@assets/image_1768470100170.png";
+import foodPlatter from "@assets/17_1768470133579.png";
+import modernCafe from "@assets/image_1768470499742.png";
 import underwater1 from "@assets/10_1768466448912.png";
 import underwater2 from "@assets/10a_1768466448914.png";
 import underwater3 from "@assets/11_1768466448915.png";
@@ -29,7 +28,6 @@ import paragliding from "@assets/13_1768467087237.png";
 import motocross from "@assets/14_1768466448918.png";
 import riceFields from "@assets/15_1768466448919.png";
 import warungSunrise from "@assets/16_1768467310254.png";
-import foodPlatter from "@assets/17_1768467310254.png";
 import diningExperience from "@assets/18_1768467310255.png";
 
 export default function WhyLombok() {
@@ -374,13 +372,13 @@ export default function WhyLombok() {
                 <img src={beach1} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
               <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={beach2} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <img src={beachBuffalo} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
               <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={beach3} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <img src={pinkBeach1} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
               <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={buffalos} alt="Lombok Beach Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <img src={pinkBeach2} alt="Lombok Beach Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </section>
@@ -405,6 +403,34 @@ export default function WhyLombok() {
             </div>
           </section>
 
+          {/* Section: Authentic Island Life */}
+          <section className="py-24 border-t border-border">
+            <div className="grid lg:grid-cols-2 gap-16 items-center">
+              <div className="grid grid-cols-2 gap-4 order-2 lg:order-1">
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={modernCafe} alt="Modern Modern Comfort" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+              </div>
+              <div className="space-y-6 order-1 lg:order-2">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium italic">Authentic Island Life, Easy Modern Comfort</h2>
+                <p className="text-xl text-foreground font-medium">Sasak culture and local traditions—plus the cafés, services and convenience international guests expect.</p>
+                <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
+                  <p>Lombok feels real—yet it’s easy for international travelers.</p>
+                  <p>Traditional Sasak culture, local ceremonies, craftsmanship, and daily island life are still visible and lived—not staged. At the same time, guests can find the conveniences that make premium stays effortless: quality dining, modern services and a tourism ecosystem that keeps travel smooth.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
           {/* Section: Tropical Nature & Sunsets */}
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -424,62 +450,6 @@ export default function WhyLombok() {
               </div>
             </div>
           </section>
-
-          {/* Section: Local Culture */}
-          <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-6">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Authentic Local Culture</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  Experience the rich Sasak culture—traditional ceremonies, warm hospitality, and a way of life that has remained unchanged for generations.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                  <img src={culture} alt="Sasak Culture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                  <img src={localLife} alt="Local Life Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Investment Process Support Card */}
-          <section className="py-16 border-t border-border">
-            <div className="max-w-3xl mx-auto">
-              <Card className="border-none shadow-lg bg-muted/30">
-                <CardContent className="pt-8 pb-8 px-8 space-y-4 text-center">
-                  <h3 className="text-2xl font-bold text-foreground">Investment Process Support</h3>
-                  <p className="text-muted-foreground">
-                    Clear purchase steps, document package, and notary-led process for international buyers.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-          </section>
-
-          {/* Section F: CTA */}
-          <section id="cta-section" className="py-24 border-t border-border">
-            <div className="bg-primary text-white rounded-sm p-12 md:p-20 text-center relative overflow-hidden shadow-2xl">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl" />
-              <div className="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full -ml-32 -mb-32 blur-3xl" />
-              
-              <h2 className="text-4xl md:text-5xl font-serif mb-10 relative z-10">Don't Miss the Next Wave.</h2>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
-                <Button size="lg" className="bg-white text-primary hover:bg-white/90 text-base px-8 h-14 rounded-none">
-                  Request Full Market Report
-                </Button>
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 text-base px-8 h-14 rounded-none">
-                  View ROI Projections
-                </Button>
-                <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-base px-8 h-14 rounded-none">
-                  Request Brochure
-                </Button>
-              </div>
-            </div>
-          </section>
-
         </div>
       </div>
     </Layout>
