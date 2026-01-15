@@ -9,7 +9,7 @@ import pinkBeach1 from "@assets/4_1767896449460.png";
 import pinkBeach2 from "@assets/5_1767896453733.png";
 import rinjani from "@assets/3_1767896459130.png";
 import waterfalls from "@assets/Transform_to_vertical_portrait_format_916_maintai-176789719823_1767897250639.png";
-import surfing1 from "@assets/Edit_this_surfing_scene_in_the_areas_of_mark_1_s-1767896845803_1767900267648.png";
+import surfing1 from "@assets/Reduce_the_color_saturation_to_create_a_more_natur-17684678105_1768467846063.png";
 import surfing2 from "@assets/6_1767900397857.png";
 import cliff1 from "@assets/image_1767901970596.png";
 import cliff2 from "@assets/image_1767901978451.png";
