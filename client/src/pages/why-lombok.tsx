@@ -19,7 +19,7 @@ import sideCliff from "@assets/image_1768471944421.png";
 import sideJungle from "@assets/22_1768474356087.png";
 import cultureProcession from "@assets/image_1768469280474.png";
 import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
-import beachBuffalo from "@assets/image_1768470100170.png";
+import beachBuffalo from "@assets/beach_buffalo_new.png";
 import foodPlatter from "@assets/17_1768470133579.png";
 import modernCafe from "@assets/19_1768471042284.png";
 import poolExperience from "@assets/20_1768471070498.png";
