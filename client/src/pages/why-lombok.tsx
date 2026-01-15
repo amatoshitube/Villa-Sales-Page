@@ -347,11 +347,11 @@ export default function WhyLombok() {
                 {/* Left Column: Authentic Sasak Culture */}
                 <div className="space-y-6">
                   <div className="grid grid-cols-2 gap-4">
-                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                    <div className="aspect-[4/5] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-cover" />
                     </div>
-                    <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                    <div className="aspect-[4/5] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                      <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-cover" />
                     </div>
                     <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                       <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
