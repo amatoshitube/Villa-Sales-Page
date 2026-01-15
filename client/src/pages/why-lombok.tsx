@@ -307,6 +307,8 @@ export default function WhyLombok() {
                   <p className="text-sm text-muted-foreground mt-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
                 </div>
               </div>
+            </div>
+          </section>
 
           {/* Section: Surfing */}
           <section className="py-24 border-t border-border">
@@ -338,28 +340,6 @@ export default function WhyLombok() {
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
                   <img src={surfing2} alt="Lombok Coastline for Surfing" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section: Beautiful Beaches */}
-          <section className="py-24 border-t border-border">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4">Beautiful Beaches</h2>
-              <p className="text-lg text-muted-foreground">Pristine white sand, crystal-clear waters, and untouched coastline.</p>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={beach1} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={beachBuffalo} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={pinkBeach1} alt="Lombok Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                <img src={pinkBeach2} alt="Lombok Beach Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
               </div>
             </div>
           </section>
