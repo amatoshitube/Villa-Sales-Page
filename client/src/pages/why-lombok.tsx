@@ -259,14 +259,14 @@ export default function WhyLombok() {
               {/* Snorkeling & Diving */}
               <div className="space-y-4">
                 <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={underwater1} alt="Underwater Statues" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={underwater1} alt="Underwater Statues" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={underwater2} alt="Tropical Fish" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={underwater2} alt="Tropical Fish" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
-                    <img src={underwater3} alt="Sea Turtle" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={underwater3} alt="Sea Turtle" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
                 </div>
                 <div className="text-center pt-2">
@@ -278,14 +278,14 @@ export default function WhyLombok() {
               {/* Adventure Sports */}
               <div className="space-y-4">
                 <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={horseRiding} alt="Horse Riding on Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={horseRiding} alt="Horse Riding on Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={paragliding} alt="Paragliding over Coast" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={paragliding} alt="Paragliding over Coast" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
-                    <img src={motocross} alt="Motocross Tour" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={motocross} alt="Motocross Tour" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
                 </div>
                 <div className="text-center pt-2">
@@ -296,8 +296,8 @@ export default function WhyLombok() {
 
               {/* Tetebatu Rice Fields */}
               <div className="space-y-4">
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
-                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="text-center pt-2">
                   <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
