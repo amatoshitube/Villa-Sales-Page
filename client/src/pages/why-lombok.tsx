@@ -21,6 +21,13 @@ import beach2 from "@assets/image_1767902010759.png";
 import beach3 from "@assets/image_1767902020234.png";
 import buffalos from "@assets/image_1767902029476.png";
 import localLife from "@assets/image_1767902032144.png";
+import underwater1 from "@assets/10_1768466448912.png";
+import underwater2 from "@assets/10a_1768466448914.png";
+import underwater3 from "@assets/11_1768466448915.png";
+import horseRiding from "@assets/12_1768466448916.png";
+import paragliding from "@assets/13_1768466448917.png";
+import motocross from "@assets/14_1768466448918.png";
+import riceFields from "@assets/15_1768466448919.png";
 
 export default function WhyLombok() {
   return (
@@ -246,6 +253,55 @@ export default function WhyLombok() {
                 <div className="text-center pt-2">
                   <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
                   <p className="text-sm text-muted-foreground mt-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
+                </div>
+              </div>
+
+              {/* Snorkeling & Diving */}
+              <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={underwater1} alt="Underwater Statues" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={underwater2} alt="Tropical Fish" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
+                    <img src={underwater3} alt="Sea Turtle" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
+                  <p className="text-sm text-muted-foreground mt-2">Crystal clear waters with vibrant coral reefs, tropical fish, and majestic sea turtles.</p>
+                </div>
+              </div>
+
+              {/* Adventure Sports */}
+              <div className="space-y-4">
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={horseRiding} alt="Horse Riding on Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
+                    <img src={paragliding} alt="Paragliding over Coast" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
+                    <img src={motocross} alt="Motocross Tour" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  </div>
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
+                  <p className="text-sm text-muted-foreground mt-2">From paragliding over the coast to motocross tours and horse riding on the beach.</p>
+                </div>
+              </div>
+
+              {/* Tetebatu Rice Fields */}
+              <div className="space-y-4">
+                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg">
+                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="text-center pt-2">
+                  <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
+                  <p className="text-sm text-muted-foreground mt-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
                 </div>
               </div>
             </div>
