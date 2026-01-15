@@ -18,7 +18,7 @@ import jungle from "@assets/image_1767901999444.png";
 import sideCliff from "@assets/image_1768471944421.png";
 import sideJungle from "@assets/22_1768474356087.png";
 import cultureProcession from "@assets/culture_procession_new.png";
-import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
+import traditionalVillage from "@assets/traditional_village_new.png";
 import beachBuffalo from "@assets/beach_buffalo_new.png";
 import foodPlatter from "@assets/17_1768470133579.png";
 import modernCafe from "@assets/19_1768471042284.png";
