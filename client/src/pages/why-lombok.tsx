@@ -15,6 +15,8 @@ import cliff2 from "@assets/image_1767901978451.png";
 import beach1 from "@assets/image_1767901982409.png";
 import sunset from "@assets/utilizzata_nel_sito_2_1768468138750.png";
 import jungle from "@assets/image_1767901999444.png";
+import sideCliff from "@assets/image_1768471944421.png";
+import sideJungle from "@assets/image_1768472020371.png";
 import cultureProcession from "@assets/image_1768469280474.png";
 import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
 import beachBuffalo from "@assets/image_1768470100170.png";
@@ -92,16 +94,24 @@ export default function WhyLombok() {
           
           {/* Section A: The Bali Comparison */}
           <section className="py-24">
-            <div className="max-w-4xl mx-auto text-center space-y-8">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">
-                "The 'Bali of 20 years ago'—but with infrastructure from day one."
-              </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Lombok combines untouched coastline, world-class surf, and a fast-growing tourism ecosystem supported by national-level destination development.
-              </p>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                The difference: Lombok's growth is being accelerated by planned destination development and infrastructure upgrades—rather than purely organic demand.
-              </p>
+            <div className="grid lg:grid-cols-[1fr_2fr_1fr] gap-12 items-center">
+              <div className="hidden lg:block aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <img src={sideCliff} alt="Lombok Coastal Beauty" className="w-full h-full object-contain" />
+              </div>
+              <div className="max-w-4xl mx-auto text-center space-y-8">
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">
+                  "The 'Bali of 20 years ago'—but with infrastructure from day one."
+                </h2>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Lombok combines untouched coastline, world-class surf, and a fast-growing tourism ecosystem supported by national-level destination development.
+                </p>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  The difference: Lombok's growth is being accelerated by planned destination development and infrastructure upgrades—rather than purely organic demand.
+                </p>
+              </div>
+              <div className="hidden lg:block aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <img src={sideJungle} alt="Lombok Tropical Nature" className="w-full h-full object-contain" />
+              </div>
             </div>
           </section>
 
