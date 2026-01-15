@@ -346,13 +346,13 @@ export default function WhyLombok() {
                 <div className="space-y-6">
                   <div className="grid grid-cols-2 gap-4">
                     <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={cultureProcession} alt="Authentic Sasak Culture" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={beachBuffalo} alt="Traditional Island Life" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                   </div>
                 </div>
@@ -361,13 +361,13 @@ export default function WhyLombok() {
                 <div className="space-y-6">
                   <div className="grid grid-cols-2 gap-4">
                     <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={modernCafe} alt="Beach Cafe Comfort" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={modernCafe} alt="Beach Cafe Comfort" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={poolExperience} alt="Modern Pool Lounge" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={poolExperience} alt="Modern Pool Lounge" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                      <img src={infinityPool} alt="Luxury Infinity Pool View" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                      <img src={infinityPool} alt="Luxury Infinity Pool View" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                     </div>
                   </div>
                 </div>
