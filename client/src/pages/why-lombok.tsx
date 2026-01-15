@@ -7,7 +7,7 @@ import mandalikaCircuit from "@assets/8_1767895782795.png";
 import pinkBeach1 from "@assets/4_1767896449460.png";
 import pinkBeach2 from "@assets/5_1767896453733.png";
 import rinjani from "@assets/3_1767896459130.png";
-import waterfalls from "@assets/Transform_to_vertical_portrait_format_916_maintai-176789719823_1767897250639.png";
+import waterfalls from "@assets/9_1768474854361.png";
 import surfing1 from "@assets/Reduce_the_color_saturation_to_create_a_more_natur-17684678105_1768467846063.png";
 import surfing2 from "@assets/6_1767900397857.png";
 import cliff1 from "@assets/image_1767901970596.png";
@@ -234,7 +234,7 @@ export default function WhyLombok() {
               {/* Signature Card: Mount Rinjani */}
               <div className="lg:col-span-2 space-y-4">
                 <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Mount Rinjani</h3>
@@ -245,7 +245,7 @@ export default function WhyLombok() {
               {/* Standard Card: Pink Beach */}
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
@@ -253,7 +253,7 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              {/* Row 2: Standard Cards */}
+              {/* Row 2: Four standard cards in a clean grid */}
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
@@ -286,7 +286,7 @@ export default function WhyLombok() {
 
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
