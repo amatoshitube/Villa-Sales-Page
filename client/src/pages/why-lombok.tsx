@@ -311,14 +311,14 @@ export default function WhyLombok() {
               {/* Local Flavors & Dining */}
               <div className="space-y-4">
                 <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={warungSunrise} alt="Warung Sunrise Gili Islands" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={warungSunrise} alt="Warung Sunrise Gili Islands" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={foodPlatter} alt="Lombok Traditional Food" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={foodPlatter} alt="Lombok Traditional Food" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
-                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg">
-                    <img src={diningExperience} alt="Dining with a View" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={diningExperience} alt="Dining with a View" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
                 </div>
                 <div className="text-center pt-2">
