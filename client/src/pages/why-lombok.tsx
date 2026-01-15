@@ -256,7 +256,7 @@ export default function WhyLombok() {
               {/* Row 2: Standard Cards */}
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
@@ -266,7 +266,7 @@ export default function WhyLombok() {
 
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
@@ -276,7 +276,7 @@ export default function WhyLombok() {
 
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
