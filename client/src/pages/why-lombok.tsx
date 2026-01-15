@@ -230,10 +230,10 @@ export default function WhyLombok() {
               <p className="text-lg text-muted-foreground">A destination with depth—not just beach.</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-              {/* Signature Card: Mount Rinjani */}
-              <div className="space-y-4">
-                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Row 1: Mount Rinjani (2/3) & Adventure & Sports (1/3) */}
+              <div className="md:col-span-2 space-y-4">
+                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -242,30 +242,8 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              {/* Standard Card: Pink Beach */}
-              <div className="space-y-4">
-                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear, shallow water.</p>
-                </div>
-              </div>
-
-              {/* Row 2: Four standard cards */}
-              <div className="md:col-span-1 lg:col-span-1 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
-                </div>
-              </div>
-
-              <div className="md:col-span-1 lg:col-span-1 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              <div className="md:col-span-1 space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -274,8 +252,32 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              <div className="md:col-span-1 lg:col-span-1 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              {/* Row 2: Snorkeling & Diving (1/2) & Pink Beach (1/2) */}
+              <div className="md:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="space-y-4">
+                  <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="space-y-1">
+                    <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
+                    <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
+                  </div>
+                </div>
+
+                <div className="space-y-4">
+                  <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                    <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div className="space-y-1">
+                    <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
+                    <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear, shallow water.</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Row 3: Tetebatu Rice Fields (2/3) & Waterfalls (1/3) */}
+              <div className="md:col-span-2 space-y-4">
+                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -284,8 +286,8 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              <div className="md:col-span-1 lg:col-span-1 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              <div className="md:col-span-1 space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
