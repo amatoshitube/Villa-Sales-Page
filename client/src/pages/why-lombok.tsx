@@ -16,7 +16,7 @@ import beach1 from "@assets/image_1767901982409.png";
 import sunset from "@assets/utilizzata_nel_sito_2_1768468138750.png";
 import jungle from "@assets/image_1767901999444.png";
 import sideCliff from "@assets/image_1768471944421.png";
-import sideJungle from "@assets/22_1768472896333.png";
+import sideJungle from "@assets/22_1768474356087.png";
 import cultureProcession from "@assets/image_1768469280474.png";
 import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
 import beachBuffalo from "@assets/image_1768470100170.png";
