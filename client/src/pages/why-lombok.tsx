@@ -14,7 +14,7 @@ import surfing2 from "@assets/6_1767900397857.png";
 import cliff1 from "@assets/image_1767901970596.png";
 import cliff2 from "@assets/image_1767901978451.png";
 import beach1 from "@assets/image_1767901982409.png";
-import sunset from "@assets/image_1767901992641.png";
+import sunset from "@assets/utilizzata_nel_sito_2_1768468138750.png";
 import jungle from "@assets/image_1767901999444.png";
 import culture from "@assets/image_1767902005606.png";
 import beach2 from "@assets/image_1767902010759.png";
@@ -409,11 +409,11 @@ export default function WhyLombok() {
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div className="grid grid-cols-2 gap-4 order-2 lg:order-1">
-                <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                  <img src={jungle} alt="Lombok Jungle" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={jungle} alt="Lombok Jungle" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                  <img src={sunset} alt="Lombok Sunset" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={sunset} alt="Lombok Sunset" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
               <div className="space-y-6 order-1 lg:order-2">
