@@ -274,8 +274,8 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              <div className="md:col-span-1 lg:col-span-3 space-y-4">
-                <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              <div className="md:col-span-1 lg:col-span-4 space-y-4">
+                <div className="aspect-[16/9] lg:aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
@@ -284,7 +284,7 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              <div className="md:col-span-1 lg:col-span-3 space-y-4">
+              <div className="md:col-span-1 lg:col-span-2 space-y-4">
                 <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
