@@ -234,63 +234,63 @@ export default function WhyLombok() {
               {/* Signature Card: Mount Rinjani */}
               <div className="md:col-span-2 lg:col-span-4 space-y-4">
                 <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Mount Rinjani</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Indonesia's second-highest volcano with a stunning crater lake—world-class trekking.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Lombok’s iconic crater lake and mountain ridge views.</p>
                 </div>
               </div>
 
               {/* Standard Card: Pink Beach */}
               <div className="md:col-span-1 lg:col-span-2 space-y-4">
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">One of the world's few pink sand beaches—rare coral creates the stunning color.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear water. One of Lombok’s most distinctive beaches.</p>
                 </div>
               </div>
 
               {/* Row 2: Four standard cards in 2x2 grid layout using grid spans */}
               <div className="md:col-span-1 lg:col-span-3 space-y-4">
                 <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Crystal clear waters with vibrant coral reefs, tropical fish and majestic sea turtles.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling and colorful reef life.</p>
                 </div>
               </div>
 
               <div className="md:col-span-1 lg:col-span-3 space-y-4">
                 <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">From paragliding over the coast to motocross tours and horse riding on the beach.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Open views, sea breeze and space for outdoor activities. From paragliding over the coast to motocross tours and horse riding on the beach.</p>
                 </div>
               </div>
 
               <div className="md:col-span-1 lg:col-span-4 space-y-4">
                 <div className="aspect-[16/9] lg:aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Green terraces and quiet countryside in the island’s interior.</p>
                 </div>
               </div>
 
               <div className="md:col-span-1 lg:col-span-2 space-y-4">
                 <div className="aspect-[16/9] lg:aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Jungle trails that lead to tall, cooling waterfalls.</p>
                 </div>
               </div>
             </div>
