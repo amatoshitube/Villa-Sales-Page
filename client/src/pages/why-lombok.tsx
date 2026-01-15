@@ -19,7 +19,9 @@ import cultureProcession from "@assets/image_1768469280474.png";
 import traditionalVillage from "@assets/Widen_the_camera_frame_slightly_to_show_a_broader_-17684700830_1768470091956.png";
 import beachBuffalo from "@assets/image_1768470100170.png";
 import foodPlatter from "@assets/17_1768470133579.png";
-import modernCafe from "@assets/image_1768470499742.png";
+import modernCafe from "@assets/19_1768471042284.png";
+import poolExperience from "@assets/20_1768471070498.png";
+import infinityPool from "@assets/21_1768471549410.png";
 import underwater1 from "@assets/10_1768466448912.png";
 import underwater2 from "@assets/10a_1768466448914.png";
 import underwater3 from "@assets/11_1768466448915.png";
@@ -417,7 +419,13 @@ export default function WhyLombok() {
                   <img src={traditionalVillage} alt="Traditional Sasak Village" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={modernCafe} alt="Modern Modern Comfort" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                  <img src={modernCafe} alt="Beach Cafe Comfort" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={poolExperience} alt="Modern Pool Lounge" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="col-span-2 aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={infinityPool} alt="Luxury Infinity Pool View" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
               <div className="space-y-6 order-1 lg:order-2">
