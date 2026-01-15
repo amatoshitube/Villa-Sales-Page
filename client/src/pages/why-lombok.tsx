@@ -30,7 +30,7 @@ import underwater3 from "@assets/11_1768466448915.png";
 import horseRiding from "@assets/12_1768466448916.png";
 import paragliding from "@assets/13_1768467087237.png";
 import motocross from "@assets/14_1768466448918.png";
-import riceFields from "@assets/15_1768466448919.png";
+import riceFields from "@assets/image_1768474647732.png";
 import warungSunrise from "@assets/16_1768467310254.png";
 import diningExperience from "@assets/18_1768467310255.png";
 
