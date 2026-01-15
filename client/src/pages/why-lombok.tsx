@@ -249,7 +249,7 @@ export default function WhyLombok() {
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear water. One of Lombok’s most distinctive beaches.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear, shallow water.</p>
                 </div>
               </div>
 
@@ -260,7 +260,7 @@ export default function WhyLombok() {
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling and colorful reef life.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
                 </div>
               </div>
 
@@ -270,7 +270,7 @@ export default function WhyLombok() {
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Open views, sea breeze and space for outdoor activities. From paragliding over the coast to motocross tours and horse riding on the beach.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Open coastal views and outdoor activities, from paragliding to beach rides.</p>
                 </div>
               </div>
 
@@ -290,7 +290,7 @@ export default function WhyLombok() {
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Jungle trails that lead to tall, cooling waterfalls.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Jungle trails leading to tall waterfalls and cool natural pools.</p>
                 </div>
               </div>
             </div>
