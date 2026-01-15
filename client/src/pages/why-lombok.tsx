@@ -226,95 +226,71 @@ export default function WhyLombok() {
           {/* Section: What to Visit */}
           <section className="py-24 border-t border-border">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4">What to Visit</h2>
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4 italic">What to Visit</h2>
               <p className="text-lg text-muted-foreground">A destination with depth—not just beach.</p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
-              {/* Pink Beach */}
-              <div className="space-y-4">
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={pinkBeach1} alt="Pink Beach Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg">
-                    <img src={pinkBeach2} alt="Pink Beach Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                  </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Signature Card: Mount Rinjani */}
+              <div className="lg:col-span-2 space-y-4">
+                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="text-center pt-2">
-                  <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
-                  <p className="text-sm text-muted-foreground mt-2">One of the world's few pink sand beaches—rare coral creates the stunning color.</p>
-                </div>
-              </div>
-
-              {/* Mount Rinjani */}
-              <div className="space-y-4">
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
-                  <img src={rinjani} alt="Mount Rinjani Crater Lake" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="text-center pt-2">
+                <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Mount Rinjani</h3>
-                  <p className="text-sm text-muted-foreground mt-2">Indonesia's second-highest volcano with a stunning crater lake—world-class trekking.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Indonesia's second-highest volcano with a stunning crater lake—world-class trekking.</p>
                 </div>
               </div>
 
-              {/* Waterfalls */}
+              {/* Standard Card: Pink Beach */}
               <div className="space-y-4">
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/10">
-                  <img src={waterfalls} alt="Lombok Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="text-center pt-2">
-                  <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
-                  <p className="text-sm text-muted-foreground mt-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
+                <div className="space-y-1">
+                  <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">One of the world's few pink sand beaches—rare coral creates the stunning color.</p>
                 </div>
               </div>
 
-              {/* Snorkeling & Diving */}
+              {/* Row 2: Standard Cards */}
               <div className="space-y-4">
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={underwater1} alt="Underwater Statues" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={underwater2} alt="Tropical Fish" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={underwater3} alt="Sea Turtle" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="text-center pt-2">
+                <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                  <p className="text-sm text-muted-foreground mt-2">Crystal clear waters with vibrant coral reefs, tropical fish, and majestic sea turtles.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Crystal clear waters with vibrant coral reefs, tropical fish and majestic sea turtles.</p>
                 </div>
               </div>
 
-              {/* Adventure Sports */}
               <div className="space-y-4">
-                <div className="grid grid-cols-2 gap-2">
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={horseRiding} alt="Horse Riding on Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={paragliding} alt="Paragliding over Coast" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
-                  <div className="col-span-2 aspect-[2/1] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                    <img src={motocross} alt="Motocross Tour" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                  </div>
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="text-center pt-2">
+                <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
-                  <p className="text-sm text-muted-foreground mt-2">From paragliding over the coast to motocross tours and horse riding on the beach.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">From paragliding over the coast to motocross tours and horse riding on the beach.</p>
                 </div>
               </div>
 
-              {/* Tetebatu Rice Fields */}
               <div className="space-y-4">
-                <div className="aspect-[3/4] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="text-center pt-2">
+                <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
-                  <p className="text-sm text-muted-foreground mt-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">The green heart of Lombok—stunning tiered rice paddies with Rinjani as a backdrop.</p>
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Hidden jungle waterfalls in the north—untouched rainforest landscapes.</p>
                 </div>
               </div>
             </div>
