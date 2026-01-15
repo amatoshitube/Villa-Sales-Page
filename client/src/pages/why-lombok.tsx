@@ -300,8 +300,8 @@ export default function WhyLombok() {
 
           {/* Section: Surfing */}
           <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-8">
+            <div className="grid lg:grid-cols-5 gap-16 items-center">
+              <div className="lg:col-span-2 space-y-8">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">World-Class Surf Breaks</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   South Lombok is home to some of Asia's best surf spots. From beginner-friendly beach breaks to challenging reef breaks, Lombok attracts surfers from around the world year-round.
@@ -321,12 +321,12 @@ export default function WhyLombok() {
                   </li>
                 </ul>
               </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
-                  <img src={surfing1} alt="Surfing in Lombok" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              <div className="lg:col-span-3 grid grid-cols-2 gap-4">
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={surfing1} alt="Surfing in Lombok" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg">
-                  <img src={surfing2} alt="Lombok Coastline for Surfing" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={surfing2} alt="Lombok Coastline for Surfing" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
             </div>
@@ -373,26 +373,6 @@ export default function WhyLombok() {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Section: Tropical Nature & Sunsets */}
-          <section className="py-24 border-t border-border">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <div className="grid grid-cols-2 gap-4 order-2 lg:order-1">
-                <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={jungle} alt="Lombok Jungle" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={sunset} alt="Lombok Sunset" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-              </div>
-              <div className="space-y-6 order-1 lg:order-2">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Tropical Paradise</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lush rainforests, swaying palms, and legendary sunsets—Lombok offers the unspoiled tropical experience that travelers dream of.
-                </p>
               </div>
             </div>
           </section>
