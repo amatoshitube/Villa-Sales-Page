@@ -252,24 +252,24 @@ export default function WhyLombok() {
                 </div>
               </div>
 
-              {/* Row 2: Adventure & Sports (1/3) and Snorkeling & Diving (2/3) */}
-              <div className="md:col-span-1 lg:col-span-2 space-y-4">
-                <div className="aspect-[4/3] rounded-sm overflow-hidden shadow-lg bg-muted/5">
-                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Open coastal views and outdoor activities, from paragliding to beach rides.</p>
-                </div>
-              </div>
-
-              <div className="md:col-span-1 lg:col-span-4 space-y-4">
-                <div className="aspect-[21/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+              {/* Row 2: Snorkeling & Diving (1/2) and Adventure & Sports (1/2) */}
+              <div className="md:col-span-1 lg:col-span-3 space-y-4">
+                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
                   <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
                   <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
+                </div>
+              </div>
+
+              <div className="md:col-span-1 lg:col-span-3 space-y-4">
+                <div className="aspect-[16/9] rounded-sm overflow-hidden shadow-lg bg-muted/5">
+                  <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">Open coastal views and outdoor activities, from paragliding to beach rides.</p>
                 </div>
               </div>
 
