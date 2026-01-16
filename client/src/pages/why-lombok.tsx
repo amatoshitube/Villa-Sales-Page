@@ -3,7 +3,7 @@ import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, ExternalLink } from "lucide-react";
 import lombokHero from "@assets/1_(1)_1768552675750.avif";
-import mandalikaCircuit from "@assets/8_1767895782795.png";
+import mandalikaCircuit from "@assets/mandalika_circuit_new.jpg";
 import pinkBeach1 from "@assets/4_1767896449460.png";
 import pinkBeach2 from "@assets/5_1767896453733.png";
 import rinjani from "@assets/3_1767896459130.png";
