@@ -162,9 +162,9 @@ export default function InvestmentStrategies() {
                     { label: "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
                     <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""}`}>
-                      <div className={`${row.fontClass || "font-medium"} ${row.textClass || "text-foreground"}`}>{row.label}</div>
-                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.cons}</div>
-                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"} ${row.textClass || ""}`}>{row.up}</div>
+                      <div className={`${row.fontClass || "font-medium"}`}>{row.label}</div>
+                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"}`}>{row.cons}</div>
+                      <div className={`text-right font-mono ${row.fontClass || "text-muted-foreground"}`}>{row.up}</div>
                     </div>
                   ))}
                 </div>
