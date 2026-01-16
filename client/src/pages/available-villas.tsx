@@ -30,8 +30,8 @@ import img14 from "@assets/14_realistica_1767633395455.png";
 import img15 from "@assets/15_realistica_1767635457576.png";
 import img16 from "@assets/16_realistica_1767633395458.png";
 import img17 from "@assets/17_realistica_1767633395459.png";
-import groundFloorPlan from "@assets/image_1766224338258.png";
-import firstFloorPlan from "@assets/image_1766224348470.png";
+import groundFloorPlan from "@assets/floorplan_gf_new.png";
+import firstFloorPlan from "@assets/floorplan_ff_new.png";
 
 export default function AvailableVillas() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
