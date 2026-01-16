@@ -337,7 +337,7 @@ export default function WhyLombok() {
             <div className="space-y-16">
               {/* Single Centered Title */}
               <div className="text-center max-w-3xl mx-auto space-y-6">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif leading-tight text-foreground font-medium tracking-tight">Authentic Island Life, <span className="text-primary italic">Easy Modern Comfort</span></h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium tracking-tight">Authentic Island Life, <span className="text-primary italic">Easy Modern Comfort</span></h2>
                 <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
                   <p className="max-w-2xl mx-auto">Lombok feels real—yet it’s easy for international travelers. Traditional Sasak culture and daily island life are still visible and lived—not staged. At the same time, guests find everything for an effortless stay: quality dining, modern services and a smooth tourism ecosystem.</p>
                 </div>
