@@ -33,7 +33,7 @@ import img15 from "@assets/15_realistica_1767635457576.png";
 import heroImage from "@assets/image_1766139698809.png";
 import uniqueBg from "@assets/1_1766069199928.png";
 import groundFloorPlan from "@assets/floorplan_gf_new.png";
-import firstFloorPlan from "@assets/floorplan_ff_new.png";
+import firstFloorPlan from "@assets/floorplan_ff_new_v2.png";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
