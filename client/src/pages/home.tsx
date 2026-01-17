@@ -401,7 +401,7 @@ export default function Home() {
               <ul className="space-y-3 text-sm border-t pt-6">
                 <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
                 <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
-                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Low HOA Fees</li>
+                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
               </ul>
             </div>
 
