@@ -115,10 +115,10 @@ export default function InvestmentStrategies() {
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl mb-4 font-serif">ROI & Cashflow Scenarios</h2>
-              <p className="text-muted-foreground mb-6">Numbers you can verify. Conservative vs Upside scenarios.</p>
+              <p className="text-muted-foreground mb-4">Numbers you can verify. Conservative vs Upside scenarios.</p>
               
-              <div className="text-xs md:text-sm font-medium text-muted-foreground mt-4">
-                <span className="font-bold tracking-wider">NET YIELD (NOT GROSS ROI)</span>: We show net yield—what you actually take home.
+              <div className="text-[11px] md:text-xs font-normal text-muted-foreground/50 mt-2 mb-10 whitespace-normal md:whitespace-nowrap">
+                <span className="font-semibold text-foreground/70">NET YIELD (NOT GROSS ROI)</span>: <span className="opacity-80">We show net yield—what you actually take home.</span>
               </div>
             </div>
 
