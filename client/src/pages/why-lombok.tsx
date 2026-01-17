@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { Check, Landmark, Plane, ExternalLink } from "lucide-react";
+import { Check, Landmark, Plane, ExternalLink, TrendingUp } from "lucide-react";
 import lombokHero from "@assets/1_(1)_1768552675750.avif";
 import mandalikaCircuit from "@assets/mandalika_circuit_new.jpg";
 import pinkBeach1 from "@assets/4_1767896449460.png";
@@ -123,17 +123,26 @@ export default function WhyLombok() {
               </p>
               <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">Why this matters to investors:</h3>
               <div className="grid md:grid-cols-3 gap-8">
-                <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Better access</h4>
-                  <p className="text-sm text-muted-foreground">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
+                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
+                  <div className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary mb-6">
+                    <Plane className="w-6 h-6" />
+                  </div>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Better access</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
                 </div>
-                <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Destination visibility</h4>
-                  <p className="text-sm text-muted-foreground">Recurring international events and national promotion increase awareness and demand.</p>
+                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
+                  <div className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary mb-6">
+                    <Landmark className="w-6 h-6" />
+                  </div>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Destination visibility</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">Recurring international events and national promotion increase awareness and demand.</p>
                 </div>
-                <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Long-term positioning</h4>
-                  <p className="text-sm text-muted-foreground">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
+                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
+                  <div className="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center text-primary mb-6">
+                    <TrendingUp className="w-6 h-6" />
+                  </div>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Long-term positioning</h4>
+                  <p className="text-sm text-muted-foreground leading-relaxed">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
                 </div>
               </div>
             </div>
