@@ -22,7 +22,7 @@ export default function InvestmentStrategies() {
       <div className="pb-12 bg-background min-h-screen">
         
         {/* Header */}
-        <section className="bg-primary text-primary-foreground py-32">
+        <section className="bg-primary text-primary-foreground pt-32 pb-12">
           <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
             <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Investment Strategies</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
@@ -33,7 +33,7 @@ export default function InvestmentStrategies() {
         </section>
 
         {/* Strategy Cards */}
-        <section className="py-24 bg-[#5c6e4a] text-white">
+        <section className="pb-24 pt-4 bg-[#5c6e4a] text-white">
           <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
             <div className="grid md:grid-cols-3 gap-8 text-left mb-16">
               {/* Option 1 */}
