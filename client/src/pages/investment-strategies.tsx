@@ -33,81 +33,60 @@ export default function InvestmentStrategies() {
         </section>
 
         {/* Strategy Cards */}
-        <section className="py-16 bg-background">
-            <div className="container mx-auto px-8 md:px-12 lg:px-20">
-              <div className="grid md:grid-cols-3 gap-8">
-                {/* Option 1 */}
-                <Card className="bg-white border-border shadow-md hover:shadow-lg transition-shadow">
-                  <CardHeader>
-                    <CardTitle className="text-2xl">Self Management</CardTitle>
-                    <CardDescription>Maximum Control</CardDescription>
-                  </CardHeader>
-                  <CardContent className="space-y-6">
-                    <div className="text-3xl font-bold text-primary">100% <span className="text-sm font-normal text-muted-foreground">Profit</span></div>
-                    <p className="text-sm text-muted-foreground">
-                      You own the villa and manage it entirely. Ideal for those who want a holiday home they can also rent out privately.
-                    </p>
-                    <Separator />
-                    <ul className="space-y-2 text-sm">
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
-                    </ul>
-                  </CardContent>
-                </Card>
+        <section className="py-24 bg-[#5c6e4a] text-white">
+          <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
+            <div className="grid md:grid-cols-3 gap-8 text-left mb-16">
+              {/* Option 1 */}
+              <div className="bg-white text-foreground p-8 rounded-sm shadow-md">
+                <h3 className="text-2xl font-bold mb-1">Self Management</h3>
+                <p className="text-sm text-muted-foreground mb-6">Maximum Control</p>
+                <div className="text-3xl font-bold text-primary mb-6">100% <span className="text-sm font-normal text-muted-foreground">Profit</span></div>
+                <p className="text-sm text-muted-foreground mb-8">
+                  You own the villa and manage it entirely. Ideal for those who want a holiday home they can also rent out privately.
+                </p>
+                <ul className="space-y-3 text-sm border-t pt-6">
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
+                </ul>
+              </div>
 
-                {/* Option 2 */}
-                <Card className="bg-accent text-accent-foreground border-none shadow-xl relative overflow-hidden transform md:-translate-y-4">
-                  <div className="absolute top-0 left-0 w-full h-1 bg-primary/20"></div>
-                  <CardHeader>
-                    <CardTitle className="text-2xl">Revenue Share</CardTitle>
-                    <CardDescription className="text-accent-foreground/70">Passive Income</CardDescription>
-                  </CardHeader>
-                  <CardContent className="space-y-6">
-                    <div className="text-3xl font-bold">80/20 <span className="text-sm font-normal text-accent-foreground/70">Split</span></div>
-                    <p className="text-sm">
-                      We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
-                    </p>
-                    <Separator className="bg-black/10" />
-                    <ul className="space-y-2 text-sm font-medium">
-                      <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
-                    </ul>
-                  </CardContent>
-                </Card>
+              {/* Option 2 */}
+              <div className="bg-[#c2a35d] text-white p-8 rounded-sm shadow-xl transform md:-translate-y-4">
+                <h3 className="text-2xl font-bold mb-1">Revenue Share</h3>
+                <p className="text-white/80 text-sm mb-6">Passive Income</p>
+                <div className="text-3xl font-bold mb-6">80/20 <span className="text-sm font-normal text-white/80">Split</span></div>
+                <p className="text-sm mb-8">
+                  We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
+                </p>
+                <ul className="space-y-3 text-sm border-t border-white/20 pt-6">
+                  <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
+                  <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
+                </ul>
+              </div>
 
-                {/* Option 3 */}
-                <Card className="bg-white border-border shadow-md hover:shadow-lg transition-shadow relative overflow-hidden">
-                  <div className="p-4 pb-0">
-                    <div className="inline-block bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide mb-2">Only 1 slot left</div>
-                    <p className="text-[11px] text-muted-foreground leading-tight">2 villas remaining • Guaranteed Return available for 1 villa only. Allocation is first-come, first-served.</p>
-                  </div>
-                  <CardHeader className="pt-4">
-                    <CardTitle className="text-2xl">Guaranteed Return</CardTitle>
-                    <CardDescription>Predictable cashflow</CardDescription>
-                  </CardHeader>
-                  <CardContent className="space-y-6">
-                    <div className="text-3xl font-bold text-primary">€20,000 <span className="text-sm font-normal text-muted-foreground">/ Year</span></div>
-                    <p className="text-sm text-muted-foreground">
-                      Fixed income guaranteed for the first 3 years, regardless of occupancy rates. We take all the risk.
-                    </p>
-                    <Separator />
-                    <ul className="space-y-2 text-sm">
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Fixed Bankable Income</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Routine maintenance included</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> 3 Year Contract</li>
-                    </ul>
-                    <div className="pt-2">
-                      <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-                        Reserve Guaranteed Return Slot
-                      </Button>
-                      <p className="text-[10px] text-center mt-2 text-muted-foreground">We confirm availability within 24h.</p>
-                    </div>
-                  </CardContent>
-                </Card>
+              {/* Option 3 */}
+              <div className="bg-white text-foreground p-8 rounded-sm shadow-md relative">
+                <div className="absolute top-4 left-4">
+                  <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">Only 1 slot left</div>
+                </div>
+                <div className="mt-8">
+                  <h3 className="text-2xl font-bold mb-1">Guaranteed Return</h3>
+                  <p className="text-sm text-muted-foreground mb-6">Predictable cashflow</p>
+                  <div className="text-3xl font-bold text-primary mb-6">€20,000 <span className="text-sm font-normal text-muted-foreground">/ Year</span></div>
+                  <p className="text-sm text-muted-foreground mb-8">
+                    Fixed income guaranteed for the first 3 years, regardless of occupancy rates. We take all the risk.
+                  </p>
+                  <ul className="space-y-3 text-sm border-t pt-6">
+                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Fixed Bankable Income</li>
+                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Routine maintenance included</li>
+                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> 3 Year Contract</li>
+                  </ul>
+                </div>
               </div>
             </div>
+          </div>
         </section>
 
         {/* ROI Calculator Section */}
