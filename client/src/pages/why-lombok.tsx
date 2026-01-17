@@ -124,15 +124,15 @@ export default function WhyLombok() {
               <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">Why this matters to investors:</h3>
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-foreground tracking-wide">Better access</h4>
+                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Better access</h4>
                   <p className="text-sm text-muted-foreground">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
                 </div>
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-foreground tracking-wide">Destination visibility</h4>
+                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Destination visibility</h4>
                   <p className="text-sm text-muted-foreground">Recurring international events and national promotion increase awareness and demand.</p>
                 </div>
                 <div className="text-center p-6 bg-muted/20 rounded-sm border border-border">
-                  <h4 className="text-lg font-serif font-medium mb-3 text-foreground tracking-wide">Long-term positioning</h4>
+                  <h4 className="text-lg font-serif font-medium mb-3 text-primary tracking-wide">Long-term positioning</h4>
                   <p className="text-sm text-muted-foreground">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
                 </div>
               </div>
