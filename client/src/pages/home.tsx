@@ -386,7 +386,7 @@ export default function Home() {
           <h2 className="text-4xl md:text-5xl font-serif mb-6">Investment Strategies</h2>
           <p className="text-xl text-white/80 max-w-2xl mx-auto mb-16">
             Flexible ownership models designed to match your financial goals and lifestyle.
-            Choose between active control, passive income, or guaranteed returns.
+            Choose between active control, passive income or guaranteed returns.
           </p>
 
           <div className="grid md:grid-cols-3 gap-8 text-left mb-16">

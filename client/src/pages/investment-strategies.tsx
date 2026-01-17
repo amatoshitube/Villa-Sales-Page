@@ -27,7 +27,7 @@ export default function InvestmentStrategies() {
             <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Investment Strategies</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
               Flexible ownership models designed to match your financial goals and lifestyle.
-              Choose between active control, passive income, or guaranteed returns.
+              Choose between active control, passive income or guaranteed returns.
             </p>
           </div>
         </section>
@@ -51,7 +51,7 @@ export default function InvestmentStrategies() {
                     <ul className="space-y-2 text-sm">
                       <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
                       <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
-                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Low HOA Fees</li>
+                      <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
                     </ul>
                   </CardContent>
                 </Card>
