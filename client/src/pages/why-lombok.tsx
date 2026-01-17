@@ -309,15 +309,15 @@ export default function WhyLombok() {
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Desert Point—one of the world's longest left-handers</span>
+                    <span>Desert Point — one of the world’s longest left-handers</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Gerupuk Bay—5 breaks for all skill levels</span>
+                    <span>Gerupuk Bay — five breaks for all skill levels</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Consistent swells from April to October</span>
+                    <span>Are Guling Bay — known for relaxed beach days and seasonal surf</span>
                   </li>
                 </ul>
               </div>
