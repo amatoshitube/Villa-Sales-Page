@@ -145,10 +145,10 @@ export default function WhyLombok() {
               <div className="space-y-8">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Massive Institutional Support</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lombok's Mandalika area is being developed as a strategic tourism destination—supported by large-scale infrastructure and international events that bring global visibility and recurring visitor demand.
+                  Lombok's Mandalika area is being developed as a strategic tourism destination, supported by large-scale infrastructure and international events that bring global visibility and recurring visitor demand.
                 </p>
                 <p className="text-base text-muted-foreground leading-relaxed border-l-2 border-primary/30 pl-4 italic">
-                  Mandalika is developed as part of Indonesia's national tourism push—commonly known as the "10 New Balis" initiative—and is also one of the country's Five Super Priority Destinations.
+                  Mandalika is developed as part of Indonesia's national tourism push, commonly known as the "10 New Balis" initiative and is also one of the country's Five Super Priority Destinations.
                 </p>
                 <ul className="space-y-4">
                   <li className="flex items-start gap-4">
@@ -217,7 +217,7 @@ export default function WhyLombok() {
                   <h3 className="text-xl font-bold text-foreground">Tourism Trending Upward</h3>
                 </div>
                 <p className="text-muted-foreground">
-                  Official statistics track foreign visitor arrivals through Lombok's main gateway—providing transparent, month-by-month signals of growing demand.
+                  Official statistics track foreign visitor arrivals through Lombok’s main gateway, providing transparent month-by-month signals of growing demand.
                 </p>
               </div>
             </div>
