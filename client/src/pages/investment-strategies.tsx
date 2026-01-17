@@ -213,7 +213,7 @@ export default function InvestmentStrategies() {
 
               <TabsContent value="self-managed" className="space-y-8">
                 <div className="text-center py-12 bg-background border border-border rounded-lg">
-                  <h3 className="text-xl mb-4">Complete Financial Freedom</h3>
+                  <h3 className="text-2xl md:text-3xl font-serif font-semibold mb-4 tracking-tight">Complete Financial Freedom</h3>
                   <p className="text-muted-foreground max-w-lg mx-auto mb-8">
                     With the self-managed option, you keep 100% of the revenue. You are responsible for marketing, guest communication, and paying staff salaries directly.
                   </p>
