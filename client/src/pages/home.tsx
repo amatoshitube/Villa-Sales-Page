@@ -493,7 +493,7 @@ export default function Home() {
            <Card className="border-none shadow-2xl rounded-t-none">
             <CardContent className="p-8 md:p-10">
               <div className="text-center mb-10">
-                <h2 className="text-3xl font-serif mb-3">Request Investment Deck</h2>
+                <h2 className="text-3xl md:text-4xl font-serif font-semibold mb-3 tracking-tight">Request Investment Deck</h2>
                 <p className="text-muted-foreground text-sm">Leave your details to receive the full brochure, floor plans, and ROI breakdown.</p>
               </div>
 
