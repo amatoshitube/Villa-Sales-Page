@@ -265,7 +265,7 @@ export default function InvestmentStrategies() {
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-16">
               <h2 className="text-4xl mb-4 font-serif">Trust, Legal & Purchase Process</h2>
-              <p className="text-muted-foreground text-lg max-w-2xl mx-auto">Clear steps, transparent documentation and end-to-end support for international buyers.</p>
+              <p className="text-muted-foreground text-lg">Clear steps, transparent documentation and end-to-end support for international buyers.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-12">
@@ -282,15 +282,15 @@ export default function InvestmentStrategies() {
                 <ul className="space-y-4 text-sm text-left mt-auto">
                   <li className="flex items-start gap-3">
                     <span className="text-primary font-bold">01</span>
-                    <span className="text-foreground/90 font-medium">Freehold ownership</span>
+                    <span className="text-foreground/80">Freehold ownership</span>
                   </li>
                   <li className="flex items-start gap-3">
                      <span className="text-primary font-bold">02</span>
-                    <span className="text-foreground/90 font-medium">Certified notary support for contracts and official steps</span>
+                    <span className="text-foreground/80">Certified notary support for contracts and official steps</span>
                   </li>
                   <li className="flex items-start gap-3">
                      <span className="text-primary font-bold">03</span>
-                    <span className="text-foreground/90 font-medium">Due diligence document package shared before signing</span>
+                    <span className="text-foreground/80">Due diligence document package shared before signing</span>
                   </li>
                 </ul>
               </div>
@@ -308,15 +308,15 @@ export default function InvestmentStrategies() {
                 <ul className="space-y-4 text-sm text-left mt-auto">
                   <li className="flex items-start gap-3">
                      <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/90 font-medium">Site preparation & Structural works</span>
+                    <span className="text-foreground/80">Site preparation & Structural works</span>
                   </li>
                   <li className="flex items-start gap-3">
                      <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/90 font-medium">MEP & Interior finishes</span>
+                    <span className="text-foreground/80">MEP & Interior finishes</span>
                   </li>
                   <li className="flex items-start gap-3">
                      <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/90 font-medium">Final inspection & Handover</span>
+                    <span className="text-foreground/80">Final inspection & Handover</span>
                   </li>
                 </ul>
                 <p className="text-[10px] text-muted-foreground italic mt-6 pt-4 border-t border-border/50">
@@ -335,17 +335,17 @@ export default function InvestmentStrategies() {
                 <p className="text-muted-foreground text-sm mb-8 leading-relaxed">A simple, guided flow from brochure to handover.</p>
                 
                 <ol className="space-y-4 text-sm list-none ml-0 text-left mt-auto">
-                  <li className="flex gap-4 items-center">
+                  <li className="flex gap-4">
                     <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">1</span>
-                    <span className="text-foreground/90 font-medium">Request brochure & model</span>
+                    <span className="text-foreground/80">Request brochure & model</span>
                   </li>
-                  <li className="flex gap-4 items-center">
+                  <li className="flex gap-4">
                     <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">2</span>
-                    <span className="text-foreground/90 font-medium">Private strategy call</span>
+                    <span className="text-foreground/80">Private strategy call</span>
                   </li>
-                  <li className="flex gap-4 items-center">
+                  <li className="flex gap-4">
                     <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">3</span>
-                    <span className="text-foreground/90 font-medium">Reserve & Handover</span>
+                    <span className="text-foreground/80">Reserve & Handover</span>
                   </li>
                 </ol>
               </div>
