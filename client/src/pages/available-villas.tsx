@@ -62,7 +62,7 @@ export default function AvailableVillas() {
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-6xl font-serif mb-6">Available Villas</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Explore our exclusive ocean-view villas. Meticulously designed for privacy, luxury, and seamless indoor-outdoor living.
+              Explore our exclusive ocean-view villas. Meticulously designed for privacy, luxury and seamless indoor-outdoor living.
             </p>
           </div>
 
