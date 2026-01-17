@@ -165,7 +165,7 @@ export default function Home() {
             <div className="space-y-8">
               <h2 className="text-4xl md:text-5xl leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
               <p className="text-lg text-muted-foreground">
-                Luxury tropical villas engineered for privacy, durability and high rental demand.
+                Luxury tropical villas designed for privacy, durability and strong rental appeal.
               </p>
               
               <div className="space-y-6">
@@ -178,7 +178,7 @@ export default function Home() {
                       "Open-Plan Living & Western Kitchen",
                       "Total Privacy Design (Standalone Villas)",
                       "High-End Natural Materials",
-                      "Smart Home Integration for efficient management and guest experience"
+                      "Designed for Efficient management and guest experience"
                     ].map((feat, i) => (
                       <li key={i} className="flex items-center space-x-3">
                         <Check className="w-5 h-5 text-primary" />
@@ -334,7 +334,7 @@ export default function Home() {
               {
                 icon: DollarSign,
                 title: "Flexible Ownership & Management Options",
-                desc: "Autonomous management, Revenue Share, or Guaranteed Income – you choose your level of involvement."
+                desc: "Autonomous management, Revenue Share or Guaranteed Income – you choose your level of involvement."
               },
               {
                 icon: ShieldCheck,
