@@ -124,15 +124,15 @@ export default function WhyLombok() {
               <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">Why this matters to investors:</h3>
               <div className="grid md:grid-cols-3 gap-8">
                 <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Better access</h4>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Better access</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
                 </div>
                 <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Destination visibility</h4>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Destination visibility</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">Recurring international events and national promotion increase awareness and demand.</p>
                 </div>
                 <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-foreground tracking-wide">Long-term positioning</h4>
+                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Long-term positioning</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
                 </div>
               </div>
