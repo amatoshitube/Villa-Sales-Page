@@ -115,7 +115,16 @@ export default function InvestmentStrategies() {
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl mb-4 font-serif">ROI & Cashflow Scenarios</h2>
-              <p className="text-muted-foreground">Numbers you can verify. Conservative vs Upside scenarios.</p>
+              <p className="text-muted-foreground mb-6">Numbers you can verify. Conservative vs Upside scenarios.</p>
+              
+              <div className="max-w-2xl mx-auto mt-8 mb-12 p-6 bg-muted/20 border border-border/50 rounded-lg">
+                <div className="text-[10px] md:text-[11px] uppercase tracking-[0.2em] text-muted-foreground font-bold mb-2">
+                  NET YIELD (NOT GROSS ROI)
+                </div>
+                <p className="text-base md:text-lg text-foreground/90">
+                  Many listings show gross ROI (before OTA fees & costs). We show net yield—what you actually take home.
+                </p>
+              </div>
             </div>
 
             <Tabs defaultValue="revenue-share" className="max-w-4xl mx-auto mb-12">
@@ -245,9 +254,6 @@ export default function InvestmentStrategies() {
                   <li>✓ Operating costs</li>
                   <li>✓ Management fee (20% of operating profit)</li>
                 </ul>
-                <p className="text-sm font-medium text-foreground mt-4 italic">
-                  Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
-                </p>
                 <p className="text-xs text-muted-foreground mt-6 italic">
                   Operating costs include: utilities, housekeeping, pool & garden, minor repairs and guest support.
                 </p>
