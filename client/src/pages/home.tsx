@@ -178,7 +178,7 @@ export default function Home() {
                       "Open-Plan Living & Western Kitchen",
                       "Total Privacy Design (Standalone Villas)",
                       "High-End Natural Materials",
-                      "Designed for Efficient management and guest experience"
+                      "Designed for Efficient Management and a Great Guest Experience"
                     ].map((feat, i) => (
                       <li key={i} className="flex items-center space-x-3">
                         <Check className="w-5 h-5 text-primary" />
