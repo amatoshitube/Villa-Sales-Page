@@ -249,7 +249,7 @@ export default function InvestmentStrategies() {
                   Many ads show gross ROI (before OTA & costs). We show net yield—what you actually take home.
                 </p>
                 <p className="text-xs text-muted-foreground mt-6 italic">
-                  Operating costs include: utilities, housekeeping, pool & garden, minor repairs, guest support.
+                  Operating costs include: utilities, housekeeping, pool & garden, minor repairs and guest support.
                 </p>
                 <p className="text-xs text-muted-foreground mt-4 italic">
                   Total Return includes a conservative land appreciation assumption (11%).
