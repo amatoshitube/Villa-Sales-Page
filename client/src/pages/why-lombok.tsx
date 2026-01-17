@@ -103,10 +103,10 @@ export default function WhyLombok() {
                   "The 'Bali of 20 years ago'—but with infrastructure from day one."
                 </h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lombok combines untouched coastline, world-class surf, and a fast-growing tourism ecosystem supported by national-level destination development.
+                  Lombok combines untouched coastline, world-class surf and a fast-growing tourism ecosystem supported by national-level destination development.
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  The difference: Lombok's growth is being accelerated by planned destination development and infrastructure upgrades—rather than purely organic demand.
+                  The difference: Lombok’s growth is being accelerated by planned destination development and infrastructure upgrades, rather than purely organic demand.
                 </p>
               </div>
               <div className="hidden lg:block aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
@@ -119,7 +119,7 @@ export default function WhyLombok() {
           <section className="py-16 border-t border-border">
             <div className="max-w-4xl mx-auto">
               <p className="text-lg text-muted-foreground leading-relaxed mb-8 text-center">
-                Government-backed destination development means lower friction for travelers—and stronger long-term demand for quality stays.
+                Government-backed destination development means lower friction for travelers and stronger long-term demand for quality stays.
               </p>
               <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">Why this matters to investors:</h3>
               <div className="grid md:grid-cols-3 gap-8">
@@ -133,7 +133,7 @@ export default function WhyLombok() {
                 </div>
                 <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
                   <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Long-term positioning</h4>
-                  <p className="text-sm text-muted-foreground leading-relaxed">Priority destinations tend to receive sustained attention on planning, services, and visitor experience.</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed">Priority destinations tend to receive sustained attention on planning, services and visitor experience.</p>
                 </div>
               </div>
             </div>
