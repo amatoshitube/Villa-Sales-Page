@@ -58,7 +58,7 @@ export default function WhyLombok() {
             >
               <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif mb-6 drop-shadow-2xl">Lombok is Rising</h1>
               <p className="text-xl md:text-2xl font-light tracking-wide leading-relaxed text-white/90 max-w-3xl mx-auto">
-                A rare blend of natural beauty and government-backed tourism infrastructure—built for long-term demand.
+                A rare blend of natural beauty and government-backed tourism infrastructure. Built for long-term demand.
               </p>
               <p className="text-sm text-white/70 italic">
                 One of Indonesia's Five Super Priority Tourism Destinations (Mandalika, South Lombok).
