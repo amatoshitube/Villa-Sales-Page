@@ -264,87 +264,87 @@ export default function InvestmentStrategies() {
         <section className="py-24 bg-background">
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl mb-4 font-serif font-semibold tracking-tight">Trust, Legal & Purchase Process</h2>
+              <h2 className="text-4xl mb-4 font-serif">Trust, Legal & Purchase Process</h2>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">Clear steps, transparent documentation and end-to-end support for international buyers.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-12">
               {/* Box 1 - Legal & Notary */}
-              <div className="flex flex-col h-full text-center md:text-left p-8 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors shadow-sm">
-                <div className="mb-8 flex justify-center md:justify-start">
-                  <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner border border-primary/5">
-                     <ShieldCheck className="w-8 h-8" />
+              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
+                <div className="mb-6 flex justify-center md:justify-start">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
+                     <ShieldCheck className="w-7 h-7" />
                   </div>
                 </div>
-                <h3 className="text-3xl font-serif font-semibold mb-6 text-foreground tracking-tight">Legal & Notary</h3>
-                <p className="text-foreground/70 text-base mb-10 leading-relaxed">We guide you through the full legal process with clear documentation and notary support.</p>
+                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Legal & Notary</h3>
+                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">We guide you through the full legal process with clear documentation and notary support.</p>
                 
-                <ul className="space-y-5 text-sm text-left mt-auto">
-                  <li className="flex items-start gap-4">
-                    <span className="text-primary font-bold text-base">01</span>
+                <ul className="space-y-4 text-sm text-left mt-auto">
+                  <li className="flex items-start gap-3">
+                    <span className="text-primary font-bold">01</span>
                     <span className="text-foreground/90 font-medium">Freehold ownership</span>
                   </li>
-                  <li className="flex items-start gap-4">
-                     <span className="text-primary font-bold text-base">02</span>
+                  <li className="flex items-start gap-3">
+                     <span className="text-primary font-bold">02</span>
                     <span className="text-foreground/90 font-medium">Certified notary support for contracts and official steps</span>
                   </li>
-                  <li className="flex items-start gap-4">
-                     <span className="text-primary font-bold text-base">03</span>
+                  <li className="flex items-start gap-3">
+                     <span className="text-primary font-bold">03</span>
                     <span className="text-foreground/90 font-medium">Due diligence document package shared before signing</span>
                   </li>
                 </ul>
               </div>
 
               {/* Box 2 - Build Timeline */}
-              <div className="flex flex-col h-full text-center md:text-left p-8 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors shadow-sm">
-                <div className="mb-8 flex justify-center md:justify-start">
-                  <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner border border-primary/5">
-                     <Calendar className="w-8 h-8" />
+              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
+                <div className="mb-6 flex justify-center md:justify-start">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
+                     <Calendar className="w-7 h-7" />
                   </div>
                 </div>
-                <h3 className="text-3xl font-serif font-semibold mb-6 text-foreground tracking-tight">Build Timeline</h3>
-                <p className="text-foreground/70 text-base mb-10 leading-relaxed">Transparent milestones so you know what happens and when.</p>
+                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Build Timeline</h3>
+                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">Transparent milestones so you know what happens and when.</p>
                 
-                <ul className="space-y-5 text-sm text-left mt-auto">
-                  <li className="flex items-start gap-4">
-                     <span className="text-primary font-bold text-xl leading-none">•</span>
+                <ul className="space-y-4 text-sm text-left mt-auto">
+                  <li className="flex items-start gap-3">
+                     <span className="text-primary font-bold">•</span>
                     <span className="text-foreground/90 font-medium">Site preparation & Structural works</span>
                   </li>
-                  <li className="flex items-start gap-4">
-                     <span className="text-primary font-bold text-xl leading-none">•</span>
+                  <li className="flex items-start gap-3">
+                     <span className="text-primary font-bold">•</span>
                     <span className="text-foreground/90 font-medium">MEP & Interior finishes</span>
                   </li>
-                  <li className="flex items-start gap-4">
-                     <span className="text-primary font-bold text-xl leading-none">•</span>
+                  <li className="flex items-start gap-3">
+                     <span className="text-primary font-bold">•</span>
                     <span className="text-foreground/90 font-medium">Final inspection & Handover</span>
                   </li>
                 </ul>
-                <p className="text-[11px] text-muted-foreground italic mt-8 pt-5 border-t border-border/50">
+                <p className="text-[10px] text-muted-foreground italic mt-6 pt-4 border-t border-border/50">
                   Full milestones shared in the brochure.
                 </p>
               </div>
 
               {/* Box 3 - Step-by-Step Process */}
-              <div className="flex flex-col h-full text-center md:text-left p-8 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors shadow-sm">
-                <div className="mb-8 flex justify-center md:justify-start">
-                  <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner border border-primary/5">
-                     <Check className="w-8 h-8" />
+              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
+                <div className="mb-6 flex justify-center md:justify-start">
+                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
+                     <Check className="w-7 h-7" />
                   </div>
                 </div>
-                <h3 className="text-3xl font-serif font-semibold mb-6 text-foreground tracking-tight">Step-by-Step Process</h3>
-                <p className="text-foreground/70 text-base mb-10 leading-relaxed">A simple, guided flow from brochure to handover.</p>
+                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Step-by-Step Process</h3>
+                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">A simple, guided flow from brochure to handover.</p>
                 
-                <ol className="space-y-5 text-sm list-none ml-0 text-left mt-auto">
-                  <li className="flex gap-5 items-center">
-                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground text-sm font-bold flex items-center justify-center shadow-md">1</span>
+                <ol className="space-y-4 text-sm list-none ml-0 text-left mt-auto">
+                  <li className="flex gap-4 items-center">
+                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">1</span>
                     <span className="text-foreground/90 font-medium">Request brochure & model</span>
                   </li>
-                  <li className="flex gap-5 items-center">
-                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground text-sm font-bold flex items-center justify-center shadow-md">2</span>
+                  <li className="flex gap-4 items-center">
+                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">2</span>
                     <span className="text-foreground/90 font-medium">Private strategy call</span>
                   </li>
-                  <li className="flex gap-5 items-center">
-                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground text-sm font-bold flex items-center justify-center shadow-md">3</span>
+                  <li className="flex gap-4 items-center">
+                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">3</span>
                     <span className="text-foreground/90 font-medium">Reserve & Handover</span>
                   </li>
                 </ol>
