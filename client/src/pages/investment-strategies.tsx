@@ -118,7 +118,7 @@ export default function InvestmentStrategies() {
               <p className="text-muted-foreground mb-6">Numbers you can verify. Conservative vs Upside scenarios.</p>
               
               <div className="text-xs md:text-sm font-medium text-muted-foreground mt-4">
-                <span className="font-bold tracking-wider">NET YIELD (NOT GROSS ROI)</span> — We show net yield—what you actually take home.
+                <span className="font-bold tracking-wider">NET YIELD (NOT GROSS ROI)</span>: We show net yield—what you actually take home.
               </div>
             </div>
 
