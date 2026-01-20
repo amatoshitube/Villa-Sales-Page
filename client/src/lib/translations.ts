@@ -345,7 +345,7 @@ export const translations = {
       ],
       authenticTitle: "Authentisches Inselleben,",
       authenticHighlight: "Moderner Komfort",
-      authenticDesc: "Lombok fühlt sich echt an und ist dennoch komfortabel für internationale Reisende. Die traditionelle Sasak-Kultur ist überall sichtbar und lebendig. Nichts wirkt inszeniert. Gleichzeitig finden Gäste alles für einen entspannten Aufenthalt: erstklassige Gastronomie eund ein reibungsloses Ökosystem."
+      authenticDesc: "Lombok fühlt sich echt an und ist dennoch komfortabel für internationale Reisende. Die traditionelle Sasak-Kultur ist überall sichtbar und lebendig. Nichts wirkt inszeniert. Gleichzeitig finden Gäste alles für einen entspannten Aufenthalt: erstklassige Gastronomie und ein reibungsloses Ökosystem."
     },
     investment: {
       heroTitle: "Investmentstrategien",
