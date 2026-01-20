@@ -468,7 +468,7 @@ export const translations = {
     // Available Villas
     availableVillas: {
       heroTitle: "Verfügbare Villen",
-      heroSub: "Entdecken Sie unsere exklusiven Villen mit Meerblick. Sorgfältig konzipiert für Privatsphäre, Luxus und nahtloses Indoor‑Outdoor‑Living.",
+      heroSub: "Entdecken Sie unsere exklusiven Villen mit Meerblick. Sorgfältig konzipiert für Privatsphäre, Luxus und nahtloses Indoor‑Outdoor‑Wohnen.",
       masterPlanTitle: "Lageplan",
       masterPlanSub: "Übersichtsplan mit den Positionen der 2 verbleibenden Villen mit Meerblick.",
       galleryTitle: "Bildergalerie",
