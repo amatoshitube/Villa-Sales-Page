@@ -97,7 +97,7 @@ export default function InvestmentStrategies() {
                   {[
                     { label: t.investment.stats.yield, value: "13%", sub: "" },
                     { label: t.investment.stats.income, value: "€32k", sub: "" },
-                    { label: t.investment.stats.breakeven, value: "7.5 Years", sub: "" },
+                    { label: t.investment.stats.breakeven, value: "7,5 Jahre", sub: "" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
@@ -116,15 +116,15 @@ export default function InvestmentStrategies() {
                     <div className="text-right">{t.investment.table.upside}</div>
                   </div>
                   {[
-                    { label: "ADR gross", cons: "140 €", up: "180 €", highlight: false },
-                    { label: "ADR after OTA (18%)", cons: "115 €", up: "148 €", highlight: false },
-                    { label: "Occupancy", cons: "65%", up: "85%", highlight: false },
-                    { label: "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
-                    { label: "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
-                    { label: "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
-                    { label: "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
+                    { label: lang === 'DE' ? "ADR brutto" : "ADR gross", cons: "140 €", up: "180 €", highlight: false },
+                    { label: lang === 'DE' ? "ADR nach OTA (18%)" : "ADR after OTA (18%)", cons: "115 €", up: "148 €", highlight: false },
+                    { label: lang === 'DE' ? "Auslastung" : "Occupancy", cons: "65%", up: "85%", highlight: false },
+                    { label: lang === 'DE' ? "Netto-Umsatz nach OTA" : "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
+                    { label: lang === 'DE' ? "Betriebskosten" : "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
+                    { label: lang === 'DE' ? "Managementgebühr" : "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
+                    { label: lang === 'DE' ? "Nettoertrag" : "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
                     { label: t.investment.stats.yield, cons: "6,9%", up: "13,3%", highlight: false },
-                    { label: "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
+                    { label: lang === 'DE' ? "Gesamtrendite" : "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
                     <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""}`}>
                       <div className={`${row.fontClass || "font-medium"}`}>{row.label}</div>
@@ -139,8 +139,8 @@ export default function InvestmentStrategies() {
                 <div className="grid md:grid-cols-3 gap-6">
                   {[
                     { label: t.investment.stats.yield, value: "8.3%", sub: "" },
-                    { label: t.investment.stats.guaranteedIncome, value: "€20,000", sub: "fixed" },
-                    { label: t.investment.stats.duration, value: "3 years", sub: "renewable" },
+                    { label: t.investment.stats.guaranteedIncome, value: "€20,000", sub: lang === 'DE' ? "fest" : "fixed" },
+                    { label: t.investment.stats.duration, value: lang === 'DE' ? "3 Jahre" : "3 years", sub: lang === 'DE' ? "verlängerbar" : "renewable" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">

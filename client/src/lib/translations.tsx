@@ -406,9 +406,9 @@ export const translations = {
       roiSub: "Zahlen, die Sie nachvollziehen können. Konservatives vs. optimistisches Szenario.",
       netYieldWarning: "NET YIELD (NOT GROSS ROI): Wir zeigen die Nettorendite – das, was Ihnen tatsächlich bleibt.",
       tabs: {
-        self: "Eigenverwaltet",
+        self: "Eigenverwaltung",
         revenue: "Gewinnbeteiligung",
-        guaranteed: "Garantiert"
+        guaranteed: "Garantierte Auszahlung"
       },
       stats: {
         yield: "Geschätzte Nettorendite *",
@@ -456,12 +456,12 @@ export const translations = {
           title: "Bauzeitplan",
           desc: "Transparente Meilensteine, damit Sie wissen, was wann passiert.",
           points: ["Grundstücksvorbereitung & Rohbau", "Innenausbau & Technik", "Endabnahme & Übergabe"],
-          note: "Vollständige Meilensteine in der Broschüre."
+          note: "Vollständige Meilensteine im Investment Deck."
         },
         {
           title: "Schritt-für-Schritt",
           desc: "Ein einfacher, geführter Ablauf vom Investment Deck bis zur Übergabe.",
-          points: ["Investment Deck & Modell anfordern", "Privates Beratungsgespräch", "Reservierung & Übergabe"]
+          points: ["Investment Deck anfordern", "Privates Gespräch (auf Englisch)", "Reservierung & Übergabe"]
         }
       ]
     },
