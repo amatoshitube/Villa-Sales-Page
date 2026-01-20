@@ -8,7 +8,7 @@ import Home from "@/pages/home";
 import AvailableVillas from "@/pages/available-villas";
 import InvestmentStrategies from "@/pages/investment-strategies";
 import WhyLombok from "@/pages/why-lombok";
-import { LanguageProvider } from "@/lib/translations";
+import { LanguageProvider } from "@/lib/translations.tsx";
 
 function Router() {
   return (
