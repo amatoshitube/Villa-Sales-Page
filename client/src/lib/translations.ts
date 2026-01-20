@@ -303,19 +303,19 @@ export const translations = {
       source: "Quelle",
       viewModel: "Investment-Modell ansehen",
       requestBrochure: "Broschüre anfordern",
-      baliComparison: "\"Das Bali von vor 20 Jahren – aber mit Infrastruktur vom ersten Tag an.\"",
-      baliDesc1: "Lombok vereint unberührte Küsten, Weltklasse-Surfspots und ein schnell wachsendes Tourismus-Ökosystem, unterstützt durch nationale Entwicklungsprojekte.",
-      baliDesc2: "Der Unterschied: Lomboks Wachstum wird durch geplante Infrastruktur-Upgrades beschleunigt, statt nur durch rein organische Nachfrage.",
+      baliComparison: "„Das Bali von vor 20 Jahren“ – aber mit Infrastruktur vom ersten Tag an.",
+      baliDesc1: "Lombok verbindet unberührte Küsten, erstklassige Surfspots und ein schnell wachsendes Tourismus-Ökosystem, unterstützt durch nationale Destinationsentwicklung.",
+      baliDesc2: "Der Unterschied: Lomboks Wachstum wird durch geplante Destinationsentwicklung und Infrastrukturverbesserungen beschleunigt, nicht nur durch rein organische Nachfrage.",
       mattersDesc: "Staatlich geförderte Entwicklung bedeutet weniger Hürden für Reisende und eine stärkere langfristige Nachfrage nach hochwertigen Unterkünften.",
       mattersTitle: "Warum das für Investoren wichtig ist:",
       mattersCards: [
-        { title: "Besserer Zugang", desc: "Verbesserte Konnektivität und Infrastruktur reduzieren die Reisehürden und unterstützen eine höhere Auslastung." },
-        { title: "Sichtbarkeit der Destination", desc: "Wiederkehrende internationale Events and nationale Promotion steigern Bekanntheit und Nachfrage." },
-        { title: "Langfristige Positionierung", desc: "Priorisierte Ziele erhalten dauerhafte Aufmerksamkeit bei Planung, Services und Gästeerlebnis." }
+        { title: "Bessere Erreichbarkeit", desc: "Verbesserte Anbindung und Infrastruktur reduzieren typischerweise Reibung bei der Anreise und unterstützen eine höhere Auslastung." },
+        { title: "Sichtbarkeit der Destination", desc: "Wiederkehrende internationale Events und nationale Promotion erhöhen Bekanntheit und Nachfrage." },
+        { title: "Langfristige Positionierung", desc: "Prioritätsdestinationen erhalten häufig dauerhaft Aufmerksamkeit für Planung, Services und Besuchererlebnis." }
       ],
-      institutionalTitle: "Massive institutionelle Unterstützung",
-      institutionalDesc: "Das Mandalika-Gebiet auf Lombok wird als strategisches Tourismusziel entwickelt, unterstützt durch großflächige Infrastruktur und internationale Events.",
-      institutionalQuote: "Mandalika wird als Teil der nationalen Tourismusoffensive Indonesiens entwickelt, bekannt als die \"10 neuen Balis\", und ist eines der fünf 'Super Priority' Ziele des Landes.",
+      institutionalTitle: "Starke institutionelle Unterstützung",
+      institutionalDesc: "Lomboks Mandalika-Region wird als strategische Tourismusdestination entwickelt, unterstützt durch groß angelegte Infrastruktur und internationale Events, die globale Sichtbarkeit und wiederkehrende Besuchernachfrage schaffen.",
+      institutionalQuote: "Mandalika ist Teil der nationalen Tourismusstrategie Indonesiens („10 New Balis“) und zählt zudem zu den fūnf „Super Priority Destinations“ des Landes.",
       institutionalPoints: [
         "Entwicklung der Sonderwirtschaftszone Mandalika (ITDC)",
         "Internationale Motorsport-Events (MotoGP) für globale Sichtbarkeit",
@@ -343,9 +343,9 @@ export const translations = {
         "Gerupuk Bay — fünf Spots für alle Könnerstufen",
         "Are Guling Bay — bekannt für entspannte Strandtage und saisonalen Surf"
       ],
-      authenticTitle: "Authentisches Inselleben,",
-      authenticHighlight: "Moderner Komfort",
-      authenticDesc: "Lombok fühlt sich echt an und ist dennoch komfortabel für internationale Reisende. Die traditionelle Sasak-Kultur ist überall sichtbar und lebendig. Nichts wirkt inszeniert. Gleichzeitig finden Gäste alles für einen entspannten Aufenthalt: erstklassige Gastronomie und ein reibungsloses Ökosystem."
+      authenticTitle: "Authentisches Inselleben, moderner Komfort – ganz unkompliziert",
+      authenticHighlight: "",
+      authenticDesc: "Lombok fühlt sich echt an, ist aber zugleich unkompliziert für internationale Reisende. Traditionelle Sasak-Kultur und der Inselalltag sind sichtbar und gelebter Alltag. Nichts wirkt inszeniert. Gleichzeitig finden Gäste alles für einen mühelosen Aufenthalt: gute Gastronomie, moderne Services und ein reibungslos funktionierendes Tourismus-Ökosystem."
     },
     investment: {
       heroTitle: "Investmentstrategien",
@@ -378,8 +378,8 @@ export const translations = {
         }
       ],
       roiTitle: "ROI & Cashflow Szenarien",
-      roiSub: "Zahlen, die Sie prüfen können. Konservative vs. Optimistische Szenarien.",
-      netYieldWarning: "NETTORENDITE (NICHT BRUTTO-ROI): Wir zeigen die Nettorendite – was tatsächlich bei Ihnen ankommt.",
+      roiSub: "Zahlen, die Sie nachvollziehen können. Konservatives vs. optimistisches Szenario.",
+      netYieldWarning: "NET YIELD (NOT GROSS ROI): Wir zeigen die Nettorendite – das, was Ihnen tatsächlich bleibt.",
       tabs: {
         self: "Eigenverwaltet",
         revenue: "Revenue Share",
@@ -397,20 +397,20 @@ export const translations = {
         conservative: "Konservativ",
         upside: "Optimistisch"
       },
-      worryFreeTitle: "Sorgenfreies Fixeinkommen",
-      includedTitle: "Inklusive (Wir zahlen)",
+      worryFreeTitle: "Garantierte Auszahlung – sorgenfrei",
+      includedTitle: "Inklusive (wir übernehmen)",
       included: [
-        "Alle Marketing- & Buchungsgebühren",
-        "Tägliche Reinigung & Personal",
+        "gesamtes Marketing & alle Buchungsgebühren",
+        "tägliches Housekeeping & Personal",
         "Pool- & Gartenpflege",
-        "Nebenkosten (Wasser, Strom, WiFi)",
-        "Kleinere Reparaturen & Instandhaltung"
+        "Nebenkosten",
+        "kleinere Reparaturen"
       ],
       responsibilitiesTitle: "Ihre Verantwortung",
       responsibilities: [
-        "Jährliche Grundsteuer (~100 €)",
-        "Gebäudeversicherung (~250 €)",
-        "Ihr passives Einkommen genießen"
+        "jährliche Grundsteuer (ca. €100)",
+        "Gebäudeversicherung (ca. €250)",
+        "Ihre garantierte Auszahlung zu genießen"
       ],
       freedomTitle: "Vollständige finanzielle Freiheit",
       freedomDesc: "Bei der Eigenverwaltung behalten Sie 100% der Einnahmen. Sie sind für Marketing, Gäste und Personalgehälter selbst verantwortlich.",
@@ -419,8 +419,8 @@ export const translations = {
       yieldInclude: ["OTA-Gebühren (18%)", "Betriebskosten", "Managementgebühr (20% des Betriebsgewinns)"],
       operatingCostsDesc: "Betriebskosten umfassen: Nebenkosten, Reinigung, Pool & Garten, Reparaturen und Gästebetreuung.",
       appreciationNote: "Die Gesamtrendite beinhaltet eine konservative Annahme zur Bodenwertsteigerung (11%).",
-      trustTitle: "Vertrauen, Rechtliches & Kaufprozess",
-      trustSub: "Klare Schritte, transparente Dokumentation und Unterstützung für internationale Käufer.",
+      trustTitle: "Vertrauen, Recht & Kaufprozess",
+      trustSub: "Klare Schritte, transparente Unterlagen und umfassende Unterstützung für internationale Käufer.",
       trustCards: [
         {
           title: "Recht & Notar",
@@ -435,7 +435,7 @@ export const translations = {
         },
         {
           title: "Schritt-für-Schritt",
-          desc: "Ein einfacher, geführter Ablauf von der Broschüre bis zur Übergabe.",
+          desc: "Ein einfacher, geführter Ablauf vom Investment Deck bis zur Übergabe.",
           points: ["Investment Deck & Modell anfordern", "Privates Beratungsgespräch", "Reservierung & Übergabe"]
         }
       ]
@@ -445,7 +445,7 @@ export const translations = {
       disclaimer: "Investieren Sie verantwortungsvoll. Die Wertentwicklung in der Vergangenheit ist kein verlässlicher Indikator für zukünftige Ergebnisse.",
       privacy: "Datenschutzerklärung",
       terms: "Nutzungsbedingungen",
-      contact: "Kontakt",
+      contact: "Contact",
     }
   }
 };
