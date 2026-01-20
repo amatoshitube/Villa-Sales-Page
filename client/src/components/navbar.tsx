@@ -59,7 +59,7 @@ export default function Navbar() {
 
           {/* Language Selector */}
           <div className="flex items-center gap-1 border-l border-white/20 pl-6 ml-2">
-            {(['EN', 'IT'] as Language[]).map((l) => (
+            {(['EN', 'DE'] as Language[]).map((l) => (
               <button
                 key={l}
                 onClick={() => setLang(l)}
@@ -91,7 +91,7 @@ export default function Navbar() {
         {/* Mobile Menu Toggle */}
         <div className="flex items-center gap-4 md:hidden">
           <button
-            onClick={() => setLang(lang === 'EN' ? 'IT' : 'EN')}
+            onClick={() => setLang(lang === 'EN' ? 'DE' : 'EN')}
             className={cn(
               "text-[10px] font-bold w-7 h-7 rounded-full border flex items-center justify-center",
               (scrolled || !isDarkBg) ? "border-primary text-primary" : "border-white text-white"

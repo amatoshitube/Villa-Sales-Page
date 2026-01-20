@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-export type Language = 'EN' | 'IT';
+export type Language = 'EN' | 'DE';
 
 export const translations = {
   EN: {
@@ -45,18 +45,43 @@ export const translations = {
       contact: "Contact",
     }
   },
-  IT: {
-    // Italian translations will be added here
+  DE: {
     nav: {
-      home: "Home",
-      whyLombok: "Perché Lombok",
-      investment: "Investimento",
-      availableVillas: "Ville Disponibili",
+      home: "Startseite",
+      whyLombok: "Warum Lombok",
+      investment: "Investment",
+      availableVillas: "Verfügbare Villen",
     },
-    // Placeholders for user to translate
-    home: {},
-    whyLombok: {},
-    footer: {}
+    home: {
+      heroTitle: "Investieren Sie in luxuriöse Villen mit Meerblick auf Lombok",
+      heroSub: "Freistehende Villen | Privater Pool | Meerblick",
+      requestBrochure: "Vollständige Broschüre & ROI-Details anfordern",
+      villasTitle: "Moderne tropische Villen – konzipiert für langfristigen Wert",
+      villasDesc: "Luxuriöse tropische Villen – konzipiert für Privatsphäre, Langlebigkeit und eine starke Vermietbarkeit.",
+      keyFeatures: "Ausstattungsmerkmale:",
+      amenities: "Annehmlichkeiten vor Ort:",
+      price: "Preis",
+      livingArea: "Wohnfläche",
+      deck: "Terrasse",
+      investmentTitle: "Warum dieses Investment einzigartig ist",
+      strategiesTitle: "Investmentstrategien",
+      strategiesDesc: "Flexible Eigentumsmodelle, abgestimmt auf Ihre finanziellen Ziele und Ihren Lifestyle. Wählen Sie zwischen aktiver Kontrolle, passivem Einkommen oder garantierten Auszahlungen.",
+    },
+    whyLombok: {
+      heroTitle: "Lombok ist im Aufstieg",
+      heroSub: "Eine seltene Mischung aus natürlicher Schönheit und staatlich geförderter Tourismusinfrastruktur. Gebaut für langfristige Nachfrage.",
+      mattersTitle: "Warum das für Investoren wichtig ist:",
+      institutionalTitle: "Massive institutionelle Unterstützung",
+      visitTitle: "Sehenswürdigkeiten",
+      surfTitle: "Weltklasse-Surfspots",
+    },
+    footer: {
+      rights: "Alle Rechte vorbehalten.",
+      disclaimer: "Investieren Sie verantwortungsvoll. Die Wertentwicklung in der Vergangenheit ist kein verlässlicher Indikator für zukünftige Ergebnisse.",
+      privacy: "Datenschutzerklärung",
+      terms: "Nutzungsbedingungen",
+      contact: "Kontakt",
+    }
   }
 };
 
