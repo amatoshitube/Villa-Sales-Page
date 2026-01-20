@@ -219,6 +219,31 @@ export const translations = {
         }
       ]
     },
+    // Available Villas
+    availableVillas: {
+      heroTitle: "Available Villas",
+      heroSub: "Explore our exclusive ocean-view villas. Meticulously designed for privacy, luxury and seamless indoor-outdoor living.",
+      masterPlanTitle: "Master Plan",
+      masterPlanSub: "Site layout showing the 2 remaining ocean-view villas positions.",
+      galleryTitle: "Visual Gallery",
+      floorPlansTitle: "Floor Plans",
+      groundFloor: "Ground Floor",
+      firstFloor: "First Floor",
+      hotspotNote: "Click on the highlighted areas to view photos.",
+      viewFullPlans: "View Full Size Plans",
+      specsTitle: "Villa Specifications",
+      specs: [
+        "140m² Living Area",
+        "32m² Pool Deck",
+        "Private Infinity Pool",
+        "2 Bedrooms (En-suite)",
+        "Western Kitchen",
+        "Fully Furnished Option",
+        "High-speed Starlink Internet",
+        "Emergency Generator (Full Power)",
+        "Private Parking"
+      ]
+    },
     // Footer
     footer: {
       rights: "All rights reserved.",
@@ -438,6 +463,31 @@ export const translations = {
           desc: "Ein einfacher, geführter Ablauf vom Investment Deck bis zur Übergabe.",
           points: ["Investment Deck & Modell anfordern", "Privates Beratungsgespräch", "Reservierung & Übergabe"]
         }
+      ]
+    },
+    // Available Villas
+    availableVillas: {
+      heroTitle: "Verfügbare Villen",
+      heroSub: "Entdecken Sie unsere exklusiven Villen mit Meerblick. Sorgfältig konzipiert für Privatsphäre, Luxus und nahtloses Indoor‑Outdoor‑Living.",
+      masterPlanTitle: "Lageplan",
+      masterPlanSub: "Übersichtsplan mit den Positionen der 2 verbleibenden Villen mit Meerblick.",
+      galleryTitle: "Bildergalerie",
+      floorPlansTitle: "Grundrisse",
+      groundFloor: "Erdgeschoss",
+      firstFloor: "Obergeschoss",
+      hotspotNote: "Klicken Sie auf die markierten Bereiche, um Fotos anzusehen.",
+      viewFullPlans: "Pläne in voller Größe anzeigen",
+      specsTitle: "Technische Daten der Villa",
+      specs: [
+        "140 m² Wohnfläche",
+        "32 m² Pool‑Terrasse",
+        "Privater Infinity‑Pool",
+        "2 Schlafzimmer (Bad en suite)",
+        "Küche nach westlichem Standard",
+        "Option: vollständig möbliert",
+        "High‑Speed‑Internet (Starlink)",
+        "Notstromgenerator (volle Leistung)",
+        "Privater Stellplatz"
       ]
     },
     footer: {

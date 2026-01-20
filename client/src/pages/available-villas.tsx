@@ -11,6 +11,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { motion } from "framer-motion";
+import { useLanguage } from "@/lib/translations";
 
 // Images
 import img1 from "@assets/1_realistica_1767635457571.png";
@@ -54,21 +55,23 @@ export default function AvailableVillas() {
     setCurrentImageIndex((prev) => (prev - 1 + galleryImages.length) % galleryImages.length);
   };
 
+  const { t } = useLanguage();
+
   return (
     <Layout>
       <div className="pt-24 pb-12 bg-background">
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-6xl font-serif mb-6">Available Villas</h1>
+            <h1 className="text-4xl md:text-6xl font-serif mb-6">{t.availableVillas.heroTitle}</h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Explore our exclusive ocean-view villas. Meticulously designed for privacy, luxury and seamless indoor-outdoor living.
+              {t.availableVillas.heroSub}
             </p>
           </div>
 
           {/* Master Plan Section Placeholder */}
           <div className="mb-24">
-            <h2 className="text-3xl font-serif mb-8 text-center">Master Plan</h2>
+            <h2 className="text-3xl font-serif mb-8 text-center">{t.availableVillas.masterPlanTitle}</h2>
             <div className="w-full h-[500px] bg-muted/30 rounded-lg border border-border flex items-center justify-center relative overflow-hidden group">
                {/* Using aerial view as placeholder for master plan if available, or just text for now */}
                <div className="absolute inset-0 flex items-center justify-center text-muted-foreground">
@@ -77,13 +80,13 @@ export default function AvailableVillas() {
                {/* If we had a master plan image, it would go here */}
             </div>
             <p className="text-center text-muted-foreground mt-4 italic">
-              Site layout showing the 2 remaining ocean-view villas positions.
+              {t.availableVillas.masterPlanSub}
             </p>
           </div>
 
           {/* Gallery Section */}
           <div id="gallery-section" className="mb-24 scroll-mt-32">
-            <h2 className="text-3xl font-serif mb-8">Visual Gallery</h2>
+            <h2 className="text-3xl font-serif mb-8">{t.availableVillas.galleryTitle}</h2>
             
             {/* Main Large Image with Cohesive Neutral Background */}
             <div className="relative group overflow-hidden rounded-lg shadow-2xl mb-6 max-w-5xl mx-auto aspect-video bg-muted/30 border border-border flex items-center justify-center">
@@ -142,7 +145,7 @@ export default function AvailableVillas() {
 
           {/* Floor Plans Section */}
           <div className="mb-24">
-            <h2 className="text-3xl font-serif mb-8">Floor Plans</h2>
+            <h2 className="text-3xl font-serif mb-8">{t.availableVillas.floorPlansTitle}</h2>
             <div className="grid md:grid-cols-2 gap-12">
               <div className="space-y-4">
                 <div className="bg-white p-4 border border-border shadow-sm rounded-lg h-[400px] flex items-center justify-center overflow-hidden relative">
@@ -171,9 +174,9 @@ export default function AvailableVillas() {
                     title="View Pool Terrace"
                   />
                 </div>
-                <h3 className="text-xl font-bold text-center">Ground Floor</h3>
+                <h3 className="text-xl font-bold text-center">{t.availableVillas.groundFloor}</h3>
                 <p className="text-center text-muted-foreground text-sm">
-                  Click on the highlighted areas to view photos.
+                  {t.availableVillas.hotspotNote}
                 </p>
               </div>
 
@@ -198,9 +201,9 @@ export default function AvailableVillas() {
                     title="View Bathroom"
                   />
                 </div>
-                <h3 className="text-xl font-bold text-center">First Floor</h3>
+                <h3 className="text-xl font-bold text-center">{t.availableVillas.firstFloor}</h3>
                 <p className="text-center text-muted-foreground text-sm">
-                  Click on the highlighted areas to view photos.
+                  {t.availableVillas.hotspotNote}
                 </p>
               </div>
             </div>
@@ -210,7 +213,7 @@ export default function AvailableVillas() {
                   <DialogTrigger asChild>
                     <Button variant="outline" size="lg" className="gap-2">
                       <ZoomIn className="w-4 h-4" />
-                      View Full Size Plans
+                      {t.availableVillas.viewFullPlans}
                     </Button>
                   </DialogTrigger>
                   <DialogContent className="max-w-5xl w-full h-[90vh] p-0 overflow-hidden bg-white/95 backdrop-blur-xl border-none flex items-center justify-center">
@@ -241,22 +244,22 @@ export default function AvailableVillas() {
 
           {/* Specs List */}
           <div className="bg-muted/30 p-8 rounded-xl border border-border">
-             <h3 className="text-2xl font-bold mb-6">Villa Specifications</h3>
+             <h3 className="text-2xl font-bold mb-6">{t.availableVillas.specsTitle}</h3>
              <div className="grid md:grid-cols-3 gap-6">
                <ul className="space-y-3">
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 140m² Living Area</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 32m² Pool Deck</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Private Infinity Pool</li>
+                 {t.availableVillas.specs.slice(0, 3).map((spec: string, i: number) => (
+                   <li key={i} className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> {spec}</li>
+                 ))}
                </ul>
                <ul className="space-y-3">
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> 2 Bedrooms (En-suite)</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Western Kitchen</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Fully Furnished Option</li>
+                 {t.availableVillas.specs.slice(3, 6).map((spec: string, i: number) => (
+                   <li key={i} className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> {spec}</li>
+                 ))}
                </ul>
                <ul className="space-y-3">
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> High-speed Starlink Internet</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Emergency Generator (Full Power)</li>
-                 <li className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> Private Parking</li>
+                 {t.availableVillas.specs.slice(6, 9).map((spec: string, i: number) => (
+                   <li key={i} className="flex items-center gap-3"><Check className="text-primary w-5 h-5"/> {spec}</li>
+                 ))}
                </ul>
              </div>
           </div>
@@ -265,4 +268,6 @@ export default function AvailableVillas() {
       </div>
     </Layout>
   );
+}
+
 }
