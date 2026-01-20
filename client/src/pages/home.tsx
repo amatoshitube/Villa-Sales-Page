@@ -13,6 +13,8 @@ import { useState } from "react";
 import Layout from "@/components/layout";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
+import { useLanguage } from "@/lib/translations";
+import { cn } from "@/lib/utils";
 import {
   Carousel,
   CarouselContent,
@@ -71,6 +73,7 @@ const formSchema = z.object({
 
 export default function Home() {
   const { toast } = useToast();
+  const { t } = useLanguage();
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   
   const galleryImages = [
@@ -97,8 +100,8 @@ export default function Home() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: "Brochure Requested",
-      description: "We'll send the investment deck to your email shortly.",
+      title: t.home.formSuccess,
+      description: t.home.formSuccessDesc,
     });
   }
 
@@ -138,20 +141,20 @@ export default function Home() {
             className="max-w-4xl mx-auto space-y-8 md:space-y-16"
           >
             <motion.h1 variants={fadeIn} className="text-4xl md:text-6xl lg:text-7xl font-serif font-medium leading-tight max-w-5xl mx-auto drop-shadow-lg">
-              Invest in Luxury Ocean-View Villas in Lombok
+              {t.home.heroTitle}
          </motion.h1>
             
             <motion.div variants={fadeIn} className="flex flex-col md:block items-center gap-2 text-base md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto drop-shadow-md mt-12 md:mt-32">
-              <span>Fully detached villas</span>
+              <span>{t.home.heroSub.split(" | ")[0]}</span>
               <span className="hidden md:inline mx-3 opacity-50">|</span>
-              <span>Private Pool</span>
+              <span>{t.home.heroSub.split(" | ")[1]}</span>
               <span className="hidden md:inline mx-3 opacity-50">|</span>
-              <span>Ocean view</span>
+              <span>{t.home.heroSub.split(" | ")[2]}</span>
             </motion.div>
 
             <motion.div variants={fadeIn} className="pt-4 md:pt-8">
               <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-sm md:text-lg px-6 py-6 md:px-8 h-auto rounded-none w-full md:w-auto whitespace-normal" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-                Request Full Brochure & ROI Details
+                {t.home.requestBrochure}
               </Button>
             </motion.div>
           </motion.div>
@@ -163,23 +166,16 @@ export default function Home() {
         <div className="container mx-auto px-8 md:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
-              <h2 className="text-4xl md:text-5xl leading-tight">Modern Tropical Villas Designed for Long-Term Value</h2>
+              <h2 className="text-4xl md:text-5xl leading-tight">{t.home.villasTitle}</h2>
               <p className="text-lg text-muted-foreground">
-                Luxury tropical villas designed for privacy, durability and strong rental appeal.
+                {t.home.villasDesc}
               </p>
               
               <div className="space-y-6">
                 <div>
-                  <h4 className="font-bold text-base mb-3">Key Features:</h4>
+                  <h4 className="font-bold text-base mb-3">{t.home.keyFeatures}</h4>
                   <ul className="space-y-2">
-                    {[
-                      "2-Bedroom Villas with En-suite Bathrooms",
-                      "Private Infinity Pool",
-                      "Open-Plan Living & Western Kitchen",
-                      "Total Privacy Design (Standalone Villas)",
-                      "High-End Natural Materials",
-                      "Designed for Efficient Management and a Great Guest Experience"
-                    ].map((feat, i) => (
+                    {t.home.featuresList.map((feat, i) => (
                       <li key={i} className="flex items-center space-x-3">
                         <Check className="w-5 h-5 text-primary" />
                         <span>{feat}</span>
@@ -189,12 +185,9 @@ export default function Home() {
                 </div>
 
                 <div>
-                  <h4 className="font-bold text-base mb-3">On-site Amenities:</h4>
+                  <h4 className="font-bold text-base mb-3">{t.home.amenities}</h4>
                   <ul className="space-y-2">
-                    {[
-                      "Ocean-View Café & Lounge (High-quality breakfasts and light lunches)",
-                      "Private Parking for Each Villa"
-                    ].map((amenity, i) => (
+                    {t.home.amenitiesList.map((amenity, i) => (
                       <li key={i} className="flex items-center space-x-3">
                         <Check className="w-5 h-5 text-primary" />
                         <span>{amenity}</span>
@@ -207,16 +200,16 @@ export default function Home() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
                 <div className="text-center p-4 border border-border">
                   <div className="text-2xl font-bold text-primary">140m²</div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Living Area</div>
+                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">{t.home.livingArea}</div>
                 </div>
                 <div className="text-center p-4 border border-border">
                   <div className="text-2xl font-bold text-primary">32m²</div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Deck</div>
+                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">{t.home.deck}</div>
                 </div>
                 <div className="text-center p-4 border border-border">
                   <div className="text-2xl font-bold text-primary">€245,000</div>
-                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">Price</div>
-                  <div className="text-[11px] text-muted-foreground mt-3">Payment schedule and contract terms available in the brochure.</div>
+                  <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">{t.home.price}</div>
+                  <div className="text-[11px] text-muted-foreground mt-3">{t.home.paymentScheduleNote}</div>
                 </div>
               </div>
             </div>
@@ -261,7 +254,7 @@ export default function Home() {
 
               {/* Floor Plan */}
               <div className="pt-8">
-                <h3 className="text-xl mb-4">Floor Plan</h3>
+                <h3 className="text-xl mb-4">{t.home.floorPlan}</h3>
                 <div className="flex items-start gap-6">
                   <div className="w-32 h-32 bg-white p-2 border border-border shadow-sm rounded-sm shrink-0">
                     <img 
@@ -275,7 +268,7 @@ export default function Home() {
                       <DialogTrigger asChild>
                         <Button variant="outline" size="sm" className="w-full justify-start gap-2">
                           <ZoomIn className="w-4 h-4" />
-                          View / Zoom
+                          {t.home.viewZoom}
                         </Button>
                       </DialogTrigger>
                       <DialogContent className="max-w-5xl w-full h-[90vh] p-0 overflow-hidden bg-white/95 backdrop-blur-xl border-none flex items-center justify-center">
@@ -321,31 +314,15 @@ export default function Home() {
         </div>
         <div className="container relative z-10 mx-auto px-8 md:px-12 lg:px-20">
           <div className="text-center mb-16">
-            <h2 className="text-4xl mb-8 text-white">Why This Investment Is Unique</h2>
+            <h2 className="text-4xl mb-8 text-white">{t.home.investmentTitle}</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             {[
-              {
-                icon: TrendingUp,
-                title: "High Capital Appreciation",
-                desc: "Early entry into a booming Lombok market with projected land value increase of 15–20% per year."
-              },
-              {
-                icon: DollarSign,
-                title: "Flexible Ownership & Management Options",
-                desc: "Autonomous management, Revenue Share or Guaranteed Income – you choose your level of involvement."
-              },
-              {
-                icon: ShieldCheck,
-                title: "Legal & Notary Support",
-                desc: "All legal and bureaucratic steps are handled by a certified Indonesian notary, so you can invest safely from anywhere in the world."
-              },
-              {
-                icon: Sun,
-                title: "Limited Availability & Tourism Growth",
-                desc: ["Limited opportunity: only 2 ocean-view villas left.", "Visitor numbers are surging with new Moto GP circuit and international airport expansion."]
-              }
+              { icon: TrendingUp, ...t.home.uniqueFeatures[0] },
+              { icon: DollarSign, ...t.home.uniqueFeatures[1] },
+              { icon: ShieldCheck, ...t.home.uniqueFeatures[2] },
+              { icon: Sun, ...t.home.uniqueFeatures[3] }
             ].map((item, i) => (
               <motion.div 
                 key={i}
@@ -374,7 +351,7 @@ export default function Home() {
 
           <div className="flex justify-center">
             <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 py-6 h-auto rounded-none" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-              Request Full Brochure & ROI Details
+              {t.home.requestBrochure}
             </Button>
           </div>
         </div>
@@ -383,85 +360,64 @@ export default function Home() {
       {/* Investment Strategies */}
       <section className="py-24 bg-[#5c6e4a] text-white">
         <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
-          <h2 className="text-4xl md:text-5xl font-serif mb-6">Investment Strategies</h2>
+          <h2 className="text-4xl md:text-5xl font-serif mb-6">{t.home.strategiesTitle}</h2>
           <p className="text-xl text-white/80 max-w-2xl mx-auto mb-16">
-            Flexible ownership models designed to match your financial goals and lifestyle.
-            Choose between active control, passive income or guaranteed returns.
+            {t.home.strategiesDesc}
           </p>
 
           <div className="grid md:grid-cols-3 gap-8 text-left mb-16">
-            {/* Option 1 */}
-            <div className="bg-white text-foreground p-8 rounded-sm shadow-md">
-              <h3 className="text-2xl font-bold mb-1">Self Management</h3>
-              <p className="text-sm text-muted-foreground mb-6">Maximum Control</p>
-              <div className="text-3xl font-bold text-primary mb-6">100% <span className="text-sm font-normal text-muted-foreground">Profit</span></div>
-              <p className="text-sm text-muted-foreground mb-8">
-                You own the villa and manage it entirely. Ideal for those who want a holiday home they can also rent out privately.
-              </p>
-              <ul className="space-y-3 text-sm border-t pt-6">
-                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
-                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
-                <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
-              </ul>
-            </div>
-
-            {/* Option 2 */}
-            <div className="bg-[#c2a35d] text-white p-8 rounded-sm shadow-xl transform md:-translate-y-4">
-              <h3 className="text-2xl font-bold mb-1">Revenue Share</h3>
-              <p className="text-white/80 text-sm mb-6">Passive Income</p>
-              <div className="text-3xl font-bold mb-6">80/20 <span className="text-sm font-normal text-white/80">Split</span></div>
-              <p className="text-sm mb-8">
-                We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
-              </p>
-              <ul className="space-y-3 text-sm border-t border-white/20 pt-6">
-                <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
-                <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
-                <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
-              </ul>
-            </div>
-
-            {/* Option 3 */}
-            <div className="bg-white text-foreground p-8 rounded-sm shadow-md relative">
-              <div className="absolute top-4 left-4">
-                <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">Only 1 slot left</div>
+            {t.investment.strategies.map((strategy, idx) => (
+              <div key={idx} className={cn(
+                "p-8 rounded-sm shadow-md flex flex-col relative",
+                idx === 1 ? "bg-[#c2a35d] text-white transform md:-translate-y-4 shadow-xl" : "bg-white text-foreground"
+              )}>
+                {idx === 2 && strategy.slotLeft && (
+                  <div className="absolute top-4 left-4">
+                    <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">{strategy.slotLeft}</div>
+                  </div>
+                )}
+                <div className={cn(idx === 2 ? "mt-8" : "")}>
+                  <h3 className="text-2xl font-bold mb-1">{strategy.title}</h3>
+                  <p className={cn("text-sm mb-6", idx === 1 ? "text-white/80" : "text-muted-foreground")}>{strategy.tag}</p>
+                  <div className={cn("text-3xl font-bold mb-6", idx === 1 ? "" : "text-primary")}>
+                    {strategy.profit} <span className={cn("text-sm font-normal", idx === 1 ? "text-white/80" : "text-muted-foreground")}>{strategy.profitLabel}</span>
+                  </div>
+                  <p className={cn("text-sm mb-8", idx === 1 ? "" : "text-muted-foreground")}>
+                    {strategy.desc}
+                  </p>
+                  <ul className={cn("space-y-3 text-sm border-t pt-6", idx === 1 ? "border-white/20" : "")}>
+                    {strategy.points.map((point, i) => (
+                      <li key={i} className="flex gap-2">
+                        <Check className={cn("w-4 h-4", idx === 1 ? "" : "text-primary")} /> {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
-              <div className="mt-8">
-                <h3 className="text-2xl font-bold mb-1">Guaranteed Return</h3>
-                <p className="text-sm text-muted-foreground mb-6">Predictable cashflow</p>
-                <div className="text-3xl font-bold text-primary mb-6">€20,000 <span className="text-sm font-normal text-muted-foreground">/ Year</span></div>
-                <p className="text-sm text-muted-foreground mb-8">
-                  Fixed income guaranteed for the first 3 years, regardless of occupancy rates. We take all the risk.
-                </p>
-                <ul className="space-y-3 text-sm border-t pt-6">
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Fixed Bankable Income</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Routine maintenance included</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> 3 Year Contract</li>
-                </ul>
-              </div>
-            </div>
+            ))}
           </div>
 
           {/* ROI Footer Strip */}
           <div className="bg-white/5 backdrop-blur-md rounded-sm p-6 md:p-10 flex flex-col lg:flex-row items-center justify-between gap-10 border border-white/10 shadow-2xl">
             <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
               <div className="text-center md:text-left">
-                <div className="text-xl md:text-2xl font-serif font-semibold text-white mb-1">ROI Snapshot</div>
-                <div className="text-sm font-medium text-white/70 italic">(Upside Scenario)</div>
+                <div className="text-xl md:text-2xl font-serif font-semibold text-white mb-1">{t.home.roiSnapshot}</div>
+                <div className="text-sm font-medium text-white/70 italic">{t.home.upsideScenario}</div>
               </div>
               
               <div className="flex flex-wrap justify-center gap-8 md:gap-12">
                 <div className="text-center md:text-left group">
-                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Net Yield</div>
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.yield}</div>
                   <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">13%</div>
                 </div>
                 <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
                 <div className="text-center md:text-left group">
-                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Annual Income</div>
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.income}</div>
                   <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">€32k</div>
                 </div>
                 <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
                 <div className="text-center md:text-left group">
-                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">Break-even</div>
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.breakeven}</div>
                   <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7.5 <span className="text-lg">Yrs</span></div>
                 </div>
               </div>
@@ -471,7 +427,7 @@ export default function Home() {
               className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-6 py-4 text-base font-bold shadow-xl group border-none min-w-[200px]"
               onClick={() => window.location.href = "/investment#roi-section"}
             >
-              See Full ROI Model & Assumptions <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              {t.home.seeFullModel} <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
         </div>
@@ -485,16 +441,18 @@ export default function Home() {
               <div className="flex items-center gap-2">
                  <div className="w-1.5 h-1.5 rounded-full bg-white animate-pulse flex-shrink-0" />
                  <span className="text-xs sm:text-sm font-semibold tracking-wide uppercase text-white">
-                   Only 2 villas remaining
+                   {t.home.remainingVillas}
                  </span>
               </div>
            </div>
 
-           <Card className="border-none shadow-2xl rounded-t-none">
-            <CardContent className="p-8 md:p-10">
-              <div className="text-center mb-10">
-                <h2 className="text-3xl md:text-4xl font-serif font-semibold mb-3 tracking-tight">Request Investment Deck</h2>
-                <p className="text-muted-foreground text-sm">Leave your details to receive the full brochure, floor plans, and ROI breakdown.</p>
+           <Card className="rounded-t-none border-t-0 shadow-xl overflow-hidden">
+            <CardContent className="p-8 md:p-10 space-y-8">
+              <div className="text-center space-y-2">
+                <h3 className="text-3xl font-serif">{t.home.formTitle}</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  {t.home.formSub}
+                </p>
               </div>
 
               <Form {...form}>
@@ -504,9 +462,9 @@ export default function Home() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <Label>Full Name</Label>
+                        <Label className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-2 block">{t.home.formName}</Label>
                         <FormControl>
-                          <Input placeholder="John Doe" className="rounded-none h-12" {...field} />
+                          <Input placeholder="John Doe" className="rounded-none border-0 border-b border-border bg-transparent px-0 h-10 focus-visible:ring-0 focus-visible:border-primary transition-colors text-lg" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -517,26 +475,22 @@ export default function Home() {
                     control={form.control}
                     name="preferredContact"
                     render={({ field }) => (
-                      <FormItem className="space-y-3">
-                        <Label>Preferred Contact Method</Label>
+                      <FormItem className="space-y-4">
+                        <Label className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-2 block">{t.home.formWhatsApp}</Label>
                         <FormControl>
                           <RadioGroup
                             onValueChange={field.onChange}
                             defaultValue={field.value}
-                            className="flex gap-6"
+                            className="flex gap-8"
                           >
-                            <FormItem className="flex items-center space-x-2 space-y-0">
-                              <FormControl>
-                                <RadioGroupItem value="email" />
-                              </FormControl>
-                              <Label className="font-normal">Email</Label>
-                            </FormItem>
-                            <FormItem className="flex items-center space-x-2 space-y-0">
-                              <FormControl>
-                                <RadioGroupItem value="whatsapp" />
-                              </FormControl>
-                              <Label className="font-normal">WhatsApp</Label>
-                            </FormItem>
+                            <div className="flex items-center space-x-2">
+                              <RadioGroupItem value="email" id="email" />
+                              <Label htmlFor="email" className="font-medium">Email</Label>
+                            </div>
+                            <div className="flex items-center space-x-2">
+                              <RadioGroupItem value="whatsapp" id="whatsapp" />
+                              <Label htmlFor="whatsapp" className="font-medium">WhatsApp</Label>
+                            </div>
                           </RadioGroup>
                         </FormControl>
                         <FormMessage />
@@ -550,51 +504,47 @@ export default function Home() {
                       name="email"
                       render={({ field }) => (
                         <FormItem>
-                          <Label>Email Address</Label>
+                          <Label className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-2 block">{t.home.formEmail}</Label>
                           <FormControl>
-                            <Input placeholder="john@example.com" className="rounded-none h-12" {...field} />
+                            <Input placeholder="john@example.com" className="rounded-none border-0 border-b border-border bg-transparent px-0 h-10 focus-visible:ring-0 focus-visible:border-primary transition-colors text-lg" {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
                       )}
                     />
                   ) : (
-                    <div className="grid grid-cols-4 gap-4">
-                      <div className="col-span-1">
-                        <FormField
-                          control={form.control}
-                          name="phoneCode"
-                          render={({ field }) => (
-                            <FormItem>
-                              <Label>Code</Label>
-                              <FormControl>
-                                <Input placeholder="+39" className="rounded-none h-12" {...field} />
-                              </FormControl>
-                              <FormMessage />
-                            </FormItem>
-                          )}
-                        />
-                      </div>
-                      <div className="col-span-3">
-                        <FormField
-                          control={form.control}
-                          name="phoneNumber"
-                          render={({ field }) => (
-                            <FormItem>
-                              <Label>WhatsApp Number</Label>
-                              <FormControl>
-                                <Input placeholder="340 1234567" className="rounded-none h-12" {...field} />
-                              </FormControl>
-                              <FormMessage />
-                            </FormItem>
-                          )}
-                        />
-                      </div>
+                    <div className="grid grid-cols-[80px_1fr] gap-4">
+                      <FormField
+                        control={form.control}
+                        name="phoneCode"
+                        render={({ field }) => (
+                          <FormItem>
+                            <Label className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-2 block">Code</Label>
+                            <FormControl>
+                              <Input placeholder="+49" className="rounded-none border-0 border-b border-border bg-transparent px-0 h-10 focus-visible:ring-0 focus-visible:border-primary transition-colors text-lg text-center" {...field} />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
+                      <FormField
+                        control={form.control}
+                        name="phoneNumber"
+                        render={({ field }) => (
+                          <FormItem>
+                            <Label className="text-xs font-bold uppercase tracking-widest text-muted-foreground mb-2 block">{t.home.formPhone}</Label>
+                            <FormControl>
+                              <Input placeholder="123 456789" className="rounded-none border-0 border-b border-border bg-transparent px-0 h-10 focus-visible:ring-0 focus-visible:border-primary transition-colors text-lg" {...field} />
+                            </FormControl>
+                            <FormMessage />
+                          </FormItem>
+                        )}
+                      />
                     </div>
                   )}
 
-                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 text-lg rounded-none shadow-lg">
-                    Send Me the Brochure
+                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-14 rounded-none text-base font-bold shadow-lg">
+                    {t.home.formSubmit}
                   </Button>
                 </form>
               </Form>

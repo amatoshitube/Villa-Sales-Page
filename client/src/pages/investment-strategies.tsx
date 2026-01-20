@@ -5,8 +5,11 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Separator } from "@/components/ui/separator";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Check, ShieldCheck, Calendar, TrendingUp, DollarSign } from "lucide-react";
+import { useLanguage } from "@/lib/translations";
+import { cn } from "@/lib/utils";
 
 export default function InvestmentStrategies() {
+  const { t } = useLanguage();
   useEffect(() => {
     if (window.location.hash === "#roi-section") {
       setTimeout(() => {
@@ -24,10 +27,9 @@ export default function InvestmentStrategies() {
         {/* Header */}
         <section className="bg-primary text-primary-foreground pt-32 pb-12">
           <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
-            <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Investment Strategies</h1>
+            <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">{t.investment.heroTitle}</h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
-              Flexible ownership models designed to match your financial goals and lifestyle.
-              Choose between active control, passive income or guaranteed returns.
+              {t.investment.heroSub}
             </p>
           </div>
         </section>
@@ -36,55 +38,35 @@ export default function InvestmentStrategies() {
         <section className="pb-24 pt-4 bg-[#5c6e4a] text-white">
           <div className="container mx-auto px-8 md:px-12 lg:px-20 text-center">
             <div className="grid md:grid-cols-3 gap-8 text-left mb-16">
-              {/* Option 1 */}
-              <div className="bg-white text-foreground p-8 rounded-sm shadow-md">
-                <h3 className="text-2xl font-bold mb-1">Self Management</h3>
-                <p className="text-sm text-muted-foreground mb-6">Maximum Control</p>
-                <div className="text-3xl font-bold text-primary mb-6">100% <span className="text-sm font-normal text-muted-foreground">Profit</span></div>
-                <p className="text-sm text-muted-foreground mb-8">
-                  You own the villa and manage it entirely. Ideal for those who want a holiday home they can also rent out privately.
-                </p>
-                <ul className="space-y-3 text-sm border-t pt-6">
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Full Usage Rights</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> You Control Pricing</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Set Your Own Booking Rules</li>
-                </ul>
-              </div>
-
-              {/* Option 2 */}
-              <div className="bg-[#c2a35d] text-white p-8 rounded-sm shadow-xl transform md:-translate-y-4">
-                <h3 className="text-2xl font-bold mb-1">Revenue Share</h3>
-                <p className="text-white/80 text-sm mb-6">Passive Income</p>
-                <div className="text-3xl font-bold mb-6">80/20 <span className="text-sm font-normal text-white/80">Split</span></div>
-                <p className="text-sm mb-8">
-                  We handle all marketing, guests and maintenance. You receive 80% of the rental profit. Completely hands-off.
-                </p>
-                <ul className="space-y-3 text-sm border-t border-white/20 pt-6">
-                  <li className="flex gap-2"><Check className="w-4 h-4" /> Professional Management</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4" /> Global Marketing</li>
-                  <li className="flex gap-2"><Check className="w-4 h-4" /> Enjoy your villa anytime — just block your dates in advance.</li>
-                </ul>
-              </div>
-
-              {/* Option 3 */}
-              <div className="bg-white text-foreground p-8 rounded-sm shadow-md relative">
-                <div className="absolute top-4 left-4">
-                  <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">Only 1 slot left</div>
+              {t.investment.strategies.map((strategy, idx) => (
+                <div key={idx} className={cn(
+                  "p-8 rounded-sm shadow-md flex flex-col relative",
+                  idx === 1 ? "bg-[#c2a35d] text-white transform md:-translate-y-4 shadow-xl" : "bg-white text-foreground"
+                )}>
+                  {idx === 2 && strategy.slotLeft && (
+                    <div className="absolute top-4 left-4">
+                      <div className="bg-red-600 text-white text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-wide">{strategy.slotLeft}</div>
+                    </div>
+                  )}
+                  <div className={cn(idx === 2 ? "mt-8" : "")}>
+                    <h3 className="text-2xl font-bold mb-1">{strategy.title}</h3>
+                    <p className={cn("text-sm mb-6", idx === 1 ? "text-white/80" : "text-muted-foreground")}>{strategy.tag}</p>
+                    <div className={cn("text-3xl font-bold mb-6", idx === 1 ? "" : "text-primary")}>
+                      {strategy.profit} <span className={cn("text-sm font-normal", idx === 1 ? "text-white/80" : "text-muted-foreground")}>{strategy.profitLabel}</span>
+                    </div>
+                    <p className={cn("text-sm mb-8", idx === 1 ? "" : "text-muted-foreground")}>
+                      {strategy.desc}
+                    </p>
+                    <ul className={cn("space-y-3 text-sm border-t pt-6", idx === 1 ? "border-white/20" : "")}>
+                      {strategy.points.map((point, i) => (
+                        <li key={i} className="flex gap-2">
+                          <Check className={cn("w-4 h-4", idx === 1 ? "" : "text-primary")} /> {point}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
-                <div className="mt-8">
-                  <h3 className="text-2xl font-bold mb-1">Guaranteed Return</h3>
-                  <p className="text-sm text-muted-foreground mb-6">Predictable cashflow</p>
-                  <div className="text-3xl font-bold text-primary mb-6">€20,000 <span className="text-sm font-normal text-muted-foreground">/ Year</span></div>
-                  <p className="text-sm text-muted-foreground mb-8">
-                    Fixed income guaranteed for the first 3 years, regardless of occupancy rates. We take all the risk.
-                  </p>
-                  <ul className="space-y-3 text-sm border-t pt-6">
-                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Fixed Bankable Income</li>
-                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> Routine maintenance included</li>
-                    <li className="flex gap-2"><Check className="w-4 h-4 text-primary" /> 3 Year Contract</li>
-                  </ul>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </section>
@@ -93,29 +75,29 @@ export default function InvestmentStrategies() {
         <section id="roi-section" className="py-24 bg-card">
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl mb-4 font-serif">ROI & Cashflow Scenarios</h2>
-              <p className="text-muted-foreground mb-4">Numbers you can verify. Conservative vs Upside scenarios.</p>
+              <h2 className="text-3xl md:text-4xl mb-4 font-serif">{t.investment.roiTitle}</h2>
+              <p className="text-muted-foreground mb-4">{t.investment.roiSub}</p>
               
               <div className="text-muted-foreground mb-12 mt-3 text-xs md:text-sm whitespace-normal md:whitespace-nowrap">
-                <span className="font-bold text-foreground/80 tracking-tight">NET YIELD (NOT GROSS ROI)</span>: <span className="text-primary italic font-bold">We show net yield—what you actually take home.</span>
+                <span className="font-bold text-foreground/80 tracking-tight">{t.investment.netYieldWarning.split(":")[0]}</span>: <span className="text-primary italic font-bold">{t.investment.netYieldWarning.split(":")[1]}</span>
               </div>
             </div>
 
             <Tabs defaultValue="revenue-share" className="max-w-4xl mx-auto mb-12">
               <div className="flex justify-center mb-12">
                 <TabsList className="grid w-full max-w-xl grid-cols-3">
-                  <TabsTrigger value="self-managed">Self-managed</TabsTrigger>
-                  <TabsTrigger value="revenue-share">Revenue share</TabsTrigger>
-                  <TabsTrigger value="guaranteed">Guaranteed</TabsTrigger>
+                  <TabsTrigger value="self-managed">{t.investment.tabs.self}</TabsTrigger>
+                  <TabsTrigger value="revenue-share">{t.investment.tabs.revenue}</TabsTrigger>
+                  <TabsTrigger value="guaranteed">{t.investment.tabs.guaranteed}</TabsTrigger>
                 </TabsList>
               </div>
 
               <TabsContent value="revenue-share" className="space-y-8">
                 <div className="grid md:grid-cols-3 gap-6">
                   {[
-                    { label: "Estimated Net Yield *", value: "13%", sub: "" },
-                    { label: "Annual Net Income", value: "€32k", sub: "" },
-                    { label: "Break-even", value: "7.5 Years", sub: "" },
+                    { label: t.investment.stats.yield, value: "13%", sub: "" },
+                    { label: t.investment.stats.income, value: "€32k", sub: "" },
+                    { label: t.investment.stats.breakeven, value: "7.5 Years", sub: "" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
@@ -129,9 +111,9 @@ export default function InvestmentStrategies() {
                 {/* Table */}
                 <div className="border border-border rounded-lg overflow-hidden bg-background shadow-sm">
                   <div className="grid grid-cols-3 bg-muted/50 p-4 text-xs font-bold uppercase tracking-wider text-muted-foreground border-b border-border">
-                    <div>Metric</div>
-                    <div className="text-right">Conservative</div>
-                    <div className="text-right">Upside</div>
+                    <div>{t.investment.table.metric}</div>
+                    <div className="text-right">{t.investment.table.conservative}</div>
+                    <div className="text-right">{t.investment.table.upside}</div>
                   </div>
                   {[
                     { label: "ADR gross", cons: "140 €", up: "180 €", highlight: false },
@@ -141,7 +123,7 @@ export default function InvestmentStrategies() {
                     { label: "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
                     { label: "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
                     { label: "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
-                    { label: "Estimated Net Yield", cons: "6,9%", up: "13,3%", highlight: false },
+                    { label: t.investment.stats.yield, cons: "6,9%", up: "13,3%", highlight: false },
                     { label: "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
                     <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""}`}>
@@ -156,9 +138,9 @@ export default function InvestmentStrategies() {
                <TabsContent value="guaranteed" className="space-y-8">
                 <div className="grid md:grid-cols-3 gap-6">
                   {[
-                    { label: "Estimated Net Yield *", value: "8.3%", sub: "" },
-                    { label: "Guaranteed annual income", value: "€20,000", sub: "fixed" },
-                    { label: "Contract Duration", value: "3 years", sub: "renewable" },
+                    { label: t.investment.stats.yield, value: "8.3%", sub: "" },
+                    { label: t.investment.stats.guaranteedIncome, value: "€20,000", sub: "fixed" },
+                    { label: t.investment.stats.duration, value: "3 years", sub: "renewable" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
@@ -170,24 +152,22 @@ export default function InvestmentStrategies() {
                 </div>
 
                 <div className="border border-border rounded-lg overflow-hidden bg-background p-8 text-center">
-                  <h3 className="text-2xl mb-6">Worry-Free Fixed Income</h3>
+                  <h3 className="text-2xl mb-6">{t.investment.worryFreeTitle}</h3>
                   <div className="grid md:grid-cols-2 gap-8 max-w-2xl mx-auto text-left">
                     <div>
-                      <h4 className="font-bold mb-4 text-green-600">Included (We Pay)</h4>
+                      <h4 className="font-bold mb-4 text-green-600">{t.investment.includedTitle}</h4>
                       <ul className="space-y-2 text-sm">
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> All Marketing & Booking Fees</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Daily Housekeeping & Staff</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Pool & Garden Maintenance</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Utilities (Water, Electricity, WiFi)</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> Minor Repairs & Maintenance</li>
+                        {t.investment.included.map((item, i) => (
+                          <li key={i} className="flex items-center gap-2"><Check className="w-4 h-4 text-green-600" /> {item}</li>
+                        ))}
                       </ul>
                     </div>
                     <div>
-                      <h4 className="font-bold mb-4 text-primary">Your Responsibilities</h4>
+                      <h4 className="font-bold mb-4 text-primary">{t.investment.responsibilitiesTitle}</h4>
                       <ul className="space-y-2 text-sm">
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Annual Property Tax (~€100)</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Building Insurance (~€250)</li>
-                        <li className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> Enjoying your passive income</li>
+                        {t.investment.responsibilities.map((item, i) => (
+                          <li key={i} className="flex items-center gap-2"><Check className="w-4 h-4 text-primary" /> {item}</li>
+                        ))}
                       </ul>
                     </div>
                   </div>
@@ -196,43 +176,33 @@ export default function InvestmentStrategies() {
 
               <TabsContent value="self-managed" className="space-y-8">
                 <div className="text-center py-12 bg-background border border-border rounded-lg">
-                  <h3 className="text-2xl md:text-3xl font-serif font-semibold mb-4 tracking-tight">Complete Financial Freedom</h3>
+                  <h3 className="text-2xl md:text-3xl font-serif font-semibold mb-4 tracking-tight">{t.investment.freedomTitle}</h3>
                   <p className="text-muted-foreground max-w-lg mx-auto mb-8">
-                    With the self-managed option, you keep 100% of the revenue. You are responsible for marketing, guest communication, and paying staff salaries directly.
+                    {t.investment.freedomDesc}
                   </p>
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto px-4">
-                    <div className="p-4 bg-muted/30 rounded-lg">
-                      <div className="text-2xl font-bold mb-1">100%</div>
-                      <div className="text-xs uppercase text-muted-foreground">Revenue</div>
-                    </div>
-                    <div className="p-4 bg-muted/30 rounded-lg">
-                      <div className="text-2xl font-bold mb-1">Flex</div>
-                      <div className="text-xs uppercase text-muted-foreground">Pricing</div>
-                    </div>
-                    <div className="p-4 bg-muted/30 rounded-lg">
-                      <div className="text-2xl font-bold mb-1">Full</div>
-                      <div className="text-xs uppercase text-muted-foreground">Control</div>
-                    </div>
-                    <div className="p-4 bg-muted/30 rounded-lg">
-                      <div className="text-2xl font-bold mb-1">DIY</div>
-                      <div className="text-xs uppercase text-muted-foreground">Marketing</div>
-                    </div>
+                    {t.investment.freedomPoints.map((point, i) => (
+                      <div key={i} className="p-4 bg-muted/30 rounded-lg">
+                        <div className="text-2xl font-bold mb-1">{i === 0 ? "100%" : i === 1 ? "Flex" : i === 2 ? "Full" : "DIY"}</div>
+                        <div className="text-xs uppercase text-muted-foreground">{point}</div>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </TabsContent>
 
               <div className="mt-8 p-6 rounded-lg border border-border/50 bg-blue-50/30 dark:bg-blue-950/20">
-                <h4 className="font-bold text-sm mb-4 text-primary">* What does "Estimated Net Yield" include?</h4>
+                <h4 className="font-bold text-sm mb-4 text-primary">{t.investment.yieldIncludeTitle}</h4>
                 <ul className="space-y-2 text-sm font-medium text-foreground ml-8">
-                  <li>✓ OTA fees (18%)</li>
-                  <li>✓ Operating costs</li>
-                  <li>✓ Management fee (20% of operating profit)</li>
+                  {t.investment.yieldInclude.map((item, i) => (
+                    <li key={i}>✓ {item}</li>
+                  ))}
                 </ul>
                 <p className="text-xs text-muted-foreground mt-6 italic">
-                  Operating costs include: utilities, housekeeping, pool & garden, minor repairs and guest support.
+                  {t.investment.operatingCostsDesc}
                 </p>
                 <p className="text-xs text-muted-foreground mt-4 italic">
-                  Total Return includes a conservative land appreciation assumption (11%).
+                  {t.investment.appreciationNote}
                 </p>
               </div>
             </Tabs>
@@ -243,91 +213,47 @@ export default function InvestmentStrategies() {
         <section className="py-24 bg-background">
           <div className="container mx-auto px-8 md:px-12 lg:px-20">
             <div className="text-center mb-16">
-              <h2 className="text-4xl mb-4 font-serif">Trust, Legal & Purchase Process</h2>
-              <p className="text-muted-foreground text-lg">Clear steps, transparent documentation and end-to-end support for international buyers.</p>
+              <h2 className="text-4xl mb-4 font-serif">{t.investment.trustTitle}</h2>
+              <p className="text-muted-foreground text-lg">{t.investment.trustSub}</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-12">
-              {/* Box 1 - Legal & Notary */}
-              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
-                <div className="mb-6 flex justify-center md:justify-start">
-                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
-                     <ShieldCheck className="w-7 h-7" />
+              {t.investment.trustCards.map((card, idx) => (
+                <div key={idx} className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
+                  <div className="mb-6 flex justify-center md:justify-start">
+                    <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
+                       {idx === 0 ? <ShieldCheck className="w-7 h-7" /> : idx === 1 ? <Calendar className="w-7 h-7" /> : <Check className="w-7 h-7" />}
+                    </div>
                   </div>
+                  <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">{card.title}</h3>
+                  <p className="text-muted-foreground text-sm mb-8 leading-relaxed">{card.desc}</p>
+                  
+                  {idx < 2 ? (
+                    <ul className="space-y-4 text-sm text-left mt-auto">
+                      {card.points.map((point, i) => (
+                        <li key={i} className="flex items-start gap-3">
+                          <span className="text-primary font-bold">{idx === 0 ? `0${i+1}` : "•"}</span>
+                          <span className="text-foreground/80">{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <ol className="space-y-4 text-sm list-none ml-0 text-left mt-auto">
+                      {card.points.map((point, i) => (
+                        <li key={i} className="flex gap-4">
+                          <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">{i+1}</span>
+                          <span className="text-foreground/80">{point}</span>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                  {card.note && (
+                    <p className="text-[10px] text-muted-foreground italic mt-6 pt-4 border-t border-border/50">
+                      {card.note}
+                    </p>
+                  )}
                 </div>
-                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Legal & Notary</h3>
-                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">We guide you through the full legal process with clear documentation and notary support.</p>
-                
-                <ul className="space-y-4 text-sm text-left mt-auto">
-                  <li className="flex items-start gap-3">
-                    <span className="text-primary font-bold">01</span>
-                    <span className="text-foreground/80">Freehold ownership</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                     <span className="text-primary font-bold">02</span>
-                    <span className="text-foreground/80">Certified notary support for contracts and official steps</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                     <span className="text-primary font-bold">03</span>
-                    <span className="text-foreground/80">Due diligence document package shared before signing</span>
-                  </li>
-                </ul>
-              </div>
-
-              {/* Box 2 - Build Timeline */}
-              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
-                <div className="mb-6 flex justify-center md:justify-start">
-                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
-                     <Calendar className="w-7 h-7" />
-                  </div>
-                </div>
-                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Build Timeline</h3>
-                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">Transparent milestones so you know what happens and when.</p>
-                
-                <ul className="space-y-4 text-sm text-left mt-auto">
-                  <li className="flex items-start gap-3">
-                     <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/80">Site preparation & Structural works</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                     <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/80">MEP & Interior finishes</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                     <span className="text-primary font-bold">•</span>
-                    <span className="text-foreground/80">Final inspection & Handover</span>
-                  </li>
-                </ul>
-                <p className="text-[10px] text-muted-foreground italic mt-6 pt-4 border-t border-border/50">
-                  Full milestones shared in the brochure.
-                </p>
-              </div>
-
-              {/* Box 3 - Step-by-Step Process */}
-              <div className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
-                <div className="mb-6 flex justify-center md:justify-start">
-                  <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
-                     <Check className="w-7 h-7" />
-                  </div>
-                </div>
-                <h3 className="text-2xl font-serif mb-4 text-foreground tracking-tight">Step-by-Step Process</h3>
-                <p className="text-muted-foreground text-sm mb-8 leading-relaxed">A simple, guided flow from brochure to handover.</p>
-                
-                <ol className="space-y-4 text-sm list-none ml-0 text-left mt-auto">
-                  <li className="flex gap-4">
-                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">1</span>
-                    <span className="text-foreground/80">Request brochure & model</span>
-                  </li>
-                  <li className="flex gap-4">
-                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">2</span>
-                    <span className="text-foreground/80">Private strategy call</span>
-                  </li>
-                  <li className="flex gap-4">
-                    <span className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center shadow-sm">3</span>
-                    <span className="text-foreground/80">Reserve & Handover</span>
-                  </li>
-                </ol>
-              </div>
+              ))}
             </div>
           </div>
         </section>

@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import Layout from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { Check, Landmark, Plane, ExternalLink, TrendingUp } from "lucide-react";
+import { useLanguage } from "@/lib/translations";
 import lombokHero from "@assets/1_(1)_1768552675750.avif";
 import mandalikaCircuit from "@assets/mandalika_circuit_new.jpg";
 import pinkBeach1 from "@assets/4_1767896449460.png";
@@ -35,6 +36,7 @@ import warungSunrise from "@assets/16_1768467310254.png";
 import diningExperience from "@assets/18_1768467310255.png";
 
 export default function WhyLombok() {
+  const { t } = useLanguage();
   return (
     <Layout>
       <div className="pb-12 bg-background min-h-screen">
@@ -56,19 +58,19 @@ export default function WhyLombok() {
               transition={{ duration: 0.8 }}
               className="max-w-4xl mx-auto space-y-8"
             >
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif mb-6 drop-shadow-2xl">Lombok is Rising</h1>
+              <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif mb-6 drop-shadow-2xl">{t.whyLombok.heroTitle}</h1>
               <p className="text-xl md:text-2xl font-light tracking-wide leading-relaxed text-white/90 max-w-3xl mx-auto">
-                A rare blend of natural beauty and government-backed tourism infrastructure. Built for long-term demand.
+                {t.whyLombok.heroSub}
               </p>
               <p className="text-sm text-white/70 italic">
-                One of Indonesia's Five Super Priority Tourism Destinations (Mandalika, South Lombok).
+                {t.whyLombok.priorityDestination}
                 <a 
                   href="https://setkab.go.id/en/govt-to-follow-through-plan-for-five-super-priority-tourist-destination-despite-budget-saving-measures/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 ml-1 underline underline-offset-2 hover:text-white transition-colors"
                 >
-                  Source <ExternalLink className="w-3 h-3" />
+                  {t.whyLombok.source} <ExternalLink className="w-3 h-3" />
                 </a>
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
@@ -77,13 +79,13 @@ export default function WhyLombok() {
                   className="border-white/50 text-white hover:bg-white hover:text-primary transition-all rounded-none px-6 py-5"
                   onClick={() => window.location.href = "/investment#roi-section"}
                 >
-                  View Investment Model
+                  {t.whyLombok.viewModel}
                 </Button>
                 <Button 
                   className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-none px-6 py-5"
                   onClick={() => document.getElementById("cta-section")?.scrollIntoView({ behavior: "smooth" })}
                 >
-                  Request Brochure
+                  {t.whyLombok.requestBrochure}
                 </Button>
               </div>
             </motion.div>
@@ -100,13 +102,13 @@ export default function WhyLombok() {
               </div>
               <div className="max-w-4xl mx-auto text-center space-y-8">
                 <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">
-                  "The 'Bali of 20 years ago'—but with infrastructure from day one."
+                  {t.whyLombok.baliComparison}
                 </h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lombok combines untouched coastline, world-class surf and a fast-growing tourism ecosystem supported by national-level destination development.
+                  {t.whyLombok.baliDesc1}
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  The difference: Lombok’s growth is being accelerated by planned destination development and infrastructure upgrades, rather than purely organic demand.
+                  {t.whyLombok.baliDesc2}
                 </p>
               </div>
               <div className="hidden lg:block aspect-square rounded-sm overflow-hidden shadow-lg bg-muted/5">
@@ -119,22 +121,16 @@ export default function WhyLombok() {
           <section className="py-16 border-t border-border">
             <div className="max-w-4xl mx-auto">
               <p className="text-lg text-muted-foreground leading-relaxed mb-8 text-center">
-                Government-backed destination development means lower friction for travelers and stronger long-term demand for quality stays.
+                {t.whyLombok.mattersDesc}
               </p>
-              <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">Why this matters to investors:</h3>
+              <h3 className="text-xl md:text-2xl font-serif mb-6 text-center text-foreground font-medium tracking-wide">{t.whyLombok.mattersTitle}</h3>
               <div className="grid md:grid-cols-3 gap-8">
-                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Better access</h4>
-                  <p className="text-sm text-muted-foreground leading-relaxed">Improved connectivity and infrastructure typically reduce travel friction and support higher occupancy.</p>
-                </div>
-                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Destination visibility</h4>
-                  <p className="text-sm text-muted-foreground leading-relaxed">Recurring international events and national promotion increase awareness and demand.</p>
-                </div>
-                <div className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
-                  <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">Long-term positioning</h4>
-                  <p className="text-sm text-muted-foreground leading-relaxed">Priority destinations tend to receive sustained attention on planning, services and visitor experience.</p>
-                </div>
+                {t.whyLombok.mattersCards.map((card, i) => (
+                  <div key={i} className="text-center p-8 bg-white rounded-lg border border-border/40 shadow-sm hover:shadow-md transition-shadow duration-300 flex flex-col items-center">
+                    <h4 className="text-xl font-serif font-bold mb-3 text-primary tracking-wide">{card.title}</h4>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{card.desc}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </section>
@@ -143,34 +139,24 @@ export default function WhyLombok() {
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
               <div className="space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">Massive Institutional Support</h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">{t.whyLombok.institutionalTitle}</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Lombok's Mandalika area is being developed as a strategic tourism destination, supported by large-scale infrastructure and international events that bring global visibility and recurring visitor demand.
+                  {t.whyLombok.institutionalDesc}
                 </p>
                 <p className="text-base text-muted-foreground leading-relaxed border-l-2 border-primary/30 pl-4 italic">
-                  Mandalika is developed as part of Indonesia's national tourism push, commonly known as the "10 New Balis" initiative and is also one of the country's Five Super Priority Destinations.
+                  {t.whyLombok.institutionalQuote}
                 </p>
                 <ul className="space-y-4">
-                  <li className="flex items-start gap-4">
-                    <Landmark className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Mandalika SEZ destination development (ITDC)</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>International motorsport events (MotoGP) driving visibility</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>MotoGP Mandalika 2024 attracted ~120,000 spectators (reported)</span>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <span>Long-term tourism positioning beyond Bali</span>
-                  </li>
+                  {t.whyLombok.institutionalPoints.map((point, i) => (
+                    <li key={i} className="flex items-start gap-4">
+                      {i === 0 ? <Landmark className="w-5 h-5 text-primary mt-1 flex-shrink-0" /> : <Check className="w-5 h-5 text-primary mt-1 flex-shrink-0" />}
+                      <span>{point}</span>
+                    </li>
+                  ))}
                 </ul>
 
                 <div className="pt-4 text-xs text-muted-foreground border-t border-border/50">
-                  <span className="font-medium">Sources: </span>
+                  <span className="font-medium">{t.whyLombok.source}s: </span>
                   <a href="https://setkab.go.id/en/govt-to-follow-through-plan-for-five-super-priority-tourist-destination-despite-budget-saving-measures/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                     Government of Indonesia (Setkab) <ExternalLink className="w-3 h-3 inline" />
                   </a>
@@ -200,24 +186,24 @@ export default function WhyLombok() {
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <Plane className="w-6 h-6 text-primary" />
-                  <h3 className="text-xl font-bold text-foreground">Easier to Reach Than Ever</h3>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.connectivityTitle}</h3>
                 </div>
                 <p className="text-muted-foreground">
-                  Lombok Airport served 2.36M+ passengers in 2024, with infrastructure ready for international operations.
+                  {t.whyLombok.connectivityDesc}
                 </p>
                 <div className="text-xs text-muted-foreground">
                   <a href="https://en.tempo.co/read/1960796/lombok-airport-serves-over-2-3mn-passengers-throughout-2024" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                    Source: Tempo <ExternalLink className="w-3 h-3 inline" />
+                    {t.whyLombok.source}: Tempo <ExternalLink className="w-3 h-3 inline" />
                   </a>
                 </div>
               </div>
               <div className="space-y-4">
                 <div className="flex items-center gap-3">
                   <Check className="w-6 h-6 text-primary" />
-                  <h3 className="text-xl font-bold text-foreground">Tourism Trending Upward</h3>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.trendingTitle}</h3>
                 </div>
                 <p className="text-muted-foreground">
-                  Official statistics track foreign visitor arrivals through Lombok’s main gateway, providing transparent month-by-month signals of growing demand.
+                  {t.whyLombok.trendingDesc}
                 </p>
               </div>
             </div>
@@ -226,8 +212,8 @@ export default function WhyLombok() {
           {/* Section: What to Visit */}
           <section className="py-24 border-t border-border">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4 italic">What to Visit</h2>
-              <p className="text-lg text-muted-foreground">A destination with depth—not just beach.</p>
+              <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium mb-4 italic">{t.whyLombok.visitTitle}</h2>
+              <p className="text-lg text-muted-foreground">{t.whyLombok.visitSub}</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -237,8 +223,8 @@ export default function WhyLombok() {
                   <img src={rinjani} alt="Mount Rinjani" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Mount Rinjani</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Lombok’s iconic crater lake and mountain ridge views.</p>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.rinjani.title}</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.rinjani.desc}</p>
                 </div>
               </div>
 
@@ -247,8 +233,8 @@ export default function WhyLombok() {
                   <img src={paragliding} alt="Adventure & Sports" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Adventure & Sports</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Open coastal views and outdoor activities, from paragliding to beach rides.</p>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.adventure.title}</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.adventure.desc}</p>
                 </div>
               </div>
 
@@ -259,8 +245,8 @@ export default function WhyLombok() {
                     <img src={underwater1} alt="Snorkeling & Diving" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-xl font-bold text-foreground">Snorkeling & Diving</h3>
-                    <p className="text-sm text-muted-foreground line-clamp-2">Clear-water snorkeling with vibrant reefs and tropical marine life.</p>
+                    <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.snorkeling.title}</h3>
+                    <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.snorkeling.desc}</p>
                   </div>
                 </div>
 
@@ -269,8 +255,8 @@ export default function WhyLombok() {
                     <img src={pinkBeach1} alt="Pink Beach" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-xl font-bold text-foreground">Pink Beach</h3>
-                    <p className="text-sm text-muted-foreground line-clamp-2">A rare shoreline with soft pink tones and clear, shallow water.</p>
+                    <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.pinkBeach.title}</h3>
+                    <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.pinkBeach.desc}</p>
                   </div>
                 </div>
               </div>
@@ -281,8 +267,8 @@ export default function WhyLombok() {
                   <img src={riceFields} alt="Tetebatu Rice Fields" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Tetebatu Rice Fields</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Green terraces and quiet countryside in the island’s interior.</p>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.riceFields.title}</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.riceFields.desc}</p>
                 </div>
               </div>
 
@@ -291,8 +277,8 @@ export default function WhyLombok() {
                   <img src={waterfalls} alt="Waterfalls" className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="space-y-1">
-                  <h3 className="text-xl font-bold text-foreground">Waterfalls</h3>
-                  <p className="text-sm text-muted-foreground line-clamp-2">Jungle trails leading to tall waterfalls and cool natural pools.</p>
+                  <h3 className="text-xl font-bold text-foreground">{t.whyLombok.spots.waterfalls.title}</h3>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{t.whyLombok.spots.waterfalls.desc}</p>
                 </div>
               </div>
             </div>
@@ -302,23 +288,17 @@ export default function WhyLombok() {
           <section className="py-24 border-t border-border">
             <div className="grid lg:grid-cols-5 gap-16 items-center">
               <div className="lg:col-span-2 space-y-8">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">World-Class Surf Breaks</h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium">{t.whyLombok.surfTitle}</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  South Lombok is home to some of Asia's best surf spots. From beginner-friendly beach breaks to challenging reef breaks, Lombok attracts surfers from around the world year-round.
+                  {t.whyLombok.surfDesc}
                 </p>
                 <ul className="space-y-3 text-muted-foreground">
-                  <li className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Desert Point — one of the world’s longest left-handers</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Gerupuk Bay — five breaks for all skill levels</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
-                    <span>Are Guling Bay — known for relaxed beach days and seasonal surf</span>
-                  </li>
+                  {t.whyLombok.surfPoints.map((point, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <Check className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div className="lg:col-span-3 grid grid-cols-2 gap-4">
@@ -337,9 +317,11 @@ export default function WhyLombok() {
             <div className="space-y-16">
               {/* Single Centered Title */}
               <div className="text-center max-w-3xl mx-auto space-y-6">
-                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium tracking-tight">Authentic Island Life, <span className="text-primary italic">Easy Modern Comfort</span></h2>
+                <h2 className="text-3xl md:text-4xl font-serif leading-tight text-foreground font-medium tracking-tight">
+                  {t.whyLombok.authenticTitle} <span className="text-primary italic">{t.whyLombok.authenticHighlight}</span>
+                </h2>
                 <div className="space-y-4 text-lg text-muted-foreground leading-relaxed">
-                  <p className="max-w-2xl mx-auto">Lombok feels real, yet it’s easy for international travelers. Traditional Sasak culture and daily island life are still visible and lived. Nothing feels staged. At the same time, guests find everything for an effortless stay: quality dining, modern services and a smooth tourism ecosystem.</p>
+                  <p className="max-w-2xl mx-auto">{t.whyLombok.authenticDesc}</p>
                 </div>
               </div>
 
