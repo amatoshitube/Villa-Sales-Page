@@ -263,7 +263,7 @@ export const translations = {
     home: {
       heroTitle: "Investieren Sie in luxuriöse Villen mit Meerblick auf Lombok",
       heroSub: "Freistehende Villen | Privater Pool | Meerblick",
-      requestBrochure: "Vollständige Broschüre & ROI-Details anfordern",
+      requestBrochure: "Investment Deck anfordern",
       villasTitle: "Moderne tropische Villen – konzipiert für langfristigen Wert",
       villasDesc: "Luxuriöse tropische Villen – konzipiert für Privatsphäre, Langlebigkeit und eine starke Vermietbarkeit.",
       keyFeatures: "Ausstattungsmerkmale:",
@@ -309,15 +309,15 @@ export const translations = {
       strategiesDesc: "Flexible Eigentumsmodelle, abgestimmt auf Ihre finanziellen Ziele und Ihren Lifestyle. Wählen Sie zwischen aktiver Kontrolle, passivem Einkommen oder garantierten Auszahlungen.",
       roiSnapshot: "ROI Überblick",
       upsideScenario: "(Optimistisches Szenario)",
-      seeFullModel: "ROI-Modell ansehen",
-      remainingVillas: "Nur ancora 2 ville disponibili",
+      seeFullModel: "Investment Deck anfordern",
+      remainingVillas: "Nur noch 2 Villen verfügbar",
       formTitle: "Investment Deck anfordern",
       formSub: "Erhalten Sie das vollständige Investment Deck, detaillierte ROI-Szenarien und Grundrisse per E-Mail oder WhatsApp.",
       formName: "Vollständiger Name",
       formEmail: "E-Mail-Adresse",
       formPhone: "Telefonnummer",
       formWhatsApp: "Bevorzugte Kontaktmethode",
-      formSubmit: "Senden Sie mir das Investment Deck",
+      formSubmit: "Investment Deck anfordern",
       formSuccess: "Broschüre angefordert",
       formSuccessDesc: "Wir senden Ihnen das Investment Deck in Kürze per E-Mail zu."
     },
@@ -385,15 +385,15 @@ export const translations = {
           points: ["Volle Nutzungsrechte", "Preise selbst festlegen", "Eigene Buchungsregeln"]
         },
         {
-          title: "Revenue Share",
+          title: "Gewinnbeteiligung",
           tag: "Passives Einkommen",
           profit: "80/20",
           profitLabel: "Split",
-          desc: "Wir übernehmen Marketing, Gästebetreuung und Instandhaltung. Sie erhalten 80% des Vermietungsgewinns. Komplett hands-off.",
+          desc: "Wir übernehmen Marketing, Gästebetreuung und Instandhaltung. Sie erhalten 80% des Vermietungsgewinns. Vollständig ohne operativen Aufwand.",
           points: ["Professionelles Management", "Globales Marketing", "Eigennutzung jederzeit möglich"]
         },
         {
-          title: "Garantierte Rendite",
+          title: "Garantierte Auszahlung",
           tag: "Planbarer Cashflow",
           profit: "20.000 €",
           profitLabel: "/ Jahr",
@@ -407,13 +407,13 @@ export const translations = {
       netYieldWarning: "NET YIELD (NOT GROSS ROI): Wir zeigen die Nettorendite – das, was Ihnen tatsächlich bleibt.",
       tabs: {
         self: "Eigenverwaltet",
-        revenue: "Revenue Share",
+        revenue: "Gewinnbeteiligung",
         guaranteed: "Garantiert"
       },
       stats: {
         yield: "Geschätzte Nettorendite *",
         income: "Jährliches Nettoeinkommen",
-        breakeven: "Break-even",
+        breakeven: "Amortisationszeit",
         guaranteedIncome: "Garantiertes Jahreseinkommen",
         duration: "Vertragslaufzeit"
       },
