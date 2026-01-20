@@ -403,20 +403,20 @@ export default function Home() {
                 </div>
                 
                 <div className="flex flex-wrap justify-center gap-8 md:gap-12">
-                  <div className="text-center md:text-left group">
-                    <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.yield}</div>
-                    <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">13%</div>
-                  </div>
-                  <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
-                  <div className="text-center md:text-left group">
-                    <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.income}</div>
-                    <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">€32k</div>
-                  </div>
-                  <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
-                  <div className="text-center md:text-left group">
-                    <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.breakeven}</div>
-                    <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7.5 <span className="text-lg">Yrs</span></div>
-                  </div>
+                <div className="text-center group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.yield}</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">13%</div>
+                </div>
+                <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
+                <div className="text-center group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.income}</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">€32k</div>
+                </div>
+                <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
+                <div className="text-center group">
+                  <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.breakeven}</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7.5 <span className="text-lg">Yrs</span></div>
+                </div>
                 </div>
               </div>
 
