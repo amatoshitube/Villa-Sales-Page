@@ -495,7 +495,7 @@ export const translations = {
       disclaimer: "Investieren Sie verantwortungsvoll. Die Wertentwicklung in der Vergangenheit ist kein verlässlicher Indikator für zukünftige Ergebnisse.",
       privacy: "Datenschutzerklärung",
       terms: "Nutzungsbedingungen",
-      contact: "Contact",
+      contact: "Kontakt",
     }
   }
 };
