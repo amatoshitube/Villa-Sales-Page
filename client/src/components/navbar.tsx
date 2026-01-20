@@ -3,11 +3,13 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { useLanguage, type Language } from "@/lib/translations";
 
 export default function Navbar() {
   const [location] = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { lang, setLang, t } = useLanguage();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -18,9 +20,9 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Available Villas", href: "/villas" },
-    { name: "Investment", href: "/investment" },
-    { name: "Why Lombok", href: "/why-lombok" },
+    { name: t.nav.availableVillas, href: "/villas" },
+    { name: t.nav.investment, href: "/investment" },
+    { name: t.nav.whyLombok, href: "/why-lombok" },
   ];
 
   const isDarkBg = location === "/" || location === "/why-lombok" || location === "/investment";
@@ -54,13 +56,32 @@ export default function Navbar() {
               </a>
             </Link>
           ))}
+
+          {/* Language Selector */}
+          <div className="flex items-center gap-1 border-l border-white/20 pl-6 ml-2">
+            {(['EN', 'IT'] as Language[]).map((l) => (
+              <button
+                key={l}
+                onClick={() => setLang(l)}
+                className={cn(
+                  "text-[10px] font-bold w-6 h-6 rounded-full transition-all border",
+                  lang === l 
+                    ? "bg-primary border-primary text-white" 
+                    : (scrolled || !isDarkBg ? "border-border text-muted-foreground hover:bg-muted" : "border-white/30 text-white/70 hover:bg-white/10")
+                )}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+
           <Button 
             variant="outline" 
             className={cn(
               "transition-colors text-xs px-4 h-9",
               (scrolled || !isDarkBg)
                 ? "border-primary text-primary hover:bg-primary hover:text-white" 
-                : "border-white text-white hover:bg-white hover:text-primary bg-transparent shadow-[0_0_15px_rgba(0,0,0,0.2)]"
+                : "border-white text-white hover:bg-white hover:text-primary bg-transparent shadow-[0_0_15_rgba(0,0,0,0.2)]"
             )}
           >
             Schedule a Private Call
@@ -68,16 +89,27 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Menu Toggle */}
-        <button 
-          className="md:hidden p-2"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? (
-            <X className="w-6 h-6 text-primary" />
-          ) : (
-            <Menu className={cn("w-6 h-6 shadow-sm", (scrolled || !isDarkBg) ? "text-foreground" : "text-white")} />
-          )}
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <button
+            onClick={() => setLang(lang === 'EN' ? 'IT' : 'EN')}
+            className={cn(
+              "text-[10px] font-bold w-7 h-7 rounded-full border flex items-center justify-center",
+              (scrolled || !isDarkBg) ? "border-primary text-primary" : "border-white text-white"
+            )}
+          >
+            {lang}
+          </button>
+          <button 
+            className="p-2"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? (
+              <X className="w-6 h-6 text-primary" />
+            ) : (
+              <Menu className={cn("w-6 h-6 shadow-sm", (scrolled || !isDarkBg) ? "text-foreground" : "text-white")} />
+            )}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Nav */}
