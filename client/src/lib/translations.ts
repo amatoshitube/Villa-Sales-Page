@@ -244,40 +244,40 @@ export const translations = {
       keyFeatures: "Ausstattungsmerkmale:",
       amenities: "Annehmlichkeiten vor Ort:",
       featuresList: [
-        "2-Schlafzimmer-Villen mit eigenem Bad",
+        "2-Schlafzimmer-Villen mit Bad en suite",
         "Privater Infinity-Pool",
-        "Offener Wohnbereich & moderne Küche",
-        "Maximale Privatsphäre (freistehende Villen)",
-        "Hochwertige Naturmaterialien",
-        "Konzipiert für effizientes Management und erstklassiges Gästeerlebnis"
+        "Offener Wohnbereich & Küche nach westlichem Standard",
+        "Konzept für maximale Privatsphäre (freistehende Villen)",
+        "Hochwertige natürliche Materialien",
+        "Konzipiert für effizientes Management und ein hervorragendes Gästeerlebnis"
       ],
       amenitiesList: [
-        "Café & Lounge mit Meerblick (hochwertiges Frühstück und Lunch)",
-        "Privater Parkplatz für jede Villa"
+        "Café & Lounge mit Meerblick (hochwertiges Frühstück und leichte Lunchgerichte)",
+        "Privater Stellplatz für jede Villa"
       ],
       price: "Preis",
-      livingArea: "Wohnfläche",
+      livingArea: "Wohnbereich",
       deck: "Terrasse",
       floorPlan: "Grundriss",
       viewZoom: "Ansehen / Zoom",
-      paymentScheduleNote: "Zahlungsplan und Vertragsbedingungen in der Broschüre verfügbar.",
+      paymentScheduleNote: "Zahlungsplan und Vertragsbedingungen sind im Investment Deck enthalten.",
       investmentTitle: "Warum dieses Investment einzigartig ist",
       uniqueFeatures: [
         {
           title: "Hohe Wertsteigerung",
-          desc: "Frühzeitiger Einstieg in den boomenden Lombok-Markt mit einer prognostizierten Bodenwertsteigerung von 15–20% pro Jahr."
+          desc: "Früher Einstieg in einen stark wachsenden Markt auf Lombok, mit einer prognostizierten Steigerung der Grundstückswerte von 15–20% pro Jahr."
         },
         {
           title: "Flexible Eigentums- & Managementoptionen",
-          desc: "Eigenverwaltung, Revenue Share oder garantierte Rendite – Sie wählen den Grad Ihrer Beteiligung."
+          desc: "Selbstverwaltung, Gewinnbeteiligung oder garantierte Auszahlungen – Sie entscheiden über Ihren Grad der Einbindung."
         },
         {
-          title: "Rechtliche & notarielle Unterstützung",
-          desc: "Alle rechtlichen und bürokratischen Schritte werden von einem zertifizierten indonesischen Notar abgewickelt, sodass Sie weltweit sicher investieren können."
+          title: "Rechtliche & notarielle Begleitung",
+          desc: "Alle rechtlichen und bürokratischen Schritte werden von einem zertifizierten indonesischen Notar begleitet, sodass Sie von überall auf der Welt sicher investieren können."
         },
         {
-          title: "Begrenzte Verfügbarkeit & Tourismuswachstum",
-          desc: ["Begrenzte Chance: Nur noch 2 Villen mit Meerblick verfügbar.", "Die Besucherzahlen steigen stark an dank der neuen MotoGP-Rennstrecke und der Flughafenerweiterung."]
+          title: "Begrenzte Verfügbarkeit & Wachstum des Tourismus",
+          desc: ["Begrenzte Gelegenheit: Nur noch 2 Villen mit Meerblick verfügbar.", "Die Besucherzahlen steigen deutlich – mit dem neuen MotoGP-Circuit und der Erweiterung des internationalen Flughafens."]
         }
       ],
       strategiesTitle: "Investmentstrategien",
@@ -286,15 +286,15 @@ export const translations = {
       upsideScenario: "(Optimistisches Szenario)",
       seeFullModel: "Vollständiges ROI-Modell & Annahmen ansehen",
       remainingVillas: "Nur noch 2 Villen verfügbar",
-      formTitle: "Investment-Deck anfordern",
-      formSub: "Erhalten Sie die vollständige Broschüre, detaillierte ROI-Szenarien und Grundrisse per E-Mail oder WhatsApp.",
+      formTitle: "Investment Deck anfordern",
+      formSub: "Erhalten Sie das vollständige Investment Deck, detaillierte ROI-Szenarien und Grundrisse per E-Mail oder WhatsApp.",
       formName: "Vollständiger Name",
       formEmail: "E-Mail-Adresse",
       formPhone: "Telefonnummer",
       formWhatsApp: "Bevorzugte Kontaktmethode",
-      formSubmit: "Investment-Deck anfordern",
+      formSubmit: "Senden Sie mir das Investment Deck",
       formSuccess: "Broschüre angefordert",
-      formSuccessDesc: "Wir senden Ihnen das Investment-Deck in Kürze per E-Mail zu."
+      formSuccessDesc: "Wir senden Ihnen das Investment Deck in Kürze per E-Mail zu."
     },
     whyLombok: {
       heroTitle: "Lombok ist im Aufstieg",
@@ -310,7 +310,7 @@ export const translations = {
       mattersTitle: "Warum das für Investoren wichtig ist:",
       mattersCards: [
         { title: "Besserer Zugang", desc: "Verbesserte Konnektivität und Infrastruktur reduzieren die Reisehürden und unterstützen eine höhere Auslastung." },
-        { title: "Sichtbarkeit der Destination", desc: "Wiederkehrende internationale Events und nationale Promotion steigern Bekanntheit und Nachfrage." },
+        { title: "Sichtbarkeit der Destination", desc: "Wiederkehrende internationale Events and nationale Promotion steigern Bekanntheit und Nachfrage." },
         { title: "Langfristige Positionierung", desc: "Priorisierte Ziele erhalten dauerhafte Aufmerksamkeit bei Planung, Services und Gästeerlebnis." }
       ],
       institutionalTitle: "Massive institutionelle Unterstützung",
@@ -356,7 +356,7 @@ export const translations = {
           tag: "Maximale Kontrolle",
           profit: "100%",
           profitLabel: "Gewinn",
-          desc: "Sie besitzen die Villa und verwalten sie komplett selbst. Ideal als Ferienhaus mit privater Vermietung.",
+          desc: "Sie besitzen die Villa und verwalten sie vollständig selbst. Ideal für alle, die eine Ferienimmobilie möchten und sie bei Bedarf auch privat vermieten wollen.",
           points: ["Volle Nutzungsrechte", "Preise selbst festlegen", "Eigene Buchungsregeln"]
         },
         {
@@ -364,7 +364,7 @@ export const translations = {
           tag: "Passives Einkommen",
           profit: "80/20",
           profitLabel: "Split",
-          desc: "Wir übernehmen Marketing, Gäste und Wartung. Sie erhalten 80% des Mietgewinns. Komplett stressfrei.",
+          desc: "Wir übernehmen Marketing, Gästebetreuung und Instandhaltung. Sie erhalten 80% des Vermietungsgewinns. Komplett hands-off.",
           points: ["Professionelles Management", "Globales Marketing", "Eigennutzung jederzeit möglich"]
         },
         {
@@ -372,7 +372,7 @@ export const translations = {
           tag: "Planbarer Cashflow",
           profit: "20.000 €",
           profitLabel: "/ Jahr",
-          desc: "Garantiertes Einkommen für die ersten 3 Jahre, unabhängig von der Auslastung. Wir tragen das Risiko.",
+          desc: "Feste Auszahlung für die ersten 3 Jahre garantiert – unabhängig von der Auslastung. Wir tragen das gesamte Risiko.",
           points: ["Festes, bankfähiges Einkommen", "Wartung inklusive", "3-Jahres-Vertrag"],
           slotLeft: "Nur noch 1 Platz frei"
         }
@@ -436,7 +436,7 @@ export const translations = {
         {
           title: "Schritt-für-Schritt",
           desc: "Ein einfacher, geführter Ablauf von der Broschüre bis zur Übergabe.",
-          points: ["Broschüre & Modell anfordern", "Privates Beratungsgespräch", "Reservierung & Übergabe"]
+          points: ["Investment Deck & Modell anfordern", "Privates Beratungsgespräch", "Reservierung & Übergabe"]
         }
       ]
     },
