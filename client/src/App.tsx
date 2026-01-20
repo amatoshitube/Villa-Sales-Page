@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import AvailableVillas from "@/pages/available-villas";
 import InvestmentStrategies from "@/pages/investment-strategies";
 import WhyLombok from "@/pages/why-lombok";
+import { LanguageProvider } from "@/lib/translations";
 
 function Router() {
   return (
@@ -24,10 +25,12 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Router />
-      </TooltipProvider>
+      <LanguageProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Router />
+        </TooltipProvider>
+      </LanguageProvider>
     </QueryClientProvider>
   );
 }

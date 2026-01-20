@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, createContext, useContext, ReactNode } from 'react';
 
 export type Language = 'EN' | 'DE';
 
@@ -500,16 +500,43 @@ export const translations = {
   }
 };
 
-export function useLanguage() {
+type LanguageContextType = {
+  lang: Language;
+  setLang: (lang: Language) => void;
+  t: typeof translations['EN'];
+};
+
+const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+
+export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Language>(() => {
-    return (localStorage.getItem('language') as Language) || 'EN';
+    if (typeof window !== 'undefined') {
+      return (localStorage.getItem('language') as Language) || 'EN';
+    }
+    return 'EN';
   });
 
   useEffect(() => {
     localStorage.setItem('language', lang);
   }, [lang]);
 
-  const t = translations[lang];
+  const value = {
+    lang,
+    setLang,
+    t: translations[lang],
+  };
 
-  return { lang, setLang, t };
+  return (
+    <LanguageContext.Provider value={value}>
+      {children}
+    </LanguageContext.Provider>
+  );
+}
+
+export function useLanguage() {
+  const context = useContext(LanguageContext);
+  if (context === undefined) {
+    throw new Error('useLanguage must be used within a LanguageProvider');
+  }
+  return context;
 }
