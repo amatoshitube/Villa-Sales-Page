@@ -605,7 +605,7 @@ export const translations = {
       ]
     },
     whyLombok: {
-      heroTitle: "Pourquoi Lombok",
+      heroTitle: "Pourquoi Lombok?",
       heroSub: "Au-delà de Bali: la nouvelle frontière du tourisme de luxe et de l'immobilier à haut rendement en Indonésie.",
       priorityDestination: "Le “Bali d’il y a 20 ans”, avec des infrastructures dès le premier jour.",
       source: "Source",
