@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { useLanguage } from "@/lib/translations";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   return (
     <div className="min-h-screen bg-background font-sans text-foreground flex flex-col">
       <Navbar />

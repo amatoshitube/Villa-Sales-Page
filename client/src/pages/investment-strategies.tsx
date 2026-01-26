@@ -122,7 +122,7 @@ export default function InvestmentStrategies() {
                     { label: lang === 'DE' ? "Netto-Umsatz nach OTA" : lang === 'FR' ? "Revenu net après OTA" : "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
                     { label: lang === 'DE' ? "Betriebskosten" : lang === 'FR' ? "Coûts d'exploitation" : "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
                     { label: lang === 'DE' ? "Managementgebühr" : lang === 'FR' ? "Frais de gestion" : "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
-                    { label: lang === 'DE' ? "Nettoertrag" : lang === 'FR' ? "Rendement Net" : "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
+                    { label: lang === 'DE' ? "Nettoertrag" : lang === 'FR' ? "100% du bénéfice" : "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
                     { label: t.investment.stats.yield, cons: "6,9%", up: "13,3%", highlight: false },
                     { label: lang === 'DE' ? "Gesamtrendite" : lang === 'FR' ? "Rendement total" : "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (

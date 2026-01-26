@@ -511,8 +511,8 @@ export const translations = {
     },
     // Home
     home: {
-      heroTitle: "Investissez dans des Villas de Luxe avec Vue Mer à Lombok",
-      heroSub: "Villas indépendantes | Piscine privée | Vue mer",
+      heroTitle: "Investissez dans des villas de luxe avec vue sur la mer à Lombok",
+      heroSub: "Villas indépendantes | Piscine privée | Vue sur la mer",
       requestBrochure: "Demander l'Investment Deck",
       villasTitle: "Villas tropicales modernes — conçues pour une valeur à long terme",
       villasDesc: "Villas tropicales de luxe conçues pour l'intimité, la durabilité et un fort attrait locatif.",
@@ -527,7 +527,7 @@ export const translations = {
         "Conçues pour une gestion efficace et une excellente expérience client"
       ],
       amenitiesList: [
-        "Café & lounge avec vue mer (petits-déjeuners de qualité et déjeuners légers)",
+        "Café & lounge avec vue sur la mer (petits-déjeuners de qualité et déjeuners légers)",
         "Parking privé pour chaque villa"
       ],
       price: "Prix",
@@ -535,7 +535,7 @@ export const translations = {
       deck: "Terrasse",
       floorPlan: "Plan",
       viewZoom: "Voir / Zoomer",
-      paymentScheduleNote: "Échéancier de paiement et conditions contractuelles disponibles dans l’Investment Deck.",
+      paymentScheduleNote: "Échéancier de paiement et conditions contractuelles disponibles nell'Investment Deck.",
       investmentTitle: "Pourquoi cet investissement est unique",
       uniqueFeatures: [
         {
@@ -552,7 +552,7 @@ export const translations = {
         },
         {
           title: "Disponibilité limitée & croissance touristique",
-          desc: ["Opportunité limitée : plus que 2 villas avec vue mer disponibles.", "Le nombre de visiteurs progresse fortement grâce au nouveau circuit MotoGP et à l’extension de l’aéroport international."]
+          desc: ["Opportunité limitée : plus que 2 villas avec vue sur la mer disponibles.", "Le nombre de visiteurs progresse fortement grâce au nouveau circuit MotoGP et à l’extension de l’aéroport international."]
         }
       ],
       strategiesTitle: "Stratégies d'Investissement",
@@ -560,9 +560,9 @@ export const translations = {
       roiSnapshot: "Aperçu du ROI",
       upsideScenario: "(Scénario Optimiste)",
       seeFullModel: "Demander l'Investment Deck",
-      remainingVillas: "Plus que 2 villas disponibles",
+      remainingVillas: "IL RESTE 2 VILLAS",
       formTitle: "Demander l’Investment Deck",
-      formSub: "Recevez la brochure complète, des scénarios de ROI détaillés et les plans par e‑mail ou WhatsApp.",
+      formSub: "Recevez la brochure complète, des scénarios de ROI détaillés et les plans par e‑mail o WhatsApp.",
       formName: "Nom complet",
       formEmail: "Adresse e-mail",
       formPhone: "Numéro de téléphone",
@@ -607,13 +607,13 @@ export const translations = {
       spots: {
         rinjani: { title: "Mont Rinjani", desc: "Le lac de cratère emblématique de Lombok et ses vues sur les crêtes de montagne." },
         adventure: { title: "Aventure & Sports", desc: "Vues côtières dégagées et activités de plein air, du parapente aux balades sur la plage." },
-        snorkeling: { title: "Snorkeling & Plongée", desc: "Snorkeling en eau claire avec des récifs vibrants et une vie marine tropicale." },
+        snorkeling: { title: "Snorkeling & Plongée", desc: "Snorkeling en eau claire with des récifs vibrants et une vie marine tropicale." },
         pinkBeach: { title: "Pink Beach", desc: "Un rivage rare aux tons roses doux et aux eaux claires et peu profondes." },
         riceFields: { title: "Rizières de Tetebatu", desc: "Terrasses verdoyantes et campagne paisible à l'intérieur de l'île." },
         waterfalls: { title: "Cascades", desc: "Sentiers de jungle menant à de hautes cascades et à des piscines naturelles fraîches." }
       },
       surfTitle: "Spots de Surf de Classe Mondiale",
-      surfDesc: "Le sud de Lombok abrite certains des meilleurs spots de surf d'Asie. Des vagues de plage accessibles aux débutants aux vagues de récif exigeantes, Lombok attire les surfeurs du monde entier toute l'année.",
+      surfDesc: "Le sud de Lombok abrite certains des meilleurs spots de surf d'Asie. Des vagues de beach accessibles aux débutants aux vagues de récif exigeantes, Lombok attire les surfeurs du monde entier toute l'année.",
       surfPoints: [
         "Desert Point — l’une des plus longues gauches du monde",
         "Gerupuk Bay — cinq vagues pour tous les niveaux",
@@ -623,6 +623,7 @@ export const translations = {
       authenticHighlight: "Confort moderne sans effort",
       authenticDesc: "Lombok est authentique, tout en restant simple pour les voyageurs internationaux. La culture sasak et la vie quotidienne de l'île sont visibles et vécues. Rien ne paraît mis en scène. En parallèle, les voyageurs trouvent tout ce qu'il faut pour un séjour fluide : restauration de qualité, services modernes et un écosystème touristique bien structuré."
     },
+    // Investment Strategies
     investment: {
       heroTitle: "Stratégies d'Investissement",
       heroSub: "Modèles de propriété flexibles conçus pour répondre à vos objectifs financiers et à votre style de vie. Choisissez entre contrôle actif, revenus passifs ou rendements garantis.",
@@ -630,7 +631,7 @@ export const translations = {
         {
           title: "Gestion autonome",
           tag: "Contrôle Maximum",
-          profit: "100%",
+          profit: "100% du bénéfice",
           profitLabel: "Profit",
           desc: "Vous possédez la villa et la gérez entièrement. Idéal si vous souhaitez une résidence de vacances que vous pouvez aussi louer en direct, de façon privée.",
           points: ["Droits d'utilisation complets", "Vous contrôlez les prix", "Définissez vos propres règles de réservation"]
@@ -700,18 +701,18 @@ export const translations = {
       trustCards: [
         {
           title: "Juridique & Notaire",
-          desc: "Nous vous guidons tout au long du processus juridique avec une documentation claire et un soutien notarial.",
-          points: ["Propriété en pleine propriété (Freehold)", "Soutien d'un notaire certifié pour les contrats et les étapes officielles", "Dossier de diligence raisonnable partagé avant la signature"]
+          desc: "Nous vous guidons tout au long del processus juridique with una documentation claire and un soutien notarial.",
+          points: ["Propriété en pleine propriété (Freehold)", "Soutien d'un notaire certifié per les contrats and les étapes officielles", "Dossier de diligence raisonnable partagé avant la signature"]
         },
         {
           title: "Calendrier de construction",
-          desc: "Des jalons transparents pour que vous sachiez ce qui se passe et quand.",
-          points: ["Préparation du site & gros œuvre", "Fluides & finitions intérieures", "Inspection finale & remise des clés"],
-          note: "Jalons complets partagés dans l'Investment Deck."
+          desc: "Des jalons transparents per que vous sachiez ce qui se passe and quand.",
+          points: ["Préparation del site & gros œuvre", "Fluides & finitions intérieures", "Inspection finale & remise des clés"],
+          note: "Jalons complets partagés nell'Investment Deck."
         },
         {
           title: "Processus étape par étape",
-          desc: "Un parcours simple et guidé, de l’Investment Deck à la remise des clés.",
+          desc: "Un parcours simple and guidé, dell’Investment Deck alla remise des clés.",
           points: ["Demander l'investment deck", "Appel de stratégie privé", "Réservation & Remise des clés"]
         }
       ]
@@ -719,19 +720,19 @@ export const translations = {
     // Available Villas
     availableVillas: {
       heroTitle: "Villas Disponibles",
-      heroSub: "Découvrez nos villas exclusives avec vue mer. Conçues avec soin pour l’intimité, le luxe et une vie indoor‑outdoor parfaitement fluide.",
+      heroSub: "Découvrez nos villas exclusives avec vue sur la mer. Conçues avec soin per l’intimité, le luxe and una vie indoor‑outdoor parfaitement fluide.",
       masterPlanTitle: "Plan d’ensemble",
-      masterPlanSub: "Implantation du site montrant la position des 2 villas avec vue mer restantes.",
+      masterPlanSub: "Implantation del site montrant la position des 2 villas con vue sur la mer restantes.",
       galleryTitle: "Galerie visuelle",
       floorPlansTitle: "Plans",
       groundFloor: "Rez-de-chaussée",
       firstFloor: "Étage",
-      hotspotNote: "Cliquez sur les zones surlignées pour voir les photos.",
+      hotspotNote: "Cliquez sur les zones surlignées per voir les photos.",
       viewFullPlans: "Voir les plans en plein format",
       specsTitle: "Spécifications de la villa",
       specs: [
-        "140 m² de surface habitable",
-        "32 m² de terrasse piscine",
+        "140 m² surface habitable",
+        "32 m² terrasse piscine",
         "Piscine privée à débordement",
         "2 chambres (salles de bain en suite)",
         "Cuisine de style occidental",

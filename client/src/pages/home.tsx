@@ -155,7 +155,7 @@ export default function Home() {
 
               <motion.div variants={fadeIn} className="pt-4 md:pt-8">
                 <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-sm md:text-lg px-6 py-6 md:px-8 h-auto rounded-none w-full md:w-auto whitespace-normal" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-                  {t.home.requestBrochure}
+                  {lang === 'FR' ? "Programmer un appel privé (en anglais)" : t.home.requestBrochure}
                 </Button>
               </motion.div>
             </motion.div>
@@ -200,11 +200,11 @@ export default function Home() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
                   <div className="text-center p-4 border border-border">
-                    <div className="text-2xl font-bold text-primary">140m²</div>
+                    <div className="text-2xl font-bold text-primary">140 m²</div>
                     <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">{t.home.livingArea}</div>
                   </div>
                   <div className="text-center p-4 border border-border">
-                    <div className="text-2xl font-bold text-primary">32m²</div>
+                    <div className="text-2xl font-bold text-primary">32 m²</div>
                     <div className="text-xs uppercase tracking-wider text-muted-foreground mt-1">{t.home.deck}</div>
                   </div>
                   <div className="text-center p-4 border border-border">
@@ -424,7 +424,7 @@ export default function Home() {
                 className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-6 py-4 text-base font-bold shadow-xl group border-none min-w-[200px]"
                 onClick={() => window.location.href = "/investment#roi-section"}
               >
-                {t.home.seeFullModel} <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                {lang === 'FR' ? "Programmer un appel privé (en anglais)" : t.home.seeFullModel} <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </div>
           </div>
