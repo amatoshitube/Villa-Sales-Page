@@ -145,7 +145,7 @@ export default function Home() {
                 {t.home.heroTitle}
               </motion.h1>
               
-              <motion.div variants={fadeIn} className="flex flex-col md:block items-center gap-2 text-base md:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-4xl mx-auto drop-shadow-md mt-12 md:mt-32">
+              <motion.div variants={fadeIn} className="flex flex-col md:flex-row items-center justify-center gap-2 text-base md:text-xl lg:text-2xl font-light tracking-[0.15em] uppercase text-white/90 max-w-5xl mx-auto drop-shadow-md mt-12 md:mt-32 whitespace-nowrap">
                 <span>{t.home.heroSub.split(" | ")[0]}</span>
                 <span className="hidden md:inline mx-3 opacity-50">|</span>
                 <span>{t.home.heroSub.split(" | ")[1]}</span>
