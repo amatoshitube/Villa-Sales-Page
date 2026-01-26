@@ -46,7 +46,16 @@ export const translations = {
       deck: "Deck & Pool",
       price: "Starting Price",
       paymentScheduleNote: "Flexible payment plans available.",
-      requestBrochure: "Request Brochure"
+      requestBrochure: "Request Brochure",
+      investmentTitle: "A Unique Investment Opportunity",
+      uniqueFeatures: [
+        { title: "High Yield", desc: "13% projected annual net returns" },
+        { title: "Capital Growth", desc: "11% projected land appreciation" },
+        { title: "Fully Managed", desc: "Hands-off professional management" },
+        { title: "Prime Location", desc: "Stunning ocean views in Are Guling" }
+      ],
+      strategiesTitle: "Investment Strategies",
+      strategiesDesc: "Flexible ownership models to suit your goals"
     },
     investment: {
       heroTitle: "Investment Strategies",
@@ -294,7 +303,16 @@ export const translations = {
       deck: "Terrasse & Pool",
       price: "Startpreis",
       paymentScheduleNote: "Flexible Zahlungspläne verfügbar.",
-      requestBrochure: "Broschüre anfordern"
+      requestBrochure: "Broschüre anfordern",
+      investmentTitle: "Eine einzigartige Investitionsmöglichkeit",
+      uniqueFeatures: [
+        { title: "Hohe Rendite", desc: "13% prognostizierte jährliche Nettorendite" },
+        { title: "Kapitalwachstum", desc: "11% prognostizierte Wertsteigerung des Grundstücks" },
+        { title: "Vollständig verwaltet", desc: "Professionelle Rundum-Verwaltung" },
+        { title: "Erstklassige Lage", desc: "Atemberaubender Meerblick in Are Guling" }
+      ],
+      strategiesTitle: "Investment-Strategien",
+      strategiesDesc: "Flexible Eigentumsmodelle für Ihre Ziele"
     },
     investment: {
       heroTitle: "Investment-Strategien",
@@ -542,7 +560,16 @@ export const translations = {
       deck: "Terrasse & Piscine",
       price: "Prix de départ",
       paymentScheduleNote: "Plans de paiement flexibles disponibles.",
-      requestBrochure: "Demander la brochure"
+      requestBrochure: "Demander la brochure",
+      investmentTitle: "Une opportunité d'investissement unique",
+      uniqueFeatures: [
+        { title: "Rendement élevé", desc: "13% de rendement net annuel projeté" },
+        { title: "Croissance du capital", desc: "11% d'appréciation foncière projetée" },
+        { title: "Gestion complète", desc: "Gestion professionnelle senza contraintes" },
+        { title: "Emplacement privilégié", desc: "Vues imprenables sur l'océan à Are Guling" }
+      ],
+      strategiesTitle: "Stratégies d'investissement",
+      strategiesDesc: "Modèles de propriété flexibles adaptés à vos objectifs"
     },
     investment: {
       heroTitle: "Stratégies d’investissement",
