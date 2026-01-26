@@ -176,7 +176,7 @@ export default function Home() {
                   <div>
                     <h4 className="font-bold text-base mb-3">{t.home.keyFeatures}</h4>
                     <ul className="space-y-2">
-                      {t.home.featuresList?.map((feat, i) => (
+                      {t.home.featuresList.map((feat, i) => (
                         <li key={i} className="flex items-center space-x-3">
                           <Check className="w-5 h-5 text-primary" />
                           <span>{feat}</span>
@@ -188,7 +188,7 @@ export default function Home() {
                   <div>
                     <h4 className="font-bold text-base mb-3">{t.home.amenities}</h4>
                     <ul className="space-y-2">
-                      {t.home.amenitiesList?.map((amenity, i) => (
+                      {t.home.amenitiesList.map((amenity, i) => (
                         <li key={i} className="flex items-center space-x-3">
                           <Check className="w-5 h-5 text-primary" />
                           <span>{amenity}</span>
