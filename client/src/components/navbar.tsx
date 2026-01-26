@@ -84,7 +84,7 @@ export default function Navbar() {
                 : "border-white text-white hover:bg-white hover:text-primary bg-transparent shadow-[0_0_15_rgba(0,0,0,0.2)]"
             )}
           >
-            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé' : 'Schedule a Private Call'}
+            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : 'Schedule a Private Call'}
           </Button>
         </div>
 
@@ -136,7 +136,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Button className="mt-2 w-full bg-primary text-white">
-            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé' : 'Schedule a Private Call'}
+            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : 'Schedule a Private Call'}
           </Button>
         </div>
       )}

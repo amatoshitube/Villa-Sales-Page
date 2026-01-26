@@ -567,7 +567,7 @@ export const translations = {
       formEmail: "Adresse e-mail",
       formPhone: "Numéro de téléphone",
       formWhatsApp: "Méthode de contact préférée",
-      formSubmit: "Envoyez‑moi l’Investment Deck",
+      formSubmit: "Programmer un appel privé (en anglais)",
       formSuccess: "Brochure Demandée",
       formSuccessDesc: "Nous vous enverrons l'investment deck par e-mail sous peu."
     },
