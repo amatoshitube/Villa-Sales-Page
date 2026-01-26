@@ -368,7 +368,7 @@ export const translations = {
         "32 m² Terrasse & Pool",
         "2 Schlafzimmer (En-suite)",
         "Nachhaltige Bauweise",
-        "Voll ausgestattete Küche",
+        "Voll ausgestattet Küche",
         "Starlink Highspeed-Internet",
         "Lokale Naturmaterialien",
         "Privater Parkplatz",
@@ -475,7 +475,7 @@ export const translations = {
       heroSub: "Investissez dans les villas avec vue sur la mer les plus exclusives de Lombok. Un sanctuaire de design moderne et de luxe durable dans la prochaine destination phare d'Indonésie.",
       heroCTA: "Recevoir la brochure complète & les détails du ROI",
       heroFeatures: [
-        "Rendement net estimé à 13 %",
+        "Rendement net estimé à 13%",
         "Vue imprenable sur l’océan",
         "Gestion complète incluse"
       ],
@@ -483,7 +483,7 @@ export const translations = {
       visionSub: "Une collection de chefs-d'œuvre architecturaux nichés dans les collines d'Are Guling.",
       stats: [
         { label: "Villas restantes", value: "2" },
-        { label: "Avancement des travaux", value: "70 %" },
+        { label: "Avancement des travaux", value: "70%" },
         { label: "Distance de la plage", value: "500 m" }
       ]
     },
@@ -494,7 +494,7 @@ export const translations = {
         {
           title: "Gestion autonome",
           tag: "Contrôle Maximum",
-          profit: "100 %",
+          profit: "100%",
           profitLabel: "du bénéfice",
           desc: "Vous possédez la villa et la gérez entièrement. Idéal si vous souhaitez une résidence de vacances que vous pouvez aussi louer en direct, de façon privée.",
           points: ["Droits d'utilisation complets", "Vous contrôlez les prix", "Définissez vos propres règles de réservation"]
@@ -519,7 +519,7 @@ export const translations = {
       ],
       roiTitle: "Scénarios de ROI & de cashflow",
       roiSub: "Des chiffres que vous pouvez vérifier. Scénarios Conservateur vs Optimiste.",
-      netYieldWarning: "RENDEMENT NET (et non ROI brut) : Nous présentons le rendement net — ce que vous revient réellement.",
+      netYieldWarning: "RENDEMENT NET (et non ROI brut): Nous présentons le rendement net — ce que vous revient réellement.",
       tabs: {
         self: "Gestion autonome",
         revenue: "Partage des revenus",
@@ -555,9 +555,9 @@ export const translations = {
       freedomTitle: "Liberté financière complète",
       freedomDesc: "Avec l'option de gestion autonome, vous conservez 100% des revenus. Vous êtes responsable du marketing, de la communication avec les voyageurs et du paiement direct des salaires du personnel.",
       freedomPoints: ["Revenu", "Tarification", "Contrôle", "Marketing"],
-      yieldIncludeTitle: "* Que comprend le « Rendement net estimé » ?",
+      yieldIncludeTitle: "* Que comprend le « Rendement net estimé »?",
       yieldInclude: ["Frais OTA (18%)", "Coûts d'exploitation", "Frais de gestion (20% du bénéfice d'exploitation)"],
-      operatingCostsDesc: "Les coûts d'exploitation comprennent : les charges, le ménage, l'entretien de la piscine & le jardin, les petites réparations et l'assistance aux voyageurs.",
+      operatingCostsDesc: "Les coûts d'exploitation comprennent: les charges, le ménage, l'entretien de la piscine & le jardin, les petites réparations et l'assistance aux voyageurs.",
       appreciationNote: "Le rendement total inclut une hypothèse conservatrice d'appréciation du foncier (11%).",
       trustTitle: "Confiance, juridique & processus d’achat",
       trustSub: "Étapes claires, documentation transparente et accompagnement de bout en bout pour les acheteurs internationaux.",
@@ -605,8 +605,8 @@ export const translations = {
       ]
     },
     whyLombok: {
-      heroTitle: "Pourquoi Lombok ?",
-      heroSub: "Au-delà de Bali : la nouvelle frontière du tourisme de luxe et de l'immobilier à haut rendement en Indonésie.",
+      heroTitle: "Pourquoi Lombok",
+      heroSub: "Au-delà de Bali: la nouvelle frontière du tourisme de luxe et de l'immobilier à haut rendement en Indonésie.",
       priorityDestination: "Le “Bali d’il y a 20 ans”, avec des infrastructures dès le premier jour.",
       source: "Source",
       viewModel: "Voir le modèle d’investissement",
