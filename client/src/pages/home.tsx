@@ -155,7 +155,7 @@ export default function Home() {
 
               <motion.div variants={fadeIn} className="pt-4 md:pt-8">
                 <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-sm md:text-lg px-6 py-6 md:px-8 h-auto rounded-none w-full md:w-auto whitespace-normal" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-                  {lang === 'FR' ? "Recevoir la brochure complète & les détails du ROI" : lang === 'NL' ? "Stuur mij het Investment Deck" : t.home.requestBrochure}
+                  {lang === 'FR' ? "Recevoir la brochure complète & les détails du ROI" : t.home.requestBrochure}
                 </Button>
               </motion.div>
             </motion.div>
@@ -415,7 +415,7 @@ export default function Home() {
                 <div className="hidden lg:block w-px h-16 bg-white/10 self-center" />
                 <div className="text-center group">
                   <div className="text-[11px] uppercase tracking-[0.2em] text-white/40 font-bold mb-2">{t.investment.stats.breakeven}</div>
-                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7,5 <span className="text-lg">{lang === 'DE' ? 'Jahre' : lang === 'NL' ? 'Jaar' : 'Yrs'}</span></div>
+                  <div className="text-4xl md:text-5xl font-bold text-white font-mono tracking-tighter transition-transform group-hover:scale-110">7,5 <span className="text-lg">{lang === 'DE' ? 'Jahre' : 'Yrs'}</span></div>
                 </div>
                 </div>
               </div>
@@ -424,7 +424,7 @@ export default function Home() {
                 className="bg-accent text-accent-foreground hover:bg-white hover:text-primary transition-all rounded-none px-6 py-4 text-base font-bold shadow-xl group border-none min-w-[200px]"
                 onClick={() => window.location.href = "/investment#roi-section"}
               >
-                {lang === 'FR' ? "Programmer un appel privé (en anglais)" : lang === 'NL' ? "Plan een privégesprek (in het Engels)" : t.home.seeFullModel} <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                {lang === 'FR' ? "Programmer un appel privé (en anglais)" : t.home.seeFullModel} <TrendingUp className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </div>
           </div>

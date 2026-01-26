@@ -1,6 +1,6 @@
 import { createContext, useContext, useState, ReactNode, useEffect } from 'react';
 
-type Language = 'EN' | 'DE' | 'FR' | 'NL';
+type Language = 'EN' | 'DE' | 'FR';
 
 export const translations = {
   EN: {
@@ -15,67 +15,30 @@ export const translations = {
     home: {
       heroTitle: "Luxury Living, Elevated Returns",
       heroSub: "Invest in Lombok's most exclusive ocean-view villas. A sanctuary of modern design and sustainable luxury in Indonesia's next major destination.",
-      requestBrochure: "Request Full Brochure & ROI Details",
-      villasTitle: "Modern Tropical Villas Designed for Long-Term Value",
-      villasDesc: "Luxury tropical villas designed for privacy, durability and strong rental appeal.",
-      keyFeatures: "Key Features:",
-      featuresList: [
-        "2-Bedroom villas with en-suite bathrooms",
-        "Private infinity pool",
-        "Open-plan living with western kitchen",
-        "Full privacy (detached villas)",
-        "Premium natural materials",
-        "Designed for efficient management"
+      heroCTA: "View Investment Deck",
+      heroFeatures: [
+        "13% Estimated Net Yield",
+        "Prime Ocean View",
+        "Fully Managed"
       ],
-      amenities: "Services & Amenities:",
-      amenitiesList: [
-        "Ocean-view cafe & lounge",
-        "Private parking for each villa",
-        "Full estate management",
-        "24/7 Security"
-      ],
-      livingArea: "Living Area",
-      deck: "Deck",
-      price: "Price",
-      paymentScheduleNote: "Payment schedule and terms available in the Investment Deck.",
-      floorPlan: "Floor Plan",
-      viewZoom: "Zoom View",
-      investmentTitle: "Why This Investment is Unique",
-      uniqueFeatures: [
-        { title: "Capital Appreciation", desc: "Early entry into a fast-growing market." },
-        { title: "Flexible Ownership", desc: "Choose your level of involvement." },
-        { title: "Legal Security", desc: "All legal steps handled by certified notary." },
-        { title: "High Demand", desc: "Strong tourism growth." }
-      ],
-      strategiesTitle: "Investment Strategies",
-      strategiesDesc: "Flexible ownership models designed to meet your financial goals.",
-      roiSnapshot: "ROI Snapshot",
-      upsideScenario: "Upside Scenario",
-      seeFullModel: "See Full ROI Model",
-      remainingVillas: "ONLY 2 VILLAS REMAINING",
-      formTitle: "Request Investment Deck",
-      formSub: "Get detailed ROI scenarios and floor plans.",
-      formName: "Full Name",
-      formWhatsApp: "Preferred Contact Method",
-      formSubmit: "Send me the Investment Deck",
-      formSuccess: "Success!",
-      formSuccessDesc: "We'll send the investment deck shortly.",
+      visionTitle: "The Vision",
+      visionSub: "A collection of architectural masterpieces nestled in the hills of Are Guling.",
+      stats: [
+        { label: "Villas Remaining", value: "2" },
+        { label: "Construction Progress", value: "70%" },
+        { label: "Distance to Beach", value: "500m" }
+      ]
     },
     investment: {
       heroTitle: "Investment Strategies",
-      heroSub: "Flexible ownership models designed to meet your financial goals.",
-      tabs: {
-        self: "Self-Managed",
-        revenue: "Revenue Share",
-        guaranteed: "Guaranteed"
-      },
+      heroSub: "Flexible ownership models designed to meet your financial goals and lifestyle needs. Choose between active control, passive income, or guaranteed returns.",
       strategies: [
         {
           title: "Self-Managed",
           tag: "Maximum Control",
           profit: "100%",
           profitLabel: "of profit",
-          desc: "You own and manage the villa yourself.",
+          desc: "You own and manage the villa yourself. Ideal for those who want a vacation home they can also rent out privately.",
           points: ["Full usage rights", "Control your own pricing", "Set your own booking rules"]
         },
         {
@@ -83,22 +46,27 @@ export const translations = {
           tag: "Passive Income",
           profit: "80/20",
           profitLabel: "Split",
-          desc: "We handle all marketing, guests, and maintenance.",
-          points: ["Professional Management", "Global Marketing", "Use your villa anytime"]
+          desc: "We handle all marketing, guests, and maintenance. You receive 80% of the rental profit. Completely hands-off.",
+          points: ["Professional Management", "Global Marketing", "Use your villa anytime — just block your dates."]
         },
         {
           title: "Guaranteed Return",
           tag: "Predictable Cashflow",
           profit: "€20,000",
           profitLabel: "/ Year",
-          desc: "Fixed guaranteed income for the first 3 years.",
+          desc: "Fixed guaranteed income for the first 3 years, regardless of occupancy. We take the risk.",
           points: ["Bankable fixed income", "Routine maintenance included", "3-Year contract"],
           slotLeft: "ONLY 1 SLOT LEFT"
         }
       ],
       roiTitle: "ROI & Cashflow Scenarios",
-      roiSub: "Numbers you can verify.",
-      netYieldWarning: "NET YIELD (NOT GROSS ROI): We show net yield.",
+      roiSub: "Numbers you can verify. Conservative vs Upside scenarios.",
+      netYieldWarning: "NET YIELD (NOT GROSS ROI): We show net yield — what you actually receive.",
+      tabs: {
+        self: "Self-Managed",
+        revenue: "Revenue Share",
+        guaranteed: "Guaranteed"
+      },
       stats: {
         yield: "Estimated Net Yield *",
         income: "Annual Net Income",
@@ -109,568 +77,645 @@ export const translations = {
       table: {
         metric: "Metric",
         conservative: "Conservative",
-        upside: "Upside"
+        upside: "Optimist"
       },
-      freedomTitle: "Complete Freedom",
-      freedomDesc: "Manage your investment your way.",
-      freedomPoints: ["100% Profit", "Flexible", "Full Access", "DIY"],
-      yieldIncludeTitle: "Yield Includes:",
-      yieldInclude: ["Marketing", "Maintenance", "Housekeeping"],
-      operatingCostsDesc: "* Operating costs include management fees.",
-      appreciationNote: "Note: Capital appreciation not included in yield.",
       worryFreeTitle: "Worry-Free Fixed Income",
       includedTitle: "Included (We pay)",
-      included: ["Marketing", "Housekeeping", "Pool & Garden", "Utilities", "Repairs"],
+      included: [
+        "All marketing & booking fees",
+        "Daily housekeeping & staff",
+        "Pool & garden maintenance",
+        "Utilities (Water, Electricity, WiFi)",
+        "Minor repairs & maintenance"
+      ],
       responsibilitiesTitle: "Your Responsibilities",
-      responsibilities: ["Property tax", "Building insurance", "Enjoying your income"],
+      responsibilities: [
+        "Annual property tax (~€100)",
+        "Building insurance (~€250)",
+        "Enjoying your passive income"
+      ],
+      freedomTitle: "Complete Financial Freedom",
+      freedomDesc: "With the Self-Managed option, you keep 100% of the revenue. You are responsible for marketing, guest communication, and paying staff salaries directly.",
+      freedomPoints: ["Revenue", "Pricing", "Control", "Marketing"],
+      yieldIncludeTitle: "* What does \"Estimated Net Yield\" include?",
+      yieldInclude: ["OTA Fees (18%)", "Operating Costs", "Management Fees (20% of Operating Profit)"],
+      operatingCostsDesc: "Operating costs include: Utilities, Housekeeping, Pool & Garden, Minor Repairs, and Guest Support.",
+      appreciationNote: "Total return includes a conservative 11% land appreciation assumption.",
       trustTitle: "Trust, Legal & Buying Process",
-      trustSub: "Clear steps, transparent documentation.",
+      trustSub: "Clear steps, transparent documentation, and end-to-end support for international buyers.",
       trustCards: [
-        { title: "Legal & Notary", desc: "Guidance through legal process.", points: ["Leasehold", "Notary", "Due Diligence"] },
-        { title: "Process", desc: "Simple, guided flow.", points: ["Request Deck", "Call", "Handover"] },
-        { title: "Secure", desc: "Your investment is safe.", points: ["Certified", "Escrow", "Support"] }
+        {
+          title: "Legal & Notary",
+          desc: "We guide you through the legal process with clear documentation and notary support.",
+          points: ["Leasehold/HGB Ownership", "Certified Notary support for authenticated contracts", "Due Diligence folder shared before signing"]
+        },
+        {
+          title: "Construction Timeline",
+          desc: "Transparent milestones so you know what's happening and when.",
+          points: ["Site Prep & Structural", "MEP & Interior Finishes", "Final Inspection & Handover"],
+          note: "Full milestone details shared in Investment Deck."
+        },
+        {
+          title: "Step-by-Step Process",
+          desc: "A simple, guided flow from Investment Deck to Handover.",
+          points: ["Request Investment Deck", "Private Strategy Call", "Reservation & Handover"]
+        }
       ]
     },
     availableVillas: {
       heroTitle: "Available Villas",
-      heroSub: "Discover our ocean-view villas.",
+      heroSub: "Discover our ocean-view villas in Lombok. Designed for seamless indoor-outdoor living.",
       masterPlanTitle: "Master Plan",
-      masterPlanSub: "View location of remaining villas.",
+      masterPlanSub: "View the location of our 2 remaining luxury villas within the estate.",
       galleryTitle: "Visual Gallery",
       floorPlansTitle: "Floor Plans",
       groundFloor: "Ground Floor",
       firstFloor: "First Floor",
-      hotspotNote: "Click highlighted areas",
+      hotspotNote: "Click highlighted areas to see the design",
       viewFullPlans: "View Full Plans",
       specsTitle: "Technical Details",
-      specs: ["140 sqm Surface", "32 sqm Deck", "2 Bedrooms", "Sustainable", "Kitchen", "Starlink", "Natural Materials", "Parking", "Water Filtration"]
+      specs: [
+        "140 sqm Total Surface",
+        "32 sqm Deck & Pool",
+        "2 Bedrooms (En-suite)",
+        "Sustainable Construction",
+        "Fully Equipped Kitchen",
+        "High-Speed Starlink Internet",
+        "Local Natural Materials",
+        "Private Parking",
+        "Water Filtration System"
+      ]
     },
     whyLombok: {
       heroTitle: "Why Lombok?",
-      heroSub: "Beyond Bali.",
-      priorityDestination: "The 'Bali of 20 years ago'.",
+      heroSub: "Beyond Bali: The next frontier for luxury tourism and high-yield real estate in Indonesia.",
+      priorityDestination: "The 'Bali of 20 years ago', with infrastructure from day one.",
       source: "Source",
-      viewModel: "View Model",
+      viewModel: "View Investment Model",
       requestBrochure: "Request Brochure",
       baliComparison: "The Bali Comparison",
-      baliDesc1: "Exclusive beauty.",
-      baliDesc2: "Government attention.",
-      mattersTitle: "Why this matters:",
-      mattersDesc: "National priority.",
+      baliDesc1: "Bali has become a mass destination. Lombok offers the same tropical beauty, but with a sense of space, exclusivity and untouched nature.",
+      baliDesc2: "With the new Mandalika circuit and 'Super Priority Destination' status, Lombok is receiving unprecedented government attention.",
+      mattersTitle: "Why this matters for investors:",
+      mattersDesc: "Lombok is no longer a secret, it's a national priority.",
       mattersCards: [
-        { title: "Better Access", desc: "International airport." },
-        { title: "Zichtbaarheid van de bestemming", desc: "International events." },
-        { title: "Long-term Positioning", desc: "Public investments." }
+        {
+          title: "Better Access",
+          desc: "The international airport and new roads reduce travel frictions."
+        },
+        {
+          title: "Luxury Tourism",
+          desc: "The government targets high-spending travelers, protecting asset values."
+        },
+        {
+          title: "Long-term Positioning",
+          desc: "Massive public investments are clear signals for future growth."
+        }
       ],
       institutionalTitle: "Massive Institutional Support",
-      institutionalDesc: "Strategic destination.",
-      institutionalQuote: "'10 New Balis'.",
-      institutionalPoints: ["Infrastructure", "Super Priority", "ITDC"],
+      institutionalDesc: "Lombok is part of the '10 New Balis', a national initiative to replicate Bali's success while avoiding overtourism.",
+      institutionalQuote: "'We are building world-class infrastructure to support sustainable growth in Lombok.'",
+      institutionalPoints: [
+        "State-supported tourism infrastructure",
+        "A national destination development policy",
+        "ITDC investments in the Mandalika zone"
+      ],
       connectivityTitle: "Connectivity",
-      connectivityDesc: "Direct flights.",
+      connectivityDesc: "Direct flights from Singapore, Australia, and major Indonesian hubs.",
       trendingTitle: "Trending Destination",
-      trendingDesc: "Top destination.",
+      trendingDesc: "Named among the top destinations by TripAdvisor and Lonely Planet.",
       visitTitle: "What to Visit",
-      visitSub: "Hidden gems.",
+      visitSub: "Discover the hidden gems of the island.",
       spots: {
-        rinjani: { title: "Rinjani", desc: "Volcano." },
-        adventure: { title: "Adventure", desc: "Sport." },
-        snorkeling: { title: "Snorkeling", desc: "Reefs." },
-        pinkBeach: { title: "Pink Beach", desc: "Unique." },
-        riceFields: { title: "Rice Fields", desc: "Culture." },
-        waterfalls: { title: "Waterfalls", desc: "Jungle." }
+        rinjani: {
+          title: "Mount Rinjani",
+          desc: "The second highest volcano in Indonesia, offering epic trekking."
+        },
+        adventure: {
+          title: "Adventure & Sports",
+          desc: "Paragliding, motocross and off-the-beaten-path hikes."
+        },
+        snorkeling: {
+          title: "Snorkeling & Diving",
+          desc: "Clear water snorkeling with vibrant marine life and untouched reefs."
+        },
+        pinkBeach: {
+          title: "Pink Beach",
+          desc: "One of the few natural pink sand beaches in the world."
+        },
+        riceFields: {
+          title: "Tetebatu Rice Fields",
+          desc: "Verdant landscapes and authentic local culture."
+        },
+        waterfalls: {
+          title: "Waterfalls",
+          desc: "Spectacular waterfalls hidden in the tropical jungle."
+        }
       },
-      surfTitle: "Surf Spots",
-      surfDesc: "World-class.",
-      surfPoints: ["Are Guling", "Desert Point", "Gerupuk", "Mawi"],
-      authenticTitle: "Authentic,",
+      surfTitle: "World-Class Surf Spots",
+      surfDesc: "Lombok is famous for its consistent waves and fewer crowds than Bali.",
+      surfPoints: [
+        "Are Guling (our bay)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
+      authenticTitle: "Authentic Island Living,",
       authenticHighlight: "modern comfort",
-      authenticDesc: "Authentic and simple."
+      authenticDesc: "Lombok is authentic, yet remains simple for international travelers. Sasak culture and daily island life are visible and lived. Nothing feels staged. At the same time, travelers find everything they need for a seamless stay: fine dining, modern services and a well-structured tourism ecosystem."
     },
-    footer: { rights: "All rights reserved.", disclaimer: "Invest responsibly.", privacy: "Privacy Policy", terms: "Terms", contact: "Contact" }
+    footer: {
+      rights: "All rights reserved.",
+      disclaimer: "Invest responsibly. Past performance does not guarantee future results.",
+      privacy: "Privacy Policy",
+      terms: "Terms of Service",
+      contact: "Contact"
+    }
   },
   DE: {
-    nav: { home: "Startseite", whyLombok: "Warum Lombok", investment: "Investment", availableVillas: "Villas", contact: "Privatgespräch", cta: "Termin vereinbaren" },
+    nav: {
+      home: "Startseite",
+      whyLombok: "Warum Lombok",
+      investment: "Investment",
+      availableVillas: "Verfügbare Villas",
+      contact: "Privatgespräch",
+      cta: "Termin vereinbaren"
+    },
     home: {
-      heroTitle: "Luxuriöses Wohnen",
-      heroSub: "Villen mit Meerblick.",
-      requestBrochure: "Broschüre anfordern",
-      villasTitle: "Moderne Villen",
-      villasDesc: "Langlebigkeit und Privatsphäre.",
-      keyFeatures: "Hauptmerkmale:",
-      featuresList: ["2 Schlafzimmer", "Infinity-Pool", "Wohnbereich", "Privatsphäre", "Materialien", "Verwaltung"],
-      amenities: "Services:",
-      amenitiesList: ["Café", "Parkplatz", "Verwaltung", "Sicherheit"],
-      livingArea: "Wohnfläche",
-      deck: "Terrasse",
-      price: "Preis",
-      paymentScheduleNote: "Zahlungsplan im Deck.",
-      floorPlan: "Grundriss",
-      viewZoom: "Zoom",
-      investmentTitle: "Einzigartig",
-      uniqueFeatures: [{ title: "Wertsteigerung", desc: "Wachsender Markt." }, { title: "Flexibel", desc: "Modelle." }, { title: "Sicherheit", desc: "Notar." }, { title: "Nachfrage", desc: "Tourismus." }],
-      strategiesTitle: "Strategien",
-      strategiesDesc: "Finanzielle Ziele.",
-      roiSnapshot: "ROI Überblick",
-      upsideScenario: "Optimistisch",
-      seeFullModel: "ROI Modell",
-      remainingVillas: "2 VILLEN VERFÜGBAR",
-      formTitle: "Deck anfordern",
-      formSub: "ROI und Pläne.",
-      formName: "Name",
-      formWhatsApp: "Kontakt",
-      formSubmit: "Deck senden",
-      formSuccess: "Erfolg!",
-      formSuccessDesc: "Deck kommt.",
+      heroTitle: "Luxuriöses Wohnen, Erstklassige Renditen",
+      heroSub: "Investieren Sie in Lomboks exklusivste Villen mit Meerblick. Ein Heiligtum modernen Designs und nachhaltigen Luxus in Indonesiens nächstem großen Reiseziel.",
+      heroCTA: "Investment-Deck ansehen",
+      heroFeatures: [
+        "13% Erwartete Nettorendite",
+        "Bester Meerblick",
+        "Vollständig verwaltet"
+      ],
+      visionTitle: "Die Vision",
+      visionSub: "Eine Sammlung architektonischer Meisterwerke in den Hügeln von Are Guling.",
+      stats: [
+        { label: "Verbleibende Villen", value: "2" },
+        { label: "Baufortschritt", value: "70%" },
+        { label: "Entfernung zum Strand", value: "500m" }
+      ]
     },
     investment: {
       heroTitle: "Investment-Strategien",
-      heroSub: "Flexible Modelle.",
+      heroSub: "Flexible Eigentumsmodelle, die auf Ihre finanziellen Ziele und Lebensstilbedürfnisse zugeschnitten sind. Wählen Sie zwischen aktiver Kontrolle, passivem Einkommen oder garantierten Renditen.",
+      strategies: [
+        {
+          title: "Selbstverwaltet",
+          tag: "Maximale Kontrolle",
+          profit: "100%",
+          profitLabel: "des Gewinns",
+          desc: "Sie besitzen und verwalten die Villa selbst. Ideal für diejenigen, die ein Ferienhaus suchen, das sie auch privat vermieten können.",
+          points: ["Volle Nutzungsrechte", "Eigene Preisgestaltung", "Eigene Buchungsregeln"]
+        },
+        {
+          title: "Umsatzbeteiligung",
+          tag: "Passives Einkommen",
+          profit: "80/20",
+          profitLabel: "Split",
+          desc: "Wir kümmern uns um Marketing, Gäste und Wartung. Sie erhalten 80% des Mietgewinns. Vollständig passiv.",
+          points: ["Professionelle Verwaltung", "Globales Marketing", "Eigennutzung jederzeit — einfach Termine blocken."]
+        },
+        {
+          title: "Garantierte Rendite",
+          tag: "Planbarer Cashflow",
+          profit: "20.000 €",
+          profitLabel: "/ Jahr",
+          desc: "Festes garantiertes Einkommen für die ersten 3 Jahre, unabhängig von der Belegung. Wir übernehmen das Risiko.",
+          points: ["Bankfähiges Festeinkommen", "Routinewartung inklusive", "3-Jahres-Vertrag"],
+          slotLeft: "NUR NOCH 1 VILLA VERFÜGBAR"
+        }
+      ],
+      roiTitle: "ROI & Cashflow Szenarien",
+      roiSub: "Zahlen, die Sie überprüfen können. Konservative vs. Optimistische Szenarien.",
+      netYieldWarning: "NETTO-RENDITE (NICHT BRUTTO-ROI): Wir zeigen die Nettorendite — was Sie tatsächlich erhalten.",
       tabs: {
         self: "Selbstverwaltet",
         revenue: "Umsatzbeteiligung",
         guaranteed: "Garantiert"
       },
-      strategies: [
-        { title: "Selbstverwaltet", tag: "Kontrolle", profit: "100%", profitLabel: "Gewinn", desc: "Eigenregie.", points: ["Nutzung", "Preise", "Regeln"] },
-        { title: "Umsatzbeteiligung", tag: "Passiv", profit: "80/20", profitLabel: "Split", desc: "Vollservice.", points: ["Management", "Marketing", "Nutzung"] },
-        { title: "Garantiert", tag: "Cashflow", profit: "€20.000", profitLabel: "/ Jahr", desc: "3 Jahre Fix.", points: ["Einkommen", "Wartung", "Vertrag"], slotLeft: "1 SLOT" }
-      ],
-      roiTitle: "ROI Szenarien",
-      roiSub: "Zahlen.",
-      netYieldWarning: "NETTTO-RENDITE.",
-      stats: { yield: "Nettorendite *", income: "Netto-Einkommen", breakeven: "Break-even", guaranteedIncome: "Garantie", duration: "Laufzeit" },
+      stats: {
+        yield: "Erwartete Nettorendite *",
+        income: "Jährliches Nettoeinkommen",
+        breakeven: "Break-Even-Punkt",
+        guaranteedIncome: "Garantiertes Jahreseinkommen",
+        duration: "Vertragslaufzeit"
+      },
       table: {
         metric: "Metrik",
         conservative: "Konservativ",
         upside: "Optimistisch"
       },
-      freedomTitle: "Volle Freiheit",
-      freedomDesc: "Verwalten Sie Ihr Investment selbst.",
-      freedomPoints: ["100% Gewinn", "Flexibel", "Voller Zugriff", "Selbst"],
-      yieldIncludeTitle: "Rendite beinhaltet:",
-      yieldInclude: ["Marketing", "Wartung", "Reinigung"],
-      operatingCostsDesc: "* Betriebskosten inkl. Gebühren.",
-      appreciationNote: "Hinweis: Wertsteigerung nicht in Rendite.",
-      worryFreeTitle: "Sorgenfrei",
-      includedTitle: "Inklusive",
-      included: ["Marketing", "Service", "Pool", "Nebenkosten", "Reparatur"],
-      responsibilitiesTitle: "Aufgaben",
-      responsibilities: ["Steuer", "Versicherung", "Genießen"],
-      trustTitle: "Vertrauen",
-      trustSub: "Transparenz.",
+      worryFreeTitle: "Sorgenfreies Festeinkommen",
+      includedTitle: "Inclus (Wir zahlen)",
+      included: [
+        "Alle Marketing- & Buchungsgebühren",
+        "Tägliche Reinigung & Personal",
+        "Pool- & Gartenpflege",
+        "Nebenkosten (Wasser, Strom, WiFi)",
+        "Kleinere Reparaturen & Wartung"
+      ],
+      responsibilitiesTitle: "Ihre Verantwortung",
+      responsibilities: [
+        "Jährliche Grundsteuer (~100 €)",
+        "Gebäudeversicherung (~250 €)",
+        "Ihr passives Einkommen genießen"
+      ],
+      freedomTitle: "Vollständige finanzielle Freiheit",
+      freedomDesc: "Bei der selbstverwalteten Option behalten Sie 100% der Einnahmen. Sie sind für Marketing, Gästekommunikation und die direkte Bezahlung der Personalkosten verantwortlich.",
+      freedomPoints: ["Einnahmen", "Preise", "Kontrolle", "Marketing"],
+      yieldIncludeTitle: "* Was beinhaltet die \"Erwartete Nettorendite\"?",
+      yieldInclude: ["OTA-Gebühren (18%)", "Betriebskosten", "Managementgebühren (20% des Betriebsgewinns)"],
+      operatingCostsDesc: "Die Betriebskosten umfassen: Nebenkosten, Reinigung, Pool & Garten, kleinere Reparaturen und Gästebetreuung.",
+      appreciationNote: "Die Gesamtrendite beinhaltet eine konservative Annahme von 11% Wertsteigerung des Grundstücks.",
+      trustTitle: "Vertrauen, Recht & Kaufprozess",
+      trustSub: "Klare Schritte, transparente Dokumentation und durchgehende Unterstützung für internationale Käufer.",
       trustCards: [
-        { title: "Recht", desc: "Begleitung.", points: ["Leasehold", "Notar", "Diligence"] },
-        { title: "Prozess", desc: "Ablauf.", points: ["Deck", "Call", "Übergabe"] },
-        { title: "Sicher", desc: "Investment sicher.", points: ["Zertifiziert", "Treuhand", "Support"] }
+        {
+          title: "Recht & Notar",
+          desc: "Wir führen Sie mit klarer Dokumentation und notarieller Unterstützung durch den rechtlichen Prozess.",
+          points: ["Leasehold/HGB Eigentum", "Zertifizierte notarielle Unterstützung für beglaubigte Verträge", "Due-Diligence-Ordner vor Unterzeichnung"]
+        },
+        {
+          title: "Bauzeitplan",
+          desc: "Transparente Meilensteine, damit Sie wissen, was wann passiert.",
+          points: ["Grundstücksvorbereitung & Rohbau", "Installation & Innenausbau", "Endabnahme & Übergabe"],
+          note: "Vollständige Details im Investment-Deck."
+        },
+        {
+          title: "Schritt-für-Schritt Prozess",
+          desc: "Ein einfacher, geführter Ablauf vom Investment-Deck bis zur Übergabe.",
+          points: ["Investment-Deck anfordern", "Strategiegespräch", "Reservierung & Übergabe"]
+        }
       ]
     },
     availableVillas: {
       heroTitle: "Verfügbare Villen",
-      heroSub: "Meerblick.",
+      heroSub: "Entdecken Sie unsere Villen mit Meerblick in Lombok. Entworfen für nahtloses Indoor-Outdoor-Wohnen.",
       masterPlanTitle: "Masterplan",
-      masterPlanSub: "Lage.",
+      masterPlanSub: "Sehen Sie die Lage unserer 2 verbleibenden Luxusvillen innerhalb der Anlage.",
       galleryTitle: "Galerie",
-      floorPlansTitle: "Pläne",
+      floorPlansTitle: "Grundrisse",
       groundFloor: "Erdgeschoss",
       firstFloor: "Obergeschoss",
-      hotspotNote: "Klicken",
-      viewFullPlans: "Vollbild",
-      specsTitle: "Details",
-      specs: ["140 m²", "32 m²", "2 SZ", "Nachhaltig", "Küche", "Starlink", "Natur", "Parkplatz", "Filter"]
+      hotspotNote: "Klicken Sie auf markierte Bereiche, um das Design zu sehen",
+      viewFullPlans: "Alle Pläne ansehen",
+      specsTitle: "Technische Details",
+      specs: [
+        "140 m² Gesamtoberfläche",
+        "32 m² Terrasse & Pool",
+        "2 Schlafzimmer (En-suite)",
+        "Nachhaltige Bauweise",
+        "Voll ausgestattet Küche",
+        "Starlink Highspeed-Internet",
+        "Lokale Naturmaterialien",
+        "Privater Parkplatz",
+        "Wasserfiltersystem"
+      ]
     },
     whyLombok: {
       heroTitle: "Warum Lombok?",
-      heroSub: "Nach Bali.",
-      priorityDestination: "Bali vor 20 Jahren.",
+      heroSub: "Jenseits von Bali: Die nächste Grenze für Luxustourismus und renditestarke Immobilien in Indonesien.",
+      priorityDestination: "Das 'Bali von vor 20 Jahren', mit Infrastruktur vom ersten Tag an.",
       source: "Quelle",
-      viewModel: "Modell",
-      requestBrochure: "Broschüre",
-      baliComparison: "Vergleich",
-      baliDesc1: "Exklusiv.",
-      baliDesc2: "Staatlich.",
-      mattersTitle: "Bedeutung:",
-      mattersDesc: "Priorität.",
-      mattersCards: [{ title: "Zugang", desc: "Aéroport." }, { title: "Sichtbarkeit", desc: "Events." }, { title: "Langfristig", desc: "Investition." }],
-      institutionalTitle: "Support",
-      institutionalDesc: "Strategisch.",
-      institutionalQuote: "10 Balis.",
-      institutionalPoints: ["Infrastruktur", "Super Priority", "ITDC"],
-      connectivityTitle: "Connect",
-      connectivityDesc: "Direkt.",
-      trendingTitle: "Trend",
-      trendingDesc: "Top.",
-      visitTitle: "Tipps",
-      visitSub: "Schätze.",
-      spots: { rinjani: { title: "Rinjani", desc: "Vulkan." }, adventure: { title: "Sport", desc: "Action." }, snorkeling: { title: "Tauchen", desc: "Riffe." }, pinkBeach: { title: "Pink Beach", desc: "Strand." }, riceFields: { title: "Reis", desc: "Kultur." }, waterfalls: { title: "Wasser", desc: "Jungle." } },
-      surfTitle: "Surf",
-      surfDesc: "Weltklasse.",
-      surfPoints: ["Are Guling", "Desert", "Gerupuk", "Mawi"],
-      authenticTitle: "Echt,",
-      authenticHighlight: "Komfort",
-      authenticDesc: "Einfach."
+      viewModel: "Investmentmodell ansehen",
+      requestBrochure: "Broschüre anfordern",
+      baliComparison: "Der Vergleich mit Bali",
+      baliDesc1: "Bali ist zu einem Massenziel geworden. Lombok bietet die gleiche tropische Schönheit, aber mit einem Gefühl von Weite, Exklusivität und unberührter Natur.",
+      baliDesc2: "Mit der neuen Mandalika-Rennstrecke und dem Status als 'Super Priority Destination' genießt Lombok beispiellose staatliche Aufmerksamkeit.",
+      mattersTitle: "Warum das für Investoren wichtig ist:",
+      mattersDesc: "Lombok ist kein Geheimnis mehr, es ist eine nationale Priorität.",
+      mattersCards: [
+        {
+          title: "Besserer Zugang",
+          desc: "Der internationale Flughafen und neue Straßen reduzieren Reiseschwierigkeiten."
+        },
+        {
+          title: "Luxustourismus",
+          desc: "Die Regierung zielt auf zahlungskräftige Reisende ab und schützt so die Asset-Werte."
+        },
+        {
+          title: "Langfristige Positionierung",
+          desc: "Massive öffentliche Investitionen sind klare Signale für zukünftiges Wachstum."
+        }
+      ],
+      institutionalTitle: "Massive institutionelle Unterstützung",
+      institutionalDesc: "Lombok ist Teil der '10 Neuen Balis', einer nationalen Initiative, um Balis Erfolg zu replizieren und gleichzeitig Overtourism zu vermeiden.",
+      institutionalQuote: "'Wir bauen eine erstklassige Infrastruktur auf, um ein nachhaltiges Wachstum in Lombok zu unterstützen.'",
+      institutionalPoints: [
+        "Vom Staat unterstützte Tourismusinfrastruktur",
+        "Eine nationale Destinationsentwicklungsstrategie",
+        "ITDC-Investitionen in der Mandalika-Zone"
+      ],
+      connectivityTitle: "Konnektivität",
+      connectivityDesc: "Direktflüge von Singapur, Australien und großen indonesischen Hubs.",
+      trendingTitle: "Trend-Destination",
+      trendingDesc: "Von TripAdvisor und Lonely Planet zu den Top-Destinationen gewählt.",
+      visitTitle: "Was man besuchen sollte",
+      visitSub: "Entdecken Sie die verborgenen Schätze der Insel.",
+      spots: {
+        rinjani: {
+          title: "Berg Rinjani",
+          desc: "Der zweithöchste Vulkan Indonesiens, der epische Trekkingtouren bietet."
+        },
+        adventure: {
+          title: "Abenteuer & Sport",
+          desc: "Paragliding, Motocross und Wanderungen abseits der ausgetretenen Pfade."
+        },
+        snorkeling: {
+          title: "Schnorcheln & Tauchen",
+          desc: "Schnorcheln in klarem Wasser mit lebendiger Unterwasserwelt und unberührten Riffen."
+        },
+        pinkBeach: {
+          title: "Pink Beach",
+          desc: "Einer der wenigen natürlichen rosa Sandstrände der Welt."
+        },
+        riceFields: {
+          title: "Tetebatu Reisfelder",
+          desc: "Satte grüne Landschaften und authentische lokale Kultur."
+        },
+        waterfalls: {
+          title: "Wasserfälle",
+          desc: "Spektakuläre Wasserfälle, die im tropischen Dschungel versteckt sind."
+        }
+      },
+      surfTitle: "Weltklasse-Surfspots",
+      surfDesc: "Lombok ist berühmt für seine beständigen Wellen und weniger Andrang als auf Bali.",
+      surfPoints: [
+        "Are Guling (unsere Bucht)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
+      authenticTitle: "Authentisches Inselleben,",
+      authenticHighlight: "moderner Komfort",
+      authenticDesc: "Lombok ist authentisch und bleibt dennoch einfach für internationale Reisende. Die Sasak-Kultur und das tägliche Inselleben sind sichtbar und erlebbar. Nichts wirkt inszeniert. Gleichzeitig finden Reisende alles, was sie für einen reibungslosen Aufenthalt benötigen: exzellente Gastronomie, moderne Dienstleistungen und ein gut strukturiertes Tourismus-Ökosystem."
     },
-    footer: { rights: "Rechte.", disclaimer: "Verantwortung.", privacy: "Datenschutz", terms: "AGB", contact: "Kontakt" }
+    footer: {
+      rights: "Alle Rechte vorbehalten.",
+      disclaimer: "Investieren Sie verantwortungsbewusst. Frühere Wertentwicklungen garantieren keine zukünftigen Ergebnisse.",
+      privacy: "Datenschutz",
+      terms: "Nutzungsbedingungen",
+      contact: "Kontakt"
+    }
   },
   FR: {
-    nav: { home: "Accueil", whyLombok: "Pourquoi Lombok", investment: "Investissement", availableVillas: "Villas", contact: "Appel", cta: "Appel privé" },
+    nav: {
+      home: "Accueil",
+      whyLombok: "Pourquoi Lombok",
+      investment: "Investissement",
+      availableVillas: "Villas disponibles",
+      contact: "Appel privé",
+      cta: "Programmer un appel privé (en anglais)"
+    },
     home: {
-      heroTitle: "Luxe & Rendement",
-      heroSub: "Villas vue mer.",
-      requestBrochure: "Recevoir la brochure",
-      villasTitle: "Villas modernes",
-      villasDesc: "Intimité et valeur.",
-      keyFeatures: "Atouts:",
-      featuresList: ["2 chambres", "Piscine", "Design", "Intimité", "Naturel", "Gestion"],
-      amenities: "Services:",
-      amenitiesList: ["Café", "Parking", "Gestion", "Sécurité"],
-      livingArea: "Habitable",
-      deck: "Terrasse",
-      price: "Prix",
-      paymentScheduleNote: "Plan dans le dossier.",
-      floorPlan: "Plan",
-      viewZoom: "Zoom",
-      investmentTitle: "Unique",
-      uniqueFeatures: [{ title: "Plus-value", desc: "Marché porteur." }, { title: "Flexible", desc: "Modèles." }, { title: "Sécurité", desc: "Notaire." }, { title: "Demande", desc: "Tourisme." }],
-      strategiesTitle: "Stratégies",
-      strategiesDesc: "Vos objectifs.",
-      roiSnapshot: "Aperçu ROI",
-      upsideScenario: "Optimiste",
-      seeFullModel: "Modèle complet",
-      remainingVillas: "2 DISPONIBLES",
-      formTitle: "Dossier d'investissement",
-      formSub: "ROI et plans.",
-      formName: "Nom",
-      formWhatsApp: "Contact",
-      formSubmit: "Envoyer",
-      formSuccess: "Succès!",
-      formSuccessDesc: "Dossier envoyé.",
+      heroTitle: "Art de vivre exclusif, Rendements élevés",
+      heroSub: "Investissez dans les villas avec vue sur la mer les plus exclusives de Lombok. Un sanctuaire de design moderne et de luxe durable dans la prochaine destination phare d'Indonésie.",
+      heroCTA: "Recevoir la brochure complète & les détails du ROI",
+      heroFeatures: [
+        "Rendement net estimé à 13%",
+        "Vue imprenable sur l’océan",
+        "Gestion complète incluse"
+      ],
+      visionTitle: "La Vision",
+      visionSub: "Une collection de chefs-d'œuvre architecturaux nichés dans les collines d'Are Guling.",
+      stats: [
+        { label: "Villas restantes", value: "2" },
+        { label: "Avancement des travaux", value: "70%" },
+        { label: "Distance de la plage", value: "500 m" }
+      ]
     },
     investment: {
-      heroTitle: "Stratégies",
-      heroSub: "Modèles flexibles.",
-      tabs: {
-        self: "Autonome",
-        revenue: "Partage",
-        guaranteed: "Garanti"
-      },
+      heroTitle: "Stratégies d’investissement",
+      heroSub: "Modèles de propriété flexibles conçus pour répondre à vos objectifs financiers et à votre style de vie. Choisissez entre contrôle actif, revenus passifs ou paiement garanti.",
       strategies: [
-        { title: "Autonome", tag: "Contrôle", profit: "100%", profitLabel: "Bénéfice", desc: "Vous gérez.", points: ["Usage", "Prix", "Règles"] },
-        { title: "Partage", tag: "Passif", profit: "80/20", profitLabel: "Split", desc: "On gère.", points: ["Gestion", "Marketing", "Usage"] },
-        { title: "Garanti", tag: "Predictible", profit: "€20.000", profitLabel: "/ An", desc: "3 ans fixe.", points: ["Revenu", "Maintenance", "Contrat"], slotLeft: "1 PLACE" }
+        {
+          title: "Gestion autonome",
+          tag: "Contrôle Maximum",
+          profit: "100%",
+          profitLabel: "du bénéfice",
+          desc: "Vous possédez la villa et la gérez entièrement. Idéal si vous souhaitez une résidence de vacances que vous pouvez aussi louer en direct, de façon privée.",
+          points: ["Droits d'utilisation complets", "Vous contrôlez les prix", "Définissez vos propres règles de réservation"]
+        },
+        {
+          title: "Partage des revenus",
+          tag: "Revenus passifs",
+          profit: "80/20",
+          profitLabel: "",
+          desc: "Nous gérons le marketing, les voyageurs et la maintenance. Vous recevez 80% du bénéfice locatif. Sans contrainte opérationnelle.",
+          points: ["Gestion professionnelle", "Marketing mondial", "Profitez de votre villa quand vous le souhaitez."]
+        },
+        {
+          title: "Paiement garanti",
+          tag: "Cashflow prévisible",
+          profit: "20 000 €",
+          profitLabel: "/ An",
+          desc: "Paiement garanti pendant les 3 premières années, quel que soit le taux d'occupation. Nous assumons le risque.",
+          points: ["Revenu fixe, finançable", "Maintenance de routine incluse", "Contrat de 3 ans"],
+          slotLeft: "PLUS QU’UNE VILLA ÉLIGIBLE"
+        }
       ],
-      roiTitle: "ROI",
-      roiSub: "Chiffres.",
-      netYieldWarning: "RENDEMENT NET.",
-      stats: { yield: "Rendement *", income: "Revenu net", breakeven: "Seuil", guaranteedIncome: "Garanti", duration: "Durée" },
+      roiTitle: "Scénarios de ROI & de cashflow",
+      roiSub: "Des chiffres que vous pouvez vérifier. Scénarios Conservateur vs Optimiste.",
+      netYieldWarning: "RENDEMENT NET (et non ROI brut): Nous présentons le rendement net — ce que vous revient réellement.",
+      tabs: {
+        self: "Gestion autonome",
+        revenue: "Partage des revenus",
+        guaranteed: "Paiement garanti"
+      },
+      stats: {
+        yield: "Rendement net estimé",
+        income: "Revenu Net Annuel",
+        breakeven: "Seuil de rentabilité",
+        guaranteedIncome: "Revenu annuel garanti",
+        duration: "Durée du contrat"
+      },
       table: {
         metric: "Indicateur",
         conservative: "Conservateur",
         upside: "Optimiste"
       },
-      freedomTitle: "Liberté totale",
-      freedomDesc: "Gérez votre investissement comme vous le souhaitez.",
-      freedomPoints: ["100% Profit", "Flexible", "Accès total", "DIY"],
-      yieldIncludeTitle: "Le rendement inclut:",
-      yieldInclude: ["Marketing", "Maintenance", "Ménage"],
-      operatingCostsDesc: "* Frais d'exploitation inclus.",
-      appreciationNote: "Note: Plus-value non incluse.",
-      worryFreeTitle: "Sans souci",
-      includedTitle: "Inclus",
-      included: ["Marketing", "Ménage", "Piscine", "Charges", "Repairs"],
-      responsibilitiesTitle: "Vos charges",
-      responsibilities: ["Taxe", "Assurance", "Profit"],
-      trustTitle: "Confiance",
-      trustSub: "Transparence.",
+      worryFreeTitle: "Revenu fixe, sans souci",
+      includedTitle: "Inclus (nous payons)",
+      included: [
+        "Tous les frais de marketing & de réservation",
+        "Housekeeping quotidien & personnel",
+        "Entretien piscine & jardin",
+        "Charges (Eau, Électricité, WiFi)",
+        "Petites réparations & maintenance"
+      ],
+      responsibilitiesTitle: "Vos responsabilités",
+      responsibilities: [
+        "Taxe foncière annuelle (~€100)",
+        "Assurance du bâtiment (~€250)",
+        "Profiter de votre revenu passif"
+      ],
+      freedomTitle: "Liberté financière complète",
+      freedomDesc: "Avec l'option de gestion autonome, vous conservez 100% des revenus. Vous êtes responsable du marketing, de la communication avec les voyageurs et du paiement direct des salaires du personnel.",
+      freedomPoints: ["Revenu", "Tarification", "Contrôle", "Marketing"],
+      yieldIncludeTitle: "* Que comprend le « Rendement net estimé »?",
+      yieldInclude: ["Frais OTA (18%)", "Coûts d'exploitation", "Frais de gestion (20% du bénéfice d'exploitation)"],
+      operatingCostsDesc: "Les coûts d'exploitation comprennent: les charges, le ménage, l'entretien de la piscine & le jardin, les petites réparations et l'assistance aux voyageurs.",
+      appreciationNote: "Le rendement total inclut une hypothèse conservatrice d'appréciation du foncier (11%).",
+      trustTitle: "Confiance, juridique & processus d’achat",
+      trustSub: "Étapes claires, documentation transparente et accompagnement de bout en bout pour les acheteurs internationaux.",
       trustCards: [
-        { title: "Légal", desc: "Notaire.", points: ["Leasehold", "Notaire", "Diligence"] },
-        { title: "Processus", desc: "Achat.", points: ["Dossier", "Appel", "Remise"] },
-        { title: "Sécurité", desc: "Sûr.", points: ["Certifié", "Escrow", "Support"] }
+        {
+          title: "Juridique & notaire",
+          desc: "Nous vous guidons tout au long du processus juridique, avec une documentation claire and un soutien notarial.",
+          points: ["Propriété en pleine propriété (Freehold)", "Soutien d'un notaire certifié pour les contrats and les étapes officielles authentifiés", "Dossier de diligence raisonnable partagé avant la signature"]
+        },
+        {
+          title: "Calendrier de construction",
+          desc: "Des jalons transparents pour que vous sachiez ce qui se passe and quand.",
+          points: ["Préparation du site & gros œuvre", "Fluides & finitions intérieures", "Inspection finale & remise des clés"],
+          note: "Jalons complets partagés nell'Investment Deck."
+        },
+        {
+          title: "Processus étape par étape",
+          desc: "Un parcours simple, de l’Investment Deck à la remise des clés.",
+          points: ["Demander l’Investment Deck", "Appel de stratégie privé", "Réservation & remise des clés"]
+        }
       ]
     },
     availableVillas: {
-      heroTitle: "Villas disponibles",
-      heroSub: "Vue mer.",
-      masterPlanTitle: "Plan",
-      masterPlanSub: "Lage.",
-      galleryTitle: "Galerie",
-      floorPlansTitle: "Plans",
-      groundFloor: "Rez",
-      firstFloor: "1er",
-      hotspotNote: "Click",
-      viewFullPlans: "Vollbild",
-      specsTitle: "Details",
-      specs: ["140 m²", "32 m²", "2 SZ", "Durable", "Cuisine", "Starlink", "Nature", "Parking", "Filter"]
+      heroTitle: "Villas Disponibles",
+      heroSub: "Découvrez nos villas avec vue sur la mer à Lombok. Conçues pour un art de vivre indoor-outdoor parfaitement fluide entre intérieur et extérieur.",
+      masterPlanTitle: "Plan d’ensemble",
+      masterPlanSub: "Visualisez l’emplacement des 2 villas de luxe restantes au sein de notre domaine privé.",
+      galleryTitle: "Galerie visuelle",
+      floorPlansTitle: "Plans d’Étage",
+      groundFloor: "Rez-de-chaussée",
+      firstFloor: "Premier Étage",
+      hotspotNote: "Cliquez sur les zones surlignées pour voir le design",
+      viewFullPlans: "Voir les plans en grand",
+      specsTitle: "Détails Techniques",
+      specs: [
+        "Surface totale 140 m²",
+        "32 m² de terrasse et piscine",
+        "2 chambres (salles de bains attenantes)",
+        "Construction durable",
+        "Cuisine entièrement équipée",
+        "Internet haut débit (Starlink)",
+        "Matériaux naturels locaux",
+        "Stationnement privé",
+        "Système de filtration d'eau"
+      ]
     },
     whyLombok: {
       heroTitle: "Pourquoi Lombok?",
-      heroSub: "Après Bali.",
-      priorityDestination: "Bali il y a 20 ans.",
+      heroSub: "Au-delà de Bali: la nouvelle frontière du tourisme de luxe et de l'immobilier à haut rendement en Indonésie.",
+      priorityDestination: "Le “Bali d’il y a 20 ans”, avec des infrastructures dès le premier jour.",
       source: "Source",
-      viewModel: "Modèle",
-      requestBrochure: "Brochure",
-      baliComparison: "Comparaison",
-      baliDesc1: "Exclusif.",
-      baliDesc2: "Mandalika.",
-      mattersTitle: "Importance:",
-      mattersDesc: "Priorité.",
-      mattersCards: [{ title: "Accès", desc: "Aéroport." }, { title: "Visibilité", desc: "Events." }, { title: "Long terme", desc: "Public." }],
-      institutionalTitle: "Support",
-      institutionalDesc: "Mandalika.",
-      institutionalQuote: "10 Balis.",
-      institutionalPoints: ["Infrastructures", "Super Priority", "ITDC"],
-      connectivityTitle: "Connect",
-      connectivityDesc: "Direct.",
-      trendingTitle: "Trend",
-      trendingDesc: "Top.",
-      visitTitle: "Visiter",
-      visitSub: "Joyaux.",
-      spots: { rinjani: { title: "Rinjani", desc: "Volcan." }, adventure: { title: "Sport", desc: "Action." }, snorkeling: { title: "Plongée", desc: "Récifs." }, pinkBeach: { title: "Rose", desc: "Plage." }, riceFields: { title: "Riz", desc: "Culture." }, waterfalls: { title: "Eau", desc: "Jungle." } },
-      surfTitle: "Surf",
-      surfDesc: "Weltklasse.",
-      surfPoints: ["Are Guling", "Desert", "Gerupuk", "Mawi"],
-      authenticTitle: "Authentique,",
-      authenticHighlight: "Confort",
-      authenticDesc: "Simple."
-    },
-    footer: { rights: "Droits.", disclaimer: "Investissez.", privacy: "Confidentialité", terms: "AGB", contact: "Contact" }
-  },
-  NL: {
-    nav: {
-      home: "Home",
-      whyLombok: "Waarom Lombok",
-      investment: "Investering",
-      availableVillas: "Beschikbare villa's",
-      contact: "Privégesprek",
-      cta: "Plan een privégesprek (in het Engels)"
-    },
-    home: {
-      heroTitle: "Luxe wonen, verhoogde rendementen",
-      heroSub: "Investeer in Lomboks meest exclusieve villa's met oceaanzicht. Een toevluchtsoord van modern design en duurzame luxe in Indonesië's volgende grote bestemming.",
-      requestBrochure: "Vraag de volledige brochure & ROI-details aan",
-      villasTitle: "Moderne tropische villa's ontworpen voor waarde op lange termijn",
-      villasDesc: "Luxe tropische villa's ontworpen voor privacy, duurzaamheid en sterke verhuurmogelijkheden.",
-      keyFeatures: "Caratteristiche (Features):",
-      featuresList: [
-        "2-slaapkamer villa’s met en-suite badkamers",
-        "Privé infinity pool",
-        "Open leefruimte met westerse keuken",
-        "Volledige privacy (vrijstaande villa’s)",
-        "Hoogwaardige natuurlijke materialen",
-        "Ontworpen voor efficiënt beheer en een uitstekende gastervaring"
-      ],
-      amenities: "Services (Amenities):",
-      amenitiesList: [
-        "Café & lounge met oceaanzicht (hoogwaardige ontbijtjes en lichte lunches)",
-        "Privéparkeerplaats bij elke villa",
-        "Volledig landgoedbeheer",
-        "24/7 Beveiliging"
-      ],
-      livingArea: "Woonoppervlakte",
-      deck: "Terras",
-      price: "Prijs",
-      paymentScheduleNote: "Het betalingsschema en de contractvoorwaarden vindt u in het Investment Deck.",
-      floorPlan: "Plattegrond",
-      viewZoom: "Zoom",
-      investmentTitle: "Waarom deze investering uniek is",
-      uniqueFeatures: [
-        { title: "Sterke waardestijging van kapita", desc: "Vroeg instappen in een snelgroeiende markt." },
-        { title: "Flexibele eigendoms", desc: "Zelf beheren of Winstdeling." },
-        { title: "Juridische", desc: "Indonesische notaris." },
-        { title: "Beperkte", desc: "Nog slechts 2 villa’s." }
-      ],
-      strategiesTitle: "Investeringsstrategieën",
-      strategiesDesc: "Flexibele eigendomsmodellen ontworpen om aan uw financiële doelen te voldoen.",
-      roiSnapshot: "ROI-overzicht",
-      upsideScenario: "Upside-scenario",
-      seeFullModel: "Bekijk het volledige model",
-      remainingVillas: "NOG SLECHTS 2 VILLA'S BESCHIKBAAR",
-      formTitle: "Vraag het Investment Deck aan",
-      formSub: "Ontvang het Investment Deck met gedetailleerde ROI-scenario’s en plattegronden via e-mail of WhatsApp.",
-      formName: "Volledige naam",
-      formWhatsApp: "Voorkeurscontactmethode",
-      formSubmit: "Stuur mij het Investment Deck",
-      formSuccess: "Succes!",
-      formSuccessDesc: "We sturen u het investment deck binnenkort toe.",
-    },
-    investment: {
-      heroTitle: "Investeringsstrategieën",
-      heroSub: "Flexibele eigendomsmodellen ontworpen om aan uw financiële doelen en lifestylebehoeften te voldoen.",
-      tabs: {
-        self: "Zelf beheren",
-        revenue: "Winstdeling",
-        guaranteed: "Gegarandeerd"
-      },
-      strategies: [
-        {
-          title: "Zelf beheren",
-          tag: "Maximale controle",
-          profit: "100%",
-          profitLabel: "van de winst",
-          desc: "U bezit de villa en beheert alles zelf. Ideaal als u een vakantiewoning wilt die u ook privé kunt verhuren.",
-          points: ["Volledige gebruiksrechten", "Beheer uw eigen prijzen", "Stel uw eigen boekingsregels in"]
-        },
-        {
-          title: "Winstdeling",
-          tag: "Passief inkomen",
-          profit: "80/20",
-          profitLabel: "Verdeling",
-          desc: "Wij verzorgen marketing, gasten en onderhoud. U ontvangt 80% van de verhuurwinst. Volledig hands-off.",
-          points: ["Professioneel beheer", "Wereldwijde marketing", "Gebruik uw villa wanneer u maar wilt"]
-        },
-        {
-          title: "Gegarandeerde uitbetaling",
-          tag: "Voorspelbare cashflow",
-          profit: "€20.000",
-          profitLabel: "/ Jaar",
-          desc: "Vast inkomen, gegarandeerd gedurende de eerste 3 jaar—ongeacht de bezettingsgraad. Wij dragen het bezettingsrisico.",
-          points: ["Bankwaardig vast inkomen", "Routineonderhoud inbegrepen", "3-jarig contract"],
-          slotLeft: "NOG SLECHTS 1 SLOT BESCHIKBAAR"
-        }
-      ],
-      roiTitle: "ROI & Cashflow scenario's",
-      roiSub: "Cijfers die u kunt verifiëren. Conservatief vs Upside-scenario's.",
-      netYieldWarning: "NET YIELD (NOT GROSS ROI): Wij tonen het nettorendement—wat u daadwerkelijk overhoudt.",
-      stats: {
-        yield: "Verwachte nettorendement *",
-        income: "Jaarlijks netto-inkomen",
-        breakeven: "Break-even punt",
-        guaranteedIncome: "Gegarandeerd jaarlijks inkomen",
-        duration: "Contractduur"
-      },
-      table: {
-        metric: "Meting",
-        conservative: "Conservatief",
-        upside: "Upside"
-      },
-      freedomTitle: "Volledige vrijheid",
-      freedomDesc: "Beheer uw investering op uw eigen manier.",
-      freedomPoints: ["100% Winst", "Flexibel", "Volledige Toegang", "DIY"],
-      yieldIncludeTitle: "Rendement is inclusief:",
-      yieldInclude: ["Marketing", "Onderhoud", "Schoonmaak"],
-      operatingCostsDesc: "* Operationele kosten inclusief beheerkosten.",
-      appreciationNote: "Opmerking: Waardestijging niet inbegrepen.",
-      worryFreeTitle: "Vast inkomen, met volledig beheer",
-      includedTitle: "Inbegrepen (wij betalen):",
-      included: [
-        "Alle marketing- & boekingskosten",
-        "Dagelijkse housekeeping & personeel",
-        "Onderhoud van zwembad & tuin",
-        "Nutsvoorzieningen",
-        "Kleine herstellingen"
-      ],
-      responsibilitiesTitle: "Uw verantwoordelijkheden:",
-      responsibilities: [
-        "Jaarlijkse onroerendezaakbelasting (~€100)",
-        "Opstalverzekering (~€250)",
-        "Genieten van uw passieve inkomen"
-      ],
-      trustTitle: "Vertrouwen, juridisch & aankoopproces",
-      trustSub: "Duidelijke stappen, transparante documentatie en end-to-end begeleiding voor internationale kopers.",
-      trustCards: [
-        {
-          title: "Juridisch & Notaris",
-          desc: "Wij begeleiden u door het juridische proces met duidelijke documentatie en notariële ondersteuning.",
-          points: ["Leasehold/HGB-eigendom", "Gecertificeerde notariële ondersteuning", "Due diligence-map"]
-        },
-        {
-          title: "Aankoopproces",
-          desc: "Een eenvoudig, begeleid proces van eerste aanvraag tot sleuteloverdracht.",
-          points: ["Vraag Investment Deck aan", "Reserveer uw villa", "Notariële overdracht"]
-        },
-        {
-          title: "Begeleiding",
-          desc: "Persoonlijk contact.",
-          points: ["Lokaal", "Support", "Beheer"]
-        }
-      ]
-    },
-    availableVillas: {
-      heroTitle: "Beschikbare villa's",
-      heroSub: "Ontdek onze villa's met oceaanzicht.",
-      masterPlanTitle: "Masterplan",
-      masterPlanSub: "Bekijk de locatie van de resterende villa's.",
-      galleryTitle: "Visuele galerij",
-      floorPlansTitle: "Plattegronden",
-      groundFloor: "Begane grond",
-      firstFloor: "Eerste verdieping",
-      hotspotNote: "Klik op de gemarkeerde gebieden",
-      viewFullPlans: "Bekijk volledige plannen",
-      specsTitle: "Technische details",
-      specs: ["140 m² Oppervlakte", "32 m² Terras", "2 Slaapkamers", "Duurzaam", "Keuken", "Starlink", "Natuurlijke materialen", "Parkeren", "Waterfiltratie"]
-    },
-    whyLombok: {
-      heroTitle: "Waarom Lombok?",
-      heroSub: "Verder dan Bali.",
-      priorityDestination: "Het 'Bali van 20 jaar geleden'.",
-      source: "Bron",
-      viewModel: "Bekijk model",
-      requestBrochure: "Vraag brochure aan",
-      baliComparison: "De vergelijking met Bali",
-      baliDesc1: "Exclusieve schoonheid.",
-      baliDesc2: "Overheidsaandacht.",
-      mattersTitle: "Waarom dit belangrijk is:",
-      mattersDesc: "Nationale prioriteit.",
+      viewModel: "Voir le modèle d’investissement",
+      requestBrochure: "Demander la brochure",
+      baliComparison: "La comparaison avec Bali",
+      baliDesc1: "Bali est devenue une destination de masse. Lombok offre la même beauté tropicale, mais avec une sensation d'espace, d'exclusivité et une nature intacte.",
+      baliDesc2: "Avec le nouveau circuit de Mandalika et le statut de « Destination Super Prioritaire », Lombok bénéficie d'une attention gouvernementale sans précédent.",
+      mattersTitle: "Pourquoi c'est important pour les investisseurs:",
+      mattersDesc: "Lombok n'est plus un secret, c'est une priorité nationale.",
       mattersCards: [
-        { title: "Betere toegang", desc: "Internationale luchthaven." },
-        { title: "Zichtbaarheid", desc: "Internationale evenementen." },
-        { title: "Lange termijn", desc: "Publieke investeringen." }
+        {
+          title: "Meilleur accès",
+          desc: "L'aéroport international et les nouvelles routes réduisent les frictions liées au voyage."
+        },
+        {
+          title: "Tourisme de luxe",
+          desc: "Le gouvernement cible les voyageurs à haute contribution, protégeant ainsi la valeur des actifs."
+        },
+        {
+          title: "Positionnement à long terme",
+          desc: "Les investissements publics massifs sont des signaux clairs de croissance future."
+        }
       ],
-      institutionalTitle: "Massale institutionele steun",
-      institutionalDesc: "Strategische bestemming.",
-      institutionalQuote: "'10 Nieuwe Bali's'.",
-      institutionalPoints: ["Infrastructuur", "Super Prioriteit", "ITDC"],
-      connectivityTitle: "Connectiviteit",
-      connectivityDesc: "Directe vluchten.",
-      trendingTitle: "Trending bestemming",
-      trendingDesc: "Topbestemming.",
-      visitTitle: "Wat te bezoeken",
-      visitSub: "Verborgen juweeltjes.",
+      institutionalTitle: "Un soutien institutionnel massif",
+      institutionalDesc: "Lombok fait partie des « 10 nouveaux Bali », une initiative nationale visant à reproduire le succès de Bali tout en évitant le surtourisme.",
+      institutionalQuote: "« Nous construisons des infrastructures de classe mondiale pour soutenir une croissance durable à Lombok. »",
+      institutionalPoints: [
+        "Infrastructures touristiques soutenues par l’État",
+        "Une politique nationale de développement des destinations",
+        "Investissements ITDC dans la zone de Mandalika"
+      ],
+      connectivityTitle: "Connectivité",
+      connectivityDesc: "Vols directs depuis Singapour, l'Australie et les hubs indonésiens majeurs.",
+      trendingTitle: "Destination tendance",
+      trendingDesc: "Nommée parmi les meilleures destinations par TripAdvisor et Lonely Planet.",
+      visitTitle: "Que visiter",
+      visitSub: "Découvrez les joyaux cachés de l'île.",
       spots: {
-        rinjani: { title: "Rinjani", desc: "Vulkaan." },
-        adventure: { title: "Avontuur", desc: "Sport." },
-        snorkeling: { title: "Snorkelen", desc: "Riffen." },
-        pinkBeach: { title: "Pink Beach", desc: "Uniek." },
-        riceFields: { title: "Rijstvelden", desc: "Cultuur." },
-        waterfalls: { title: "Watervallen", desc: "Jungle." }
+        rinjani: {
+          title: "Mont Rinjani",
+          desc: "Le deuxième plus haut volcan d'Indonésie, offrant des randonnées épiques."
+        },
+        adventure: {
+          title: "Aventure & Sports",
+          desc: "Parapente, motocross et randonnées hors des sentiers battus."
+        },
+        snorkeling: {
+          title: "Snorkeling & Plongée",
+          desc: "Snorkeling en eau claire avec une vie marine vibrante et des récifs intacts."
+        },
+        pinkBeach: {
+          title: "Plage rose",
+          desc: "L'une des rares plages au sable rose naturel au monde."
+        },
+        riceFields: {
+          title: "Rizières de Tetebatu",
+          desc: "Paysages verdoyants et culture locale authentique."
+        },
+        waterfalls: {
+          title: "Cascades",
+          desc: "Des chutes d'eau spectaculaires cachées dans la jungle tropicale."
+        }
       },
-      surfTitle: "Surfen",
-      surfDesc: "Wereldklasse.",
-      surfPoints: ["Are Guling", "Desert Point", "Gerupuk", "Mawi"],
-      authenticTitle: "Authentiek,",
-      authenticHighlight: "modern comfort",
-      authenticDesc: "Authentiek en eenvoudig."
+      surfTitle: "Spots de surf de classe mondiale",
+      surfDesc: "Lombok est célèbre pour ses vagues régulières et ses spots moins fréquentés que Bali.",
+      surfPoints: [
+        "Are Guling (notre baie)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
+      authenticTitle: "Vie insulaire authentique,",
+      authenticHighlight: "confort moderne sans effort",
+      authenticDesc: "Lombok est authentique, tout en restant simple pour les voyageurs internationaux. La culture sasak et la vie quotidienne de l'île sont visibles et vécues. Rien ne paraît mis en scène. En parallèle, les voyageurs trouvent tout ce qu'il faut pour un séjour fluide : restauration de qualité, services modernes et un écosystème touristique bien structuré."
     },
-    footer: { rights: "Alle rechten voorbehouden.", disclaimer: "Investeer verantwoord.", privacy: "Privacybeleid", terms: "Voorwaarden", contact: "Contact" }
+    footer: {
+      rights: "Tous droits réservés.",
+      disclaimer: "Investissez de manière responsable. Les performances passées ne préjugent pas des résultats futurs.",
+      privacy: "Politique de confidentialité",
+      terms: "Conditions d'utilisation",
+      contact: "Contact",
+    }
   }
 };
 
-interface LanguageContextType {
+type LanguageContextType = {
   lang: Language;
   setLang: (lang: Language) => void;
-  t: typeof translations.EN;
-}
+  t: typeof translations['EN'];
+};
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Language>(() => {
     if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('lang');
-      return (saved as Language) || 'EN';
+      return (localStorage.getItem('language') as Language) || 'EN';
     }
     return 'EN';
   });
 
   useEffect(() => {
-    localStorage.setItem('lang', lang);
-    document.documentElement.lang = lang.toLowerCase();
+    localStorage.setItem('language', lang);
   }, [lang]);
 
   const value = {
     lang,
     setLang,
-    t: translations[lang] || translations.EN
+    t: translations[lang],
   };
 
   return (
