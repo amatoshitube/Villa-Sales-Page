@@ -14,7 +14,7 @@ export const translations = {
     },
     home: {
       heroTitle: "Luxury Living, Elevated Returns",
-      heroSub: "Invest in Lombok's most exclusive ocean-view villas. A sanctuary of modern design and sustainable luxury in Indonesia's next major destination.",
+      heroSub: "Prime Ocean View | High-Yield Returns | Fully Managed",
       heroCTA: "View Investment Deck",
       heroFeatures: [
         "13% Estimated Net Yield",
@@ -27,7 +27,52 @@ export const translations = {
         { label: "Villas Remaining", value: "2" },
         { label: "Construction Progress", value: "70%" },
         { label: "Distance to Beach", value: "500m" }
-      ]
+      ],
+      villasTitle: "Modern Tropical Villas Designed for Long-Term Value",
+      villasDesc: "Luxury tropical villas designed for privacy, durability and strong rental appeal.",
+      keyFeatures: "Key Features:",
+      featuresList: [
+        "High-yield rental potential",
+        "Prime location with ocean views",
+        "Sustainable architectural design",
+        "Full property management"
+      ],
+      amenities: "Amenities:",
+      amenitiesList: [
+        "Private infinity pool",
+        "Modern designer kitchen",
+        "Smart home features",
+        "Tropical landscaping"
+      ],
+      livingArea: "Living Area",
+      deck: "Pool & Deck",
+      price: "Investment From",
+      paymentScheduleNote: "Flexible payment schedule based on construction milestones.",
+      floorPlan: "Floor Plan",
+      viewZoom: "Click to enlarge",
+      investmentTitle: "A Unique Investment Opportunity",
+      uniqueFeatures: [
+        { title: "High Appreciation", desc: "Lombok land values are growing at 11-15% annually." },
+        { title: "Strong Yields", desc: "Estimated net yields of 13% based on conservative occupancy." },
+        { title: "Legal Security", desc: "Full legal support and transparent ownership structures." },
+        { title: "Sustainability", desc: "Built with eco-friendly materials and energy-efficient systems." }
+      ],
+      requestBrochure: "Request Brochure",
+      strategiesTitle: "Investment Strategies",
+      strategiesDesc: "Choose the model that best fits your financial goals.",
+      roiSnapshot: "ROI Snapshot",
+      upsideScenario: "Optimistic Scenario",
+      seeFullModel: "See Full Model",
+      remainingVillas: "Only 2 Villas Remaining",
+      formTitle: "Start Your Investment Journey",
+      formSub: "Fill out the form below to receive the full investment deck and schedule a private call.",
+      formName: "Full Name",
+      formWhatsApp: "Preferred Contact Method",
+      formEmail: "Email Address",
+      formPhone: "Phone Number",
+      formSubmit: "Submit Request",
+      formSuccess: "Request Sent",
+      formSuccessDesc: "We will contact you shortly with the investment details."
     },
     investment: {
       heroTitle: "Investment Strategies",
@@ -243,7 +288,7 @@ export const translations = {
     },
     home: {
       heroTitle: "Luxuriöses Wohnen, Erstklassige Renditen",
-      heroSub: "Investieren Sie in Lomboks exklusivste Villen mit Meerblick. Ein Heiligtum modernen Designs und nachhaltigen Luxus in Indonesiens nächstem großen Reiseziel.",
+      heroSub: "Meerblick pur | Hohe Renditen | Vollständig verwaltet",
       heroCTA: "Investment-Deck ansehen",
       heroFeatures: [
         "13% Erwartete Nettorendite",
@@ -256,7 +301,52 @@ export const translations = {
         { label: "Verbleibende Villen", value: "2" },
         { label: "Baufortschritt", value: "70%" },
         { label: "Entfernung zum Strand", value: "500m" }
-      ]
+      ],
+      villasTitle: "Moderne tropische Villen für langfristigen Wert",
+      villasDesc: "Luxuriöse tropische Villen, entworfen für Privatsphäre, Langlebigkeit und hohe Mietattraktivität.",
+      keyFeatures: "Hauptmerkmale:",
+      featuresList: [
+        "Hohes Mietrenditepotenzial",
+        "Erstklassige Lage mit Meerblick",
+        "Nachhaltiges architektonisches Design",
+        "Vollständiges Immobilienmanagement"
+      ],
+      amenities: "Annehmlichkeiten:",
+      amenitiesList: [
+        "Privater Infinity-Pool",
+        "Moderne Designerküche",
+        "Smart-Home-Funktionen",
+        "Tropische Landschaftsgestaltung"
+      ],
+      livingArea: "Wohnfläche",
+      deck: "Pool & Deck",
+      price: "Investment ab",
+      paymentScheduleNote: "Flexibler Zahlungsplan basierend auf Baufortschrittsmeilensteinen.",
+      floorPlan: "Grundriss",
+      viewZoom: "Klicken zum Vergrößern",
+      investmentTitle: "Eine einzigartige Investmentmöglichkeit",
+      uniqueFeatures: [
+        { title: "Hohe Wertsteigerung", desc: "Die Grundstückswerte auf Lombok wachsen jährlich um 11-15%." },
+        { title: "Starke Renditen", desc: "Geschätzte Nettorenditen von 13% basierend auf konservativer Belegung." },
+        { title: "Rechtliche Sicherheit", desc: "Volle rechtliche Unterstützung und transparente Eigentumsstrukturen." },
+        { title: "Nachhaltigkeit", desc: "Gebaut mit umweltfreundlichen Materialien und energieeffizienten Systemen." }
+      ],
+      requestBrochure: "Broschüre anfordern",
+      strategiesTitle: "Investment-Strategien",
+      strategiesDesc: "Wählen Sie das Modell, das am besten zu Ihren finanziellen Zielen passt.",
+      roiSnapshot: "ROI-Snapshot",
+      upsideScenario: "Optimistisches Szenario",
+      seeFullModel: "Vollständiges Modell ansehen",
+      remainingVillas: "Nur noch 2 Villen verfügbar",
+      formTitle: "Starten Sie Ihre Investmentreise",
+      formSub: "Füllen Sie das untenstehende Formular aus, um das vollständige Investment-Deck zu erhalten und ein privates Gespräch zu vereinbaren.",
+      formName: "Vollständiger Name",
+      formWhatsApp: "Bevorzugte Kontaktmethode",
+      formEmail: "E-Mail-Adresse",
+      formPhone: "Telefonnummer",
+      formSubmit: "Anfrage absenden",
+      formSuccess: "Anfrage gesendet",
+      formSuccessDesc: "Wir werden Sie in Kürze mit den Investmentdetails kontaktieren."
     },
     investment: {
       heroTitle: "Investment-Strategien",
@@ -397,7 +487,7 @@ export const translations = {
           desc: "Die Regierung zielt auf zahlungskräftige Reisende ab und schützt so die Asset-Werte."
         },
         {
-          title: "Langfristige Positionierung",
+          title: "Long-term Positioning",
           desc: "Massive öffentliche Investitionen sind klare Signale für zukünftiges Wachstum."
         }
       ],
@@ -472,7 +562,7 @@ export const translations = {
     },
     home: {
       heroTitle: "Art de vivre exclusif, Rendements élevés",
-      heroSub: "Investissez dans les villas avec vue sur la mer les plus exclusives de Lombok. Un sanctuaire de design moderne et de luxe durable dans la prochaine destination phare d'Indonésie.",
+      heroSub: "Vue Océan | Rendements élevés | Gestion complète",
       heroCTA: "Recevoir la brochure complète & les détails du ROI",
       heroFeatures: [
         "Rendement net estimé à 13%",
@@ -485,7 +575,52 @@ export const translations = {
         { label: "Villas restantes", value: "2" },
         { label: "Avancement des travaux", value: "70%" },
         { label: "Distance de la plage", value: "500 m" }
-      ]
+      ],
+      villasTitle: "Villas tropicales modernes conçues pour une valeur à long terme",
+      villasDesc: "Villas tropicales de luxe conçues pour l'intimité, la durabilité and un fort attrait locatif.",
+      keyFeatures: "Caractéristiques clés:",
+      featuresList: [
+        "Potentiel de rendement locatif élevé",
+        "Emplacement de choix avec vue sur l'océan",
+        "Design architectural durable",
+        "Gestion immobilière complète"
+      ],
+      amenities: "Équipements:",
+      amenitiesList: [
+        "Piscine à débordement privée",
+        "Cuisine design moderne",
+        "Fonctionnalités de maison intelligente",
+        "Aménagement paysager tropical"
+      ],
+      livingArea: "Surface habitable",
+      deck: "Piscine & Terrasse",
+      price: "Investissement à partir de",
+      paymentScheduleNote: "Calendrier de paiement flexible basé sur les jalons de construction.",
+      floorPlan: "Plan d'étage",
+      viewZoom: "Cliquez pour agrandir",
+      investmentTitle: "Une opportunité d'investissement unique",
+      uniqueFeatures: [
+        { title: "Forte appréciation", desc: "La valeur des terrains à Lombok croît de 11 à 15% par an." },
+        { title: "Rendements élevés", desc: "Rendements nets estimés à 13% basés sur une occupation conservatrice." },
+        { title: "Sécurité juridique", desc: "Accompagnement juridique complet and structures de propriété transparentes." },
+        { title: "Durabilité", desc: "Construit avec des matériaux respectueux de l'environnement and des systèmes économes en énergie." }
+      ],
+      requestBrochure: "Demander la brochure",
+      strategiesTitle: "Stratégies d'investissement",
+      strategiesDesc: "Choisissez le modèle qui correspond le mieux à vos objectifs financiers.",
+      roiSnapshot: "Aperçu du ROI",
+      upsideScenario: "Scénario optimiste",
+      seeFullModel: "Voir le modèle complet",
+      remainingVillas: "Plus que 2 villas disponibles",
+      formTitle: "Commencez votre parcours d'investissement",
+      formSub: "Remplissez le formulaire ci-dessous pour recevoir le dossier d'investissement complet and programmer un appel privé.",
+      formName: "Nom complet",
+      formWhatsApp: "Méthode de contact préférée",
+      formEmail: "Adresse e-mail",
+      formPhone: "Numéro de téléphone",
+      formSubmit: "Envoyer la demande",
+      formSuccess: "Demande envoyée",
+      formSuccessDesc: "Nous vous contacterons prochainement avec les détails de l'investissement."
     },
     investment: {
       heroTitle: "Stratégies d’investissement",
@@ -564,14 +699,14 @@ export const translations = {
       trustCards: [
         {
           title: "Juridique & notaire",
-          desc: "Nous vous guidons tout au long du processus juridique, avec une documentation claire and un soutien notarial.",
-          points: ["Propriété en pleine propriété (Freehold)", "Soutien d'un notaire certifié pour les contrats and les étapes officielles authentifiés", "Dossier de diligence raisonnable partagé avant la signature"]
+          desc: "Nous vous guidons tout au long du processus juridique, avec une documentation claire et un soutien notarial.",
+          points: ["Propriété Bail emphytéotique (Leasehold) / HGB", "Soutien d'un notaire certifié pour les contrats et les étapes officielles authentifiées", "Dossier de diligence raisonnable partagé avant la signature"]
         },
         {
           title: "Calendrier de construction",
-          desc: "Des jalons transparents pour que vous sachiez ce qui se passe and quand.",
+          desc: "Des jalons transparents pour que vous sachiez ce qui se passe et quand.",
           points: ["Préparation du site & gros œuvre", "Fluides & finitions intérieures", "Inspection finale & remise des clés"],
-          note: "Jalons complets partagés nell'Investment Deck."
+          note: "Jalons complets partagés dans l'Investment Deck."
         },
         {
           title: "Processus étape par étape",
@@ -671,7 +806,7 @@ export const translations = {
         }
       },
       surfTitle: "Spots de surf de classe mondiale",
-      surfDesc: "Lombok est célèbre pour ses vagues régulières et ses spots moins fréquentés que Bali.",
+      surfDesc: "Lombok is famous for its consistent waves and fewer crowds than Bali.",
       surfPoints: [
         "Are Guling (notre baie)",
         "Desert Point (Banko-Banko)",
