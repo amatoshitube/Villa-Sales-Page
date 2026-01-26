@@ -149,27 +149,79 @@ export const translations = {
     whyLombok: {
       heroTitle: "Why Lombok?",
       heroSub: "Beyond Bali: The next frontier for luxury tourism and high-yield real estate in Indonesia.",
-      stats: [
-        { label: "Tourism Growth", value: "+25%", sub: "Year over Year" },
-        { label: "New International Airport", value: "20 min", sub: "From Project" },
-        { label: "Land Appreciation", value: "11-15%", sub: "Annual Average" }
-      ],
-      reasons: [
+      priorityDestination: "The 'Bali of 20 years ago', with infrastructure from day one.",
+      source: "Source",
+      viewModel: "View Investment Model",
+      requestBrochure: "Request Brochure",
+      baliComparison: "The Bali Comparison",
+      baliDesc1: "Bali has become a mass destination. Lombok offers the same tropical beauty, but with a sense of space, exclusivity and untouched nature.",
+      baliDesc2: "With the new Mandalika circuit and 'Super Priority Destination' status, Lombok is receiving unprecedented government attention.",
+      mattersTitle: "Why this matters for investors:",
+      mattersDesc: "Lombok is no longer a secret, it's a national priority.",
+      mattersCards: [
         {
-          title: "The Moto GP Effect",
-          desc: "The new Mandalika International Circuit has put Lombok on the world stage, driving infrastructure and high-end tourism."
+          title: "Better Access",
+          desc: "The international airport and new roads reduce travel frictions."
         },
         {
-          title: "Infrastructure Boom",
-          desc: "New roads, international schools, and a modern airport make Lombok ready for long-term growth."
+          title: "Luxury Tourism",
+          desc: "The government targets high-spending travelers, protecting asset values."
         },
         {
-          title: "Untouched Beauty",
-          desc: "Are Guling Bay — known for its laid-back beach days and seasonal surfing."
+          title: "Long-term Positioning",
+          desc: "Massive public investments are clear signals for future growth."
         }
       ],
+      institutionalTitle: "Massive Institutional Support",
+      institutionalDesc: "Lombok is part of the '10 New Balis', a national initiative to replicate Bali's success while avoiding overtourism.",
+      institutionalQuote: "'We are building world-class infrastructure to support sustainable growth in Lombok.'",
+      institutionalPoints: [
+        "State-supported tourism infrastructure",
+        "A national destination development policy",
+        "ITDC investments in the Mandalika zone"
+      ],
+      connectivityTitle: "Connectivity",
+      connectivityDesc: "Direct flights from Singapore, Australia, and major Indonesian hubs.",
+      trendingTitle: "Trending Destination",
+      trendingDesc: "Named among the top destinations by TripAdvisor and Lonely Planet.",
+      visitTitle: "What to Visit",
+      visitSub: "Discover the hidden gems of the island.",
+      spots: {
+        rinjani: {
+          title: "Mount Rinjani",
+          desc: "The second highest volcano in Indonesia, offering epic trekking."
+        },
+        adventure: {
+          title: "Adventure & Sports",
+          desc: "Paragliding, motocross and off-the-beaten-path hikes."
+        },
+        snorkeling: {
+          title: "Snorkeling & Diving",
+          desc: "Clear water snorkeling with vibrant marine life and untouched reefs."
+        },
+        pinkBeach: {
+          title: "Pink Beach",
+          desc: "One of the few natural pink sand beaches in the world."
+        },
+        riceFields: {
+          title: "Tetebatu Rice Fields",
+          desc: "Verdant landscapes and authentic local culture."
+        },
+        waterfalls: {
+          title: "Waterfalls",
+          desc: "Spectacular waterfalls hidden in the tropical jungle."
+        }
+      },
+      surfTitle: "World-Class Surf Spots",
+      surfDesc: "Lombok is famous for its consistent waves and fewer crowds than Bali.",
+      surfPoints: [
+        "Are Guling (our bay)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
       authenticTitle: "Authentic Island Living,",
-      authenticHighlight: "Modern Comfort",
+      authenticHighlight: "modern comfort",
       authenticDesc: "Lombok is authentic, yet remains simple for international travelers. Sasak culture and daily island life are visible and lived. Nothing feels staged. At the same time, travelers find everything they need for a seamless stay: fine dining, modern services and a well-structured tourism ecosystem."
     },
     footer: {
@@ -257,7 +309,7 @@ export const translations = {
         upside: "Optimistisch"
       },
       worryFreeTitle: "Sorgenfreies Festeinkommen",
-      includedTitle: "Inklusive (Wir zahlen)",
+      includedTitle: "Inclus (Wir zahlen)",
       included: [
         "Alle Marketing- & Buchungsgebühren",
         "Tägliche Reinigung & Personal",
@@ -326,27 +378,79 @@ export const translations = {
     whyLombok: {
       heroTitle: "Warum Lombok?",
       heroSub: "Jenseits von Bali: Die nächste Grenze für Luxustourismus und renditestarke Immobilien in Indonesien.",
-      stats: [
-        { label: "Tourismuswachstum", value: "+25%", sub: "Jahr für Jahr" },
-        { label: "Neuer Int. Flughafen", value: "20 min", sub: "Vom Projekt" },
-        { label: "Wertsteigerung", value: "11-15%", sub: "Jährlicher Durchschnitt" }
-      ],
-      reasons: [
+      priorityDestination: "Das 'Bali von vor 20 Jahren', mit Infrastruktur vom ersten Tag an.",
+      source: "Quelle",
+      viewModel: "Investmentmodell ansehen",
+      requestBrochure: "Broschüre anfordern",
+      baliComparison: "Der Vergleich mit Bali",
+      baliDesc1: "Bali ist zu einem Massenziel geworden. Lombok bietet die gleiche tropische Schönheit, aber mit einem Gefühl von Weite, Exklusivität und unberührter Natur.",
+      baliDesc2: "Mit der neuen Mandalika-Rennstrecke und dem Status als 'Super Priority Destination' genießt Lombok beispiellose staatliche Aufmerksamkeit.",
+      mattersTitle: "Warum das für Investoren wichtig ist:",
+      mattersDesc: "Lombok ist kein Geheimnis mehr, es ist eine nationale Priorität.",
+      mattersCards: [
         {
-          title: "Der Moto GP Effekt",
-          desc: "Die neue Mandalika-Rennstrecke hat Lombok weltweit bekannt gemacht und treibt Infrastruktur und Luxustourismus voran."
+          title: "Besserer Zugang",
+          desc: "Der internationale Flughafen und neue Straßen reduzieren Reiseschwierigkeiten."
         },
         {
-          title: "Infrastruktur-Boom",
-          desc: "Neue Straßen, internationale Schulen und ein moderner Flughafen machen Lombok bereit für langfristiges Wachstum."
+          title: "Luxustourismus",
+          desc: "Die Regierung zielt auf zahlungskräftige Reisende ab und schützt so die Asset-Werte."
         },
         {
-          title: "Unberührte Schönheit",
-          desc: "Are Guling Bay — bekannt für entspannte Strandtage und saisonales Surfen."
+          title: "Langfristige Positionierung",
+          desc: "Massive öffentliche Investitionen sind klare Signale für zukünftiges Wachstum."
         }
       ],
+      institutionalTitle: "Massive institutionelle Unterstützung",
+      institutionalDesc: "Lombok ist Teil der '10 Neuen Balis', einer nationalen Initiative, um Balis Erfolg zu replizieren und gleichzeitig Overtourism zu vermeiden.",
+      institutionalQuote: "'Wir bauen eine erstklassige Infrastruktur auf, um ein nachhaltiges Wachstum in Lombok zu unterstützen.'",
+      institutionalPoints: [
+        "Vom Staat unterstützte Tourismusinfrastruktur",
+        "Eine nationale Destinationsentwicklungsstrategie",
+        "ITDC-Investitionen in der Mandalika-Zone"
+      ],
+      connectivityTitle: "Konnektivität",
+      connectivityDesc: "Direktflüge von Singapur, Australien und großen indonesischen Hubs.",
+      trendingTitle: "Trend-Destination",
+      trendingDesc: "Von TripAdvisor und Lonely Planet zu den Top-Destinationen gewählt.",
+      visitTitle: "Was man besuchen sollte",
+      visitSub: "Entdecken Sie die verborgenen Schätze der Insel.",
+      spots: {
+        rinjani: {
+          title: "Berg Rinjani",
+          desc: "Der zweithöchste Vulkan Indonesiens, der epische Trekkingtouren bietet."
+        },
+        adventure: {
+          title: "Abenteuer & Sport",
+          desc: "Paragliding, Motocross und Wanderungen abseits der ausgetretenen Pfade."
+        },
+        snorkeling: {
+          title: "Schnorcheln & Tauchen",
+          desc: "Schnorcheln in klarem Wasser mit lebendiger Unterwasserwelt und unberührten Riffen."
+        },
+        pinkBeach: {
+          title: "Pink Beach",
+          desc: "Einer der wenigen natürlichen rosa Sandstrände der Welt."
+        },
+        riceFields: {
+          title: "Tetebatu Reisfelder",
+          desc: "Satte grüne Landschaften und authentische lokale Kultur."
+        },
+        waterfalls: {
+          title: "Wasserfälle",
+          desc: "Spektakuläre Wasserfälle, die im tropischen Dschungel versteckt sind."
+        }
+      },
+      surfTitle: "Weltklasse-Surfspots",
+      surfDesc: "Lombok ist berühmt für seine beständigen Wellen und weniger Andrang als auf Bali.",
+      surfPoints: [
+        "Are Guling (unsere Bucht)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
       authenticTitle: "Authentisches Inselleben,",
-      authenticHighlight: "Moderner Komfort",
+      authenticHighlight: "moderner Komfort",
       authenticDesc: "Lombok ist authentisch und bleibt dennoch einfach für internationale Reisende. Die Sasak-Kultur und das tägliche Inselleben sind sichtbar und erlebbar. Nichts wirkt inszeniert. Gleichzeitig finden Reisende alles, was sie für einen reibungslosen Aufenthalt benötigen: exzellente Gastronomie, moderne Dienstleistungen und ein gut strukturiertes Tourismus-Ökosystem."
     },
     footer: {
@@ -503,27 +607,79 @@ export const translations = {
     whyLombok: {
       heroTitle: "Pourquoi Lombok ?",
       heroSub: "Au-delà de Bali : la nouvelle frontière du tourisme de luxe et de l'immobilier à haut rendement en Indonésie.",
-      stats: [
-        { label: "Croissance touristique", value: "+25 %", sub: "Par an" },
-        { label: "Nouvel aéroport int.", value: "20 min", sub: "Du projet" },
-        { label: "Plus-value foncière", value: "11-15 %", sub: "Moyenne annuelle" }
-      ],
-      reasons: [
+      priorityDestination: "Le “Bali d’il y a 20 ans”, avec des infrastructures dès le premier jour.",
+      source: "Source",
+      viewModel: "Voir le modèle d’investissement",
+      requestBrochure: "Demander la brochure",
+      baliComparison: "La comparaison avec Bali",
+      baliDesc1: "Bali est devenue une destination de masse. Lombok offre la même beauté tropicale, mais avec une sensation d'espace, d'exclusivité et une nature intacte.",
+      baliDesc2: "Avec le nouveau circuit de Mandalika et le statut de « Destination Super Prioritaire », Lombok bénéficie d'une attention gouvernementale sans précédent.",
+      mattersTitle: "Pourquoi c'est important pour les investisseurs:",
+      mattersDesc: "Lombok n'est plus un secret, c'est une priorité nationale.",
+      mattersCards: [
         {
-          title: "L'effet Moto GP",
-          desc: "Le nouveau circuit international de Mandalika a placé Lombok sur la scène mondiale, stimulant les infrastructures et le tourisme haut de gamme."
+          title: "Meilleur accès",
+          desc: "L'aéroport international et les nouvelles routes réduisent les frictions liées au voyage."
         },
         {
-          title: "Boom des infrastructures",
-          desc: "De nouvelles routes, des écoles internationales et un aéroport moderne préparent Lombok à une croissance durable."
+          title: "Tourisme de luxe",
+          desc: "Le gouvernement cible les voyageurs à haute contribution, protégeant ainsi la valeur des actifs."
         },
         {
-          title: "Beauté préservée",
-          desc: "Are Guling Bay — connue pour ses journées de détente à la plage et son surf saisonnier"
+          title: "Positionnement à long terme",
+          desc: "Les investissements publics massifs sont des signaux clairs de croissance future."
         }
       ],
+      institutionalTitle: "Un soutien institutionnel massif",
+      institutionalDesc: "Lombok fait partie des « 10 nouveaux Bali », une initiative nationale visant à reproduire le succès de Bali tout en évitant le surtourisme.",
+      institutionalQuote: "« Nous construisons des infrastructures de classe mondiale pour soutenir une croissance durable à Lombok. »",
+      institutionalPoints: [
+        "Infrastructures touristiques soutenues par l’État",
+        "Une politique nationale de développement des destinations",
+        "Investissements ITDC dans la zone de Mandalika"
+      ],
+      connectivityTitle: "Connectivité",
+      connectivityDesc: "Vols directs depuis Singapour, l'Australie et les hubs indonésiens majeurs.",
+      trendingTitle: "Destination tendance",
+      trendingDesc: "Nommée parmi les meilleures destinations par TripAdvisor et Lonely Planet.",
+      visitTitle: "Que visiter",
+      visitSub: "Découvrez les joyaux cachés de l'île.",
+      spots: {
+        rinjani: {
+          title: "Mont Rinjani",
+          desc: "Le deuxième plus haut volcan d'Indonésie, offrant des randonnées épiques."
+        },
+        adventure: {
+          title: "Aventure & Sports",
+          desc: "Parapente, motocross et randonnées hors des sentiers battus."
+        },
+        snorkeling: {
+          title: "Snorkeling & Plongée",
+          desc: "Snorkeling en eau claire avec une vie marine vibrante et des récifs intacts."
+        },
+        pinkBeach: {
+          title: "Plage rose",
+          desc: "L'une des rares plages au sable rose naturel au monde."
+        },
+        riceFields: {
+          title: "Rizières de Tetebatu",
+          desc: "Paysages verdoyants et culture locale authentique."
+        },
+        waterfalls: {
+          title: "Cascades",
+          desc: "Des chutes d'eau spectaculaires cachées dans la jungle tropicale."
+        }
+      },
+      surfTitle: "Spots de surf de classe mondiale",
+      surfDesc: "Lombok est célèbre pour ses vagues régulières et ses spots moins fréquentés que Bali.",
+      surfPoints: [
+        "Are Guling (notre baie)",
+        "Desert Point (Banko-Banko)",
+        "Gerupuk Bay",
+        "Mawi"
+      ],
       authenticTitle: "Vie insulaire authentique,",
-      authenticHighlight: "Confort moderne sans effort",
+      authenticHighlight: "confort moderne sans effort",
       authenticDesc: "Lombok est authentique, tout en restant simple pour les voyageurs internationaux. La culture sasak et la vie quotidienne de l'île sont visibles et vécues. Rien ne paraît mis en scène. En parallèle, les voyageurs trouvent tout ce qu'il faut pour un séjour fluide : restauration de qualité, services modernes et un écosystème touristique bien structuré."
     },
     footer: {
