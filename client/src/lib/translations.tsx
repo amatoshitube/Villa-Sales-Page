@@ -64,6 +64,11 @@ export const translations = {
     investment: {
       heroTitle: "Investment Strategies",
       heroSub: "Flexible ownership models designed to meet your financial goals.",
+      tabs: {
+        self: "Self-Managed",
+        revenue: "Revenue Share",
+        guaranteed: "Guaranteed"
+      },
       strategies: [
         {
           title: "Self-Managed",
@@ -101,6 +106,18 @@ export const translations = {
         guaranteedIncome: "Guaranteed Annual Income",
         duration: "Contract Duration"
       },
+      table: {
+        metric: "Metric",
+        conservative: "Conservative",
+        upside: "Upside"
+      },
+      freedomTitle: "Complete Freedom",
+      freedomDesc: "Manage your investment your way.",
+      freedomPoints: ["100% Profit", "Flexible", "Full Access", "DIY"],
+      yieldIncludeTitle: "Yield Includes:",
+      yieldInclude: ["Marketing", "Maintenance", "Housekeeping"],
+      operatingCostsDesc: "* Operating costs include management fees.",
+      appreciationNote: "Note: Capital appreciation not included in yield.",
       worryFreeTitle: "Worry-Free Fixed Income",
       includedTitle: "Included (We pay)",
       included: ["Marketing", "Housekeeping", "Pool & Garden", "Utilities", "Repairs"],
@@ -110,7 +127,8 @@ export const translations = {
       trustSub: "Clear steps, transparent documentation.",
       trustCards: [
         { title: "Legal & Notary", desc: "Guidance through legal process.", points: ["Leasehold", "Notary", "Due Diligence"] },
-        { title: "Process", desc: "Simple, guided flow.", points: ["Request Deck", "Call", "Handover"] }
+        { title: "Process", desc: "Simple, guided flow.", points: ["Request Deck", "Call", "Handover"] },
+        { title: "Secure", desc: "Your investment is safe.", points: ["Certified", "Escrow", "Support"] }
       ]
     },
     availableVillas: {
@@ -208,6 +226,11 @@ export const translations = {
     investment: {
       heroTitle: "Investment-Strategien",
       heroSub: "Flexible Modelle.",
+      tabs: {
+        self: "Selbstverwaltet",
+        revenue: "Umsatzbeteiligung",
+        guaranteed: "Garantiert"
+      },
       strategies: [
         { title: "Selbstverwaltet", tag: "Kontrolle", profit: "100%", profitLabel: "Gewinn", desc: "Eigenregie.", points: ["Nutzung", "Preise", "Regeln"] },
         { title: "Umsatzbeteiligung", tag: "Passiv", profit: "80/20", profitLabel: "Split", desc: "Vollservice.", points: ["Management", "Marketing", "Nutzung"] },
@@ -217,6 +240,18 @@ export const translations = {
       roiSub: "Zahlen.",
       netYieldWarning: "NETTTO-RENDITE.",
       stats: { yield: "Nettorendite *", income: "Netto-Einkommen", breakeven: "Break-even", guaranteedIncome: "Garantie", duration: "Laufzeit" },
+      table: {
+        metric: "Metrik",
+        conservative: "Konservativ",
+        upside: "Optimistisch"
+      },
+      freedomTitle: "Volle Freiheit",
+      freedomDesc: "Verwalten Sie Ihr Investment selbst.",
+      freedomPoints: ["100% Gewinn", "Flexibel", "Voller Zugriff", "Selbst"],
+      yieldIncludeTitle: "Rendite beinhaltet:",
+      yieldInclude: ["Marketing", "Wartung", "Reinigung"],
+      operatingCostsDesc: "* Betriebskosten inkl. Gebühren.",
+      appreciationNote: "Hinweis: Wertsteigerung nicht in Rendite.",
       worryFreeTitle: "Sorgenfrei",
       includedTitle: "Inklusive",
       included: ["Marketing", "Service", "Pool", "Nebenkosten", "Reparatur"],
@@ -224,7 +259,11 @@ export const translations = {
       responsibilities: ["Steuer", "Versicherung", "Genießen"],
       trustTitle: "Vertrauen",
       trustSub: "Transparenz.",
-      trustCards: [{ title: "Recht", desc: "Begleitung.", points: ["Leasehold", "Notar", "Diligence"] }, { title: "Prozess", desc: "Ablauf.", points: ["Deck", "Call", "Übergabe"] }]
+      trustCards: [
+        { title: "Recht", desc: "Begleitung.", points: ["Leasehold", "Notar", "Diligence"] },
+        { title: "Prozess", desc: "Ablauf.", points: ["Deck", "Call", "Übergabe"] },
+        { title: "Sicher", desc: "Investment sicher.", points: ["Zertifiziert", "Treuhand", "Support"] }
+      ]
     },
     availableVillas: {
       heroTitle: "Verfügbare Villen",
@@ -310,6 +349,11 @@ export const translations = {
     investment: {
       heroTitle: "Stratégies",
       heroSub: "Modèles flexibles.",
+      tabs: {
+        self: "Autonome",
+        revenue: "Partage",
+        guaranteed: "Garanti"
+      },
       strategies: [
         { title: "Autonome", tag: "Contrôle", profit: "100%", profitLabel: "Bénéfice", desc: "Vous gérez.", points: ["Usage", "Prix", "Règles"] },
         { title: "Partage", tag: "Passif", profit: "80/20", profitLabel: "Split", desc: "On gère.", points: ["Gestion", "Marketing", "Usage"] },
@@ -319,6 +363,18 @@ export const translations = {
       roiSub: "Chiffres.",
       netYieldWarning: "RENDEMENT NET.",
       stats: { yield: "Rendement *", income: "Revenu net", breakeven: "Seuil", guaranteedIncome: "Garanti", duration: "Durée" },
+      table: {
+        metric: "Indicateur",
+        conservative: "Conservateur",
+        upside: "Optimiste"
+      },
+      freedomTitle: "Liberté totale",
+      freedomDesc: "Gérez votre investissement comme vous le souhaitez.",
+      freedomPoints: ["100% Profit", "Flexible", "Accès total", "DIY"],
+      yieldIncludeTitle: "Le rendement inclut:",
+      yieldInclude: ["Marketing", "Maintenance", "Ménage"],
+      operatingCostsDesc: "* Frais d'exploitation inclus.",
+      appreciationNote: "Note: Plus-value non incluse.",
       worryFreeTitle: "Sans souci",
       includedTitle: "Inclus",
       included: ["Marketing", "Ménage", "Piscine", "Charges", "Repairs"],
@@ -326,7 +382,11 @@ export const translations = {
       responsibilities: ["Taxe", "Assurance", "Profit"],
       trustTitle: "Confiance",
       trustSub: "Transparence.",
-      trustCards: [{ title: "Légal", desc: "Notaire.", points: ["Leasehold", "Notaire", "Diligence"] }, { title: "Processus", desc: "Achat.", points: ["Dossier", "Appel", "Remise"] }]
+      trustCards: [
+        { title: "Légal", desc: "Notaire.", points: ["Leasehold", "Notaire", "Diligence"] },
+        { title: "Processus", desc: "Achat.", points: ["Dossier", "Appel", "Remise"] },
+        { title: "Sécurité", desc: "Sûr.", points: ["Certifié", "Escrow", "Support"] }
+      ]
     },
     availableVillas: {
       heroTitle: "Villas disponibles",
@@ -414,22 +474,10 @@ export const translations = {
       viewZoom: "Zoom",
       investmentTitle: "Waarom deze investering uniek is",
       uniqueFeatures: [
-        {
-          title: "Sterke waardestijging van kapitaal",
-          desc: "Vroeg instappen in een snelgroeiende markt in Lombok, met een verwachte stijging van de grondwaarde (projectie: 15–20% per jaar)."
-        },
-        {
-          title: "Flexibele eigendoms- & beheermodellen",
-          desc: "Zelf beheren, Winstdeling of Gegarandeerde uitbetaling—u kiest uw gewenste mate van betrokkenheid."
-        },
-        {
-          title: "Juridische & notariële ondersteuning",
-          desc: "Alle juridische en administratieve stappen worden verzorgd door een gecertificeerde Indonesische notaris, zodat u veilig kunt investeren—waar ter wereld u ook bent."
-        },
-        {
-          title: "Beperkte beschikbaarheid & groeiend toerisme",
-          desc: ["Beperkte kans: nog slechts 2 villa’s met oceaanzicht beschikbaar.", "Het aantal bezoekers stijgt sterk door het nieuwe MotoGP-circuit en de uitbreiding van de internationale luchthaven."]
-        }
+        { title: "Sterke waardestijging van kapita", desc: "Vroeg instappen in een snelgroeiende markt." },
+        { title: "Flexibele eigendoms", desc: "Zelf beheren of Winstdeling." },
+        { title: "Juridische", desc: "Indonesische notaris." },
+        { title: "Beperkte", desc: "Nog slechts 2 villa’s." }
       ],
       strategiesTitle: "Investeringsstrategieën",
       strategiesDesc: "Flexibele eigendomsmodellen ontworpen om aan uw financiële doelen te voldoen.",
@@ -448,6 +496,11 @@ export const translations = {
     investment: {
       heroTitle: "Investeringsstrategieën",
       heroSub: "Flexibele eigendomsmodellen ontworpen om aan uw financiële doelen en lifestylebehoeften te voldoen.",
+      tabs: {
+        self: "Zelf beheren",
+        revenue: "Winstdeling",
+        guaranteed: "Gegarandeerd"
+      },
       strategies: [
         {
           title: "Zelf beheren",
@@ -485,6 +538,18 @@ export const translations = {
         guaranteedIncome: "Gegarandeerd jaarlijks inkomen",
         duration: "Contractduur"
       },
+      table: {
+        metric: "Meting",
+        conservative: "Conservatief",
+        upside: "Upside"
+      },
+      freedomTitle: "Volledige vrijheid",
+      freedomDesc: "Beheer uw investering op uw eigen manier.",
+      freedomPoints: ["100% Winst", "Flexibel", "Volledige Toegang", "DIY"],
+      yieldIncludeTitle: "Rendement is inclusief:",
+      yieldInclude: ["Marketing", "Onderhoud", "Schoonmaak"],
+      operatingCostsDesc: "* Operationele kosten inclusief beheerkosten.",
+      appreciationNote: "Opmerking: Waardestijging niet inbegrepen.",
       worryFreeTitle: "Vast inkomen, met volledig beheer",
       includedTitle: "Inbegrepen (wij betalen):",
       included: [
@@ -509,148 +574,103 @@ export const translations = {
           points: ["Leasehold/HGB-eigendom", "Gecertificeerde notariële ondersteuning", "Due diligence-map"]
         },
         {
-          title: "Stap-voor-stap proces",
-          desc: "Een eenvoudige, begeleide flow van Investment Deck tot oplevering.",
-          points: ["Vraag het Investment Deck aan", "Privé-strategiegesprek", "Reservering & Oplevering"]
+          title: "Aankoopproces",
+          desc: "Een eenvoudig, begeleid proces van eerste aanvraag tot sleuteloverdracht.",
+          points: ["Vraag Investment Deck aan", "Reserveer uw villa", "Notariële overdracht"]
+        },
+        {
+          title: "Begeleiding",
+          desc: "Persoonlijk contact.",
+          points: ["Lokaal", "Support", "Beheer"]
         }
       ]
     },
     availableVillas: {
       heroTitle: "Beschikbare villa's",
-      heroSub: "Ontdek onze exclusieve villa's met oceaanzicht. Met zorg ontworpen voor privacy, luxe en een naadloze binnen-buitenbeleving.",
+      heroSub: "Ontdek onze villa's met oceaanzicht.",
       masterPlanTitle: "Masterplan",
-      masterPlanSub: "Site-overzicht met de locaties van de 2 resterende villa's met oceaanzicht.",
-      galleryTitle: "Galerij",
+      masterPlanSub: "Bekijk de locatie van de resterende villa's.",
+      galleryTitle: "Visuele galerij",
       floorPlansTitle: "Plattegronden",
       groundFloor: "Begane grond",
       firstFloor: "Eerste verdieping",
-      hotspotNote: "Klik op de gemarkeerde zones om de foto's te bekijken",
-      viewFullPlans: "Bekijk de plattegronden op volledig formaat",
-      specsTitle: "Villaspecificaties",
-      specs: [
-        "140 m² woonoppervlakte",
-        "32 m² zwembadterras",
-        "Privé infinity pool",
-        "2 slaapkamers (en-suite)",
-        "Westerse keuken",
-        "Optie: volledig gemeubileerd",
-        "Starlink-internet met hoge snelheid",
-        "Noodgenerator (volledig vermogen)",
-        "Privéparkeerplaats"
-      ]
+      hotspotNote: "Klik op de gemarkeerde gebieden",
+      viewFullPlans: "Bekijk volledige plannen",
+      specsTitle: "Technische details",
+      specs: ["140 m² Oppervlakte", "32 m² Terras", "2 Slaapkamers", "Duurzaam", "Keuken", "Starlink", "Natuurlijke materialen", "Parkeren", "Waterfiltratie"]
     },
     whyLombok: {
       heroTitle: "Waarom Lombok?",
-      heroSub: "Lombok combineert een ongerepte kustlijn, surf van wereldklasse en een snelgroeiend toeristisch ecosysteem, ondersteund door nationale ontwikkeling van toeristische bestemmingen.",
-      priorityDestination: "Het ‘Bali van 20 jaar geleden’—maar met infrastructuur vanaf dag één.",
+      heroSub: "Verder dan Bali.",
+      priorityDestination: "Het 'Bali van 20 jaar geleden'.",
       source: "Bron",
-      viewModel: "Bekijk investeringsmodel",
+      viewModel: "Bekijk model",
       requestBrochure: "Vraag brochure aan",
       baliComparison: "De vergelijking met Bali",
-      baliDesc1: "Lombok biedt de zelfde tropische schoonheid, maar met een gevoel van ruimte, exclusiviteit en ongerepte natuur.",
-      baliDesc2: "Het verschil: de groei van Lombok wordt versneld door geplande gebiedsontwikkeling en infrastructuurverbeteringen, in plaats van uitsluitend organische vraag.",
-      mattersTitle: "Waarom dit belangrijk is voor investeerders:",
-      mattersDesc: "Lombok is niet langer een geheim, het is een nationale prioriteit.",
+      baliDesc1: "Exclusieve schoonheid.",
+      baliDesc2: "Overheidsaandacht.",
+      mattersTitle: "Waarom dit belangrijk is:",
+      mattersDesc: "Nationale prioriteit.",
       mattersCards: [
-        {
-          title: "Betere bereikbaarheid",
-          desc: "Verbeterde connectiviteit en infrastructuur verminderen doorgaans reisfrictie en ondersteunen een hogere bezettingsgraad."
-        },
-        {
-          title: "Zichtbaarheid van de bestemming",
-          desc: "Terugkerende internationale evenementen en nationale promotie vergroten de bekendheid en de vraag."
-        },
-        {
-          title: "Positionering op lange termijn",
-          desc: "Prioritaire bestemmingen krijgen vaak blijvende aandacht voor planning, services en bezoekerservaring."
-        }
+        { title: "Betere toegang", desc: "Internationale luchthaven." },
+        { title: "Zichtbaarheid", desc: "Internationale evenementen." },
+        { title: "Lange termijn", desc: "Publieke investeringen." }
       ],
-      institutionalTitle: "Grote institutionele ondersteuning",
-      institutionalDesc: "De Mandalika-regio in Lombok wordt ontwikkeld als strategische toeristische bestemming, ondersteund door grootschalige infrastructuur en internationale evenementen die wereldwijde zichtbaarheid en terugkerende vraag creëren.",
-      institutionalQuote: "Mandalika maakt deel uit van Indonesië’s nationale toeristische groeistrategie, vaak bekend als het “10 New Balis”-initiatief.",
-      institutionalPoints: [
-        "Strategische toeristische bestemming",
-        "“Super Priority Destinations” van het land",
-        "ITDC-investeringen in de Mandalika-zone"
-      ],
+      institutionalTitle: "Massale institutionele steun",
+      institutionalDesc: "Strategische bestemming.",
+      institutionalQuote: "'10 Nieuwe Bali's'.",
+      institutionalPoints: ["Infrastructuur", "Super Prioriteit", "ITDC"],
       connectivityTitle: "Connectiviteit",
-      connectivityDesc: "Directe vluchten vanuit Singapore, Australië en grote Indonesische hubs.",
+      connectivityDesc: "Directe vluchten.",
       trendingTitle: "Trending bestemming",
-      trendingDesc: "Genomineerd als een van de topbestemmingen door TripAdvisor en Lonely Planet.",
+      trendingDesc: "Topbestemming.",
       visitTitle: "Wat te bezoeken",
-      visitSub: "Ontdek de verborgen parels van het eiland.",
+      visitSub: "Verborgen juweeltjes.",
       spots: {
-        rinjani: {
-          title: "Mount Rinjani",
-          desc: "De op één na hoogste vulkaan van Indonesië, die epische trekkingtours biedt."
-        },
-        adventure: {
-          title: "Avontuur & Sport",
-          desc: "Paragliden, motocross en wandelingen buiten de gebaande paden."
-        },
-        snorkeling: {
-          title: "Snorkelen & Duiken",
-          desc: "Snorkelen in helder water met een levendige onderwaterwereld en ongerepte riffen."
-        },
-        pinkBeach: {
-          title: "Pink Beach",
-          desc: "Een van de weinige natuurlijke roze zandstranden ter wereld."
-        },
-        riceFields: {
-          title: "Tetebatu Reisfelder",
-          desc: "Groene landschappen en authentieke lokale culture."
-        },
-        waterfalls: {
-          title: "Watervallen",
-          desc: "Spectaculaire watervallen verborgen in de tropische jungle."
-        }
+        rinjani: { title: "Rinjani", desc: "Vulkaan." },
+        adventure: { title: "Avontuur", desc: "Sport." },
+        snorkeling: { title: "Snorkelen", desc: "Riffen." },
+        pinkBeach: { title: "Pink Beach", desc: "Uniek." },
+        riceFields: { title: "Rijstvelden", desc: "Cultuur." },
+        waterfalls: { title: "Watervallen", desc: "Jungle." }
       },
-      surfTitle: "Surfspots van wereldklasse",
-      surfDesc: "Lombok staat bekend om zijn constante golven en minder drukte dan op Bali.",
-      surfPoints: [
-        "Are Guling (onze baai)",
-        "Desert Point (Banko-Banko)",
-        "Gerupuk Bay",
-        "Mawi"
-      ],
-      authenticTitle: "Authentiek eilandleven,",
-      authenticHighlight: "moeiteloos modern comfort",
-      authenticDesc: "Lombok voelt echt aan, en toch is het eenvoudig voor internationale reizigers. De Sasak-文化的 and het dagelijkse eilandleven zijn nog zichtbaar and worden geleefd. Niets voelt in scène gezet. Tegelijkertijd vinden gasten alles voor een moeiteloos verblijf."
+      surfTitle: "Surfen",
+      surfDesc: "Wereldklasse.",
+      surfPoints: ["Are Guling", "Desert Point", "Gerupuk", "Mawi"],
+      authenticTitle: "Authentiek,",
+      authenticHighlight: "modern comfort",
+      authenticDesc: "Authentiek en eenvoudig."
     },
-    footer: {
-      rights: "Alle rechten voorbehouden.",
-      disclaimer: "Investeer verantwoordelijk. In het verleden behaalde resultaten bieden geen garantie voor de toekomst.",
-      privacy: "Privacybeleid",
-      terms: "Gebruiksvoorwaarden",
-      contact: "Contact",
-    }
+    footer: { rights: "Alle rechten voorbehouden.", disclaimer: "Investeer verantwoord.", privacy: "Privacybeleid", terms: "Voorwaarden", contact: "Contact" }
   }
 };
 
-type LanguageContextType = {
+interface LanguageContextType {
   lang: Language;
   setLang: (lang: Language) => void;
-  t: typeof translations['EN'];
-};
+  t: typeof translations.EN;
+}
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Language>(() => {
     if (typeof window !== 'undefined') {
-      return (localStorage.getItem('language') as Language) || 'EN';
+      const saved = localStorage.getItem('lang');
+      return (saved as Language) || 'EN';
     }
     return 'EN';
   });
 
   useEffect(() => {
-    localStorage.setItem('language', lang);
+    localStorage.setItem('lang', lang);
+    document.documentElement.lang = lang.toLowerCase();
   }, [lang]);
 
   const value = {
     lang,
     setLang,
-    t: translations[lang],
+    t: translations[lang] || translations.EN
   };
 
   return (

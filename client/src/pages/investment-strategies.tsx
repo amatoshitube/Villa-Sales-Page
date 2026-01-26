@@ -218,7 +218,7 @@ export default function InvestmentStrategies() {
             </div>
 
             <div className="grid md:grid-cols-3 gap-12">
-              {t.investment.trustCards.map((card, idx) => (
+                  {t.investment.trustCards.map((card, idx) => (
                 <div key={idx} className="flex flex-col h-full text-center md:text-left p-6 rounded-xl border border-border/50 bg-muted/5 hover:bg-muted/10 transition-colors">
                   <div className="mb-6 flex justify-center md:justify-start">
                     <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary shadow-inner">
@@ -246,11 +246,6 @@ export default function InvestmentStrategies() {
                         </li>
                       ))}
                     </ol>
-                  )}
-                  {card.note && (
-                    <p className="text-[10px] text-muted-foreground italic mt-6 pt-4 border-t border-border/50">
-                      {card.note}
-                    </p>
                   )}
                 </div>
               ))}
