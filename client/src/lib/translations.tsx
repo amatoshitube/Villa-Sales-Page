@@ -720,26 +720,26 @@ export const translations = {
     // Available Villas
     availableVillas: {
       heroTitle: "Villas Disponibles",
-      heroSub: "Découvrez nos villas exclusives avec vue sur la mer. Conçues avec soin per l’intimité, le luxe and una vie indoor‑outdoor parfaitement fluide.",
+      heroSub: "Découvrez nos villas avec vue sur la mer à Lombok. Conçues pour un art de vivre indoor-outdoor parfaitement fluide entre intérieur et extérieur.",
       masterPlanTitle: "Plan d’ensemble",
-      masterPlanSub: "Implantation del site montrant la position des 2 villas con vue sur la mer restantes.",
+      masterPlanSub: "Visualisez l’emplacement des 2 villas de luxe restantes au sein de notre domaine privé.",
       galleryTitle: "Galerie visuelle",
-      floorPlansTitle: "Plans",
+      floorPlansTitle: "Plans d’Étage",
       groundFloor: "Rez-de-chaussée",
-      firstFloor: "Étage",
-      hotspotNote: "Cliquez sur les zones surlignées per voir les photos.",
-      viewFullPlans: "Voir les plans en plein format",
-      specsTitle: "Spécifications de la villa",
+      firstFloor: "Premier Étage",
+      hotspotNote: "Cliquez sur les zones surlignées pour voir le design",
+      viewFullPlans: "Voir les plans en grand",
+      specsTitle: "Détails Techniques",
       specs: [
-        "140 m² surface habitable",
-        "32 m² terrasse piscine",
-        "Piscine privée à débordement",
-        "2 chambres (salles de bain en suite)",
-        "Cuisine de style occidental",
-        "Option entièrement meublée",
-        "Internet Starlink haut débit",
-        "Générateur de secours (pleine puissance)",
-        "Parking privé"
+        "Surface totale 140 m²",
+        "32 m² de terrasse et piscine",
+        "2 chambres (salles de bains attenantes)",
+        "Construction durable",
+        "Cuisine entièrement équipée",
+        "Internet haut débit (Starlink)",
+        "Matériaux naturels locaux",
+        "Stationnement privé",
+        "Système de filtration d'eau"
       ]
     },
     // Footer
