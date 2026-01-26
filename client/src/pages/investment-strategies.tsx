@@ -97,7 +97,7 @@ export default function InvestmentStrategies() {
                   {[
                     { label: t.investment.stats.yield, value: "13%", sub: "" },
                     { label: t.investment.stats.income, value: "€32k", sub: "" },
-                    { label: t.investment.stats.breakeven, value: "7,5 Jahre", sub: "" },
+                    { label: t.investment.stats.breakeven, value: lang === 'FR' ? "7,5 ans" : "7,5 Jahre", sub: "" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
