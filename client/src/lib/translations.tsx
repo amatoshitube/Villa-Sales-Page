@@ -27,7 +27,26 @@ export const translations = {
         { label: "Villas Remaining", value: "2" },
         { label: "Construction Progress", value: "70%" },
         { label: "Distance to Beach", value: "500m" }
-      ]
+      ],
+      villasTitle: "The Villas",
+      villasDesc: "Modern tropical architecture meets sustainable luxury.",
+      keyFeatures: "Key Features",
+      featuresList: [
+        "Ocean View",
+        "Private Pool",
+        "Fully Furnished"
+      ],
+      amenities: "Amenities",
+      amenitiesList: [
+        "Security",
+        "Parking",
+        "Maintenance"
+      ],
+      livingArea: "Living Area",
+      deck: "Deck & Pool",
+      price: "Starting Price",
+      paymentScheduleNote: "Flexible payment plans available.",
+      requestBrochure: "Request Brochure"
     },
     investment: {
       heroTitle: "Investment Strategies",
@@ -256,7 +275,26 @@ export const translations = {
         { label: "Verbleibende Villen", value: "2" },
         { label: "Baufortschritt", value: "70%" },
         { label: "Entfernung zum Strand", value: "500m" }
-      ]
+      ],
+      villasTitle: "Die Villen",
+      villasDesc: "Moderne tropische Architektur trifft auf nachhaltigen Luxus.",
+      keyFeatures: "Hauptmerkmale",
+      featuresList: [
+        "Meerblick",
+        "Privater Pool",
+        "Vollständig möbliert"
+      ],
+      amenities: "Ausstattung",
+      amenitiesList: [
+        "Sicherheit",
+        "Parkplatz",
+        "Wartung"
+      ],
+      livingArea: "Wohnfläche",
+      deck: "Terrasse & Pool",
+      price: "Startpreis",
+      paymentScheduleNote: "Flexible Zahlungspläne verfügbar.",
+      requestBrochure: "Broschüre anfordern"
     },
     investment: {
       heroTitle: "Investment-Strategien",
@@ -485,7 +523,26 @@ export const translations = {
         { label: "Villas restantes", value: "2" },
         { label: "Avancement des travaux", value: "70%" },
         { label: "Distance de la plage", value: "500 m" }
-      ]
+      ],
+      villasTitle: "Les Villas",
+      villasDesc: "L'architecture tropicale moderne rencontre le luxe durable.",
+      keyFeatures: "Caractéristiques clés",
+      featuresList: [
+        "Vue sur l'océan",
+        "Piscine privée",
+        "Entièrement meublé"
+      ],
+      amenities: "Équipements",
+      amenitiesList: [
+        "Sécurité",
+        "Parking",
+        "Entretien"
+      ],
+      livingArea: "Surface habitable",
+      deck: "Terrasse & Piscine",
+      price: "Prix de départ",
+      paymentScheduleNote: "Plans de paiement flexibles disponibles.",
+      requestBrochure: "Demander la brochure"
     },
     investment: {
       heroTitle: "Stratégies d’investissement",
