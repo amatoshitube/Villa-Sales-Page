@@ -155,7 +155,7 @@ export default function Home() {
 
               <motion.div variants={fadeIn} className="pt-4 md:pt-8">
                 <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-sm md:text-lg px-6 py-6 md:px-8 h-auto rounded-none w-full md:w-auto whitespace-normal" onClick={() => document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" })}>
-                  {lang === 'FR' ? "Programmer un appel privé (en anglais)" : t.home.requestBrochure}
+                  {lang === 'FR' ? "Recevoir la brochure complète & les détails du ROI" : t.home.requestBrochure}
                 </Button>
               </motion.div>
             </motion.div>
