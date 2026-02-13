@@ -97,7 +97,7 @@ export default function InvestmentStrategies() {
                   {[
                     { label: t.investment.stats.yield, value: "13%", sub: "" },
                     { label: t.investment.stats.income, value: "€32k", sub: "" },
-                    { label: t.investment.stats.breakeven, value: lang === 'FR' ? "7,5 ans" : "7,5 Jahre", sub: "" },
+                    { label: t.investment.stats.breakeven, value: lang === 'FR' ? "7,5 ans" : lang === 'NL' ? "7,5 Jaar" : "7,5 Jahre", sub: "" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
@@ -116,15 +116,15 @@ export default function InvestmentStrategies() {
                     <div className="text-right">{t.investment.table.upside}</div>
                   </div>
                   {[
-                    { label: lang === 'DE' ? "ADR brutto" : lang === 'FR' ? "ADR brut" : "ADR gross", cons: "140 €", up: "180 €", highlight: false },
-                    { label: lang === 'DE' ? "ADR nach OTA (18%)" : lang === 'FR' ? "ADR après OTA (18%)" : "ADR after OTA (18%)", cons: "115 €", up: "148 €", highlight: false },
-                    { label: lang === 'DE' ? "Auslastung" : lang === 'FR' ? "Occupation" : "Occupancy", cons: "65%", up: "85%", highlight: false },
-                    { label: lang === 'DE' ? "Netto-Umsatz nach OTA" : lang === 'FR' ? "Revenu net après OTA" : "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
-                    { label: lang === 'DE' ? "Betriebskosten" : lang === 'FR' ? "Coûts d'exploitation" : "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
-                    { label: lang === 'DE' ? "Managementgebühr" : lang === 'FR' ? "Frais de gestion" : "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
-                    { label: lang === 'DE' ? "Nettoertrag" : lang === 'FR' ? "100% du bénéfice" : "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
+                    { label: lang === 'DE' ? "ADR brutto" : lang === 'FR' ? "ADR brut" : lang === 'NL' ? "ADR bruto" : "ADR gross", cons: "140 €", up: "180 €", highlight: false },
+                    { label: lang === 'DE' ? "ADR nach OTA (18%)" : lang === 'FR' ? "ADR après OTA (18%)" : lang === 'NL' ? "ADR na OTA (18%)" : "ADR after OTA (18%)", cons: "115 €", up: "148 €", highlight: false },
+                    { label: lang === 'DE' ? "Auslastung" : lang === 'FR' ? "Occupation" : lang === 'NL' ? "Bezettingsgraad" : "Occupancy", cons: "65%", up: "85%", highlight: false },
+                    { label: lang === 'DE' ? "Netto-Umsatz nach OTA" : lang === 'FR' ? "Revenu net après OTA" : lang === 'NL' ? "Netto omzet na OTA" : "Net revenue after OTA", cons: "27.236 €", up: "45.793 €", highlight: false },
+                    { label: lang === 'DE' ? "Betriebskosten" : lang === 'FR' ? "Coûts d'exploitation" : lang === 'NL' ? "Operationele kosten" : "Operating costs", cons: "6.000 €", up: "5.000 €", highlight: false },
+                    { label: lang === 'DE' ? "Managementgebühr" : lang === 'FR' ? "Frais de gestion" : lang === 'NL' ? "Beheerkosten" : "Managment fee", cons: "4.247 €", up: "8.159 €", highlight: false },
+                    { label: lang === 'DE' ? "Nettoertrag" : lang === 'FR' ? "100% du bénéfice" : lang === 'NL' ? "Netto inkomen" : "Net income", cons: "16.989 €", up: "32.634 €", highlight: false, fontClass: "font-bold" },
                     { label: t.investment.stats.yield, cons: "6,9%", up: "13,3%", highlight: false },
-                    { label: lang === 'DE' ? "Gesamtrendite" : lang === 'FR' ? "Rendement total" : "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
+                    { label: lang === 'DE' ? "Gesamtrendite" : lang === 'FR' ? "Rendement total" : lang === 'NL' ? "Totaal rendement" : "Total Return", cons: "7,6%", up: "14,4%", highlight: true, fontClass: "font-bold text-lg text-primary" },
                   ].map((row, i) => (
                     <div key={i} className={`grid grid-cols-3 p-4 border-b border-border last:border-0 items-center hover:bg-muted/20 transition-colors ${row.highlight ? "bg-primary/5" : ""}`}>
                       <div className={`${row.fontClass || "font-medium"}`}>{row.label}</div>
@@ -139,8 +139,8 @@ export default function InvestmentStrategies() {
                 <div className="grid md:grid-cols-3 gap-6">
                   {[
                     { label: t.investment.stats.yield, value: "8.3%", sub: "" },
-                    { label: t.investment.stats.guaranteedIncome, value: "€20,000", sub: lang === 'DE' ? "fest" : lang === 'FR' ? "fixe" : "fixed" },
-                    { label: t.investment.stats.duration, value: lang === 'DE' ? "3 Jahre" : lang === 'FR' ? "3 ans" : "3 years", sub: lang === 'DE' ? "verlängerbar" : lang === 'FR' ? "renouvelable" : "renewable" },
+                    { label: t.investment.stats.guaranteedIncome, value: "€20,000", sub: lang === 'DE' ? "fest" : lang === 'FR' ? "fixe" : lang === 'NL' ? "vast" : "fixed" },
+                    { label: t.investment.stats.duration, value: lang === 'DE' ? "3 Jahre" : lang === 'FR' ? "3 ans" : lang === 'NL' ? "3 Jaar" : "3 years", sub: lang === 'DE' ? "verlängerbar" : lang === 'FR' ? "renouvelable" : lang === 'NL' ? "verlengbaar" : "renewable" },
                   ].map((stat, i) => (
                     <Card key={i} className="bg-background border-border">
                       <CardContent className="p-6 text-center">
@@ -183,7 +183,7 @@ export default function InvestmentStrategies() {
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto px-4">
                     {t.investment.freedomPoints.map((point, i) => (
                       <div key={i} className="p-4 bg-muted/30 rounded-lg">
-                        <div className="text-2xl font-bold mb-1">{i === 0 ? "100%" : i === 1 ? "Flex" : i === 2 ? "Full" : "DIY"}</div>
+                        <div className="text-2xl font-bold mb-1">{i === 0 ? "100%" : i === 1 ? (lang === 'NL' ? "Flex" : "Flex") : i === 2 ? (lang === 'NL' ? "Volledig" : "Full") : (lang === 'NL' ? "DIY" : "DIY")}</div>
                         <div className="text-xs uppercase text-muted-foreground">{point}</div>
                       </div>
                     ))}

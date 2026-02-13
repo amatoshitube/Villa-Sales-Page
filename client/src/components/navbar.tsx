@@ -59,7 +59,7 @@ export default function Navbar() {
 
           {/* Language Selector */}
           <div className="flex items-center gap-1 border-l border-white/20 pl-6 ml-2">
-            {(['EN', 'DE', 'FR'] as Language[]).map((l) => (
+            {(['EN', 'DE', 'FR', 'NL'] as Language[]).map((l) => (
               <button
                 key={l}
                 onClick={() => setLang(l)}
@@ -84,14 +84,14 @@ export default function Navbar() {
                 : "border-white text-white hover:bg-white hover:text-primary bg-transparent shadow-[0_0_15_rgba(0,0,0,0.2)]"
             )}
           >
-            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : 'Schedule a Private Call'}
+            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : lang === 'NL' ? 'Plan een privégesprek (in het Engels)' : 'Schedule a Private Call'}
           </Button>
         </div>
 
         {/* Mobile Menu Toggle */}
         <div className="flex items-center gap-4 md:hidden">
           <div className="flex gap-1">
-            {(['EN', 'DE', 'FR'] as Language[]).map((l) => (
+            {(['EN', 'DE', 'FR', 'NL'] as Language[]).map((l) => (
               <button
                 key={l}
                 onClick={() => setLang(l)}
@@ -136,7 +136,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Button className="mt-2 w-full bg-primary text-white">
-            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : 'Schedule a Private Call'}
+            {lang === 'DE' ? 'Privates Gespräch (auf Englisch) vereinbaren' : lang === 'FR' ? 'Programmer un appel privé (en anglais)' : lang === 'NL' ? 'Plan een privégesprek (in het Engels)' : 'Schedule a Private Call'}
           </Button>
         </div>
       )}
